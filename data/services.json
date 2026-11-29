@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 22:10",
+ "updated": "2026-11-30 02:42",
  "backfilled": true,
  "items": [
   {
@@ -85,7 +85,8 @@
    "qty_checked": "2026-11-09",
    "qty_v": 2,
    "qty_t": null,
-   "qty_note": ""
+   "qty_note": "",
+   "kind_checked": "2026-11-27"
   },
   {
    "id": "g2b:R26BK01814039",
