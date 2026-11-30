@@ -1,5 +1,5 @@
 >> [REC] 전력거래소 홈페이지 실패 → 공공데이터포털: ValueError: REC(KPX) 카드 없음
-   [재시도 1/2] HTTPError: HTTP Error 403: Forbidden
+   [재시도 1/2] URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>
    [재시도 2/2] HTTPError: HTTP Error 403: Forbidden
 >> [수집 실패] REC: HTTPError: HTTP Error 403: Forbidden → 이전 값 유지
 >> [수집 성공] ttf: 2026-11-30 85.32 (이전 2026-11-27 83.2)
