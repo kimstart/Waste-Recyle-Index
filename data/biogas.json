@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 19:09",
+ "updated": "2026-12-02 01:33",
  "items": {
   "rec": {
    "name": "REC 현물",
@@ -15,10 +15,10 @@
    "name": "TTF 천연가스",
    "item": "근월물",
    "unit": "€/MWh",
-   "date": "2026-11-30",
-   "value": 85.83,
-   "prev_date": "2026-11-27",
-   "prev_value": 83.2,
+   "date": "2026-12-01",
+   "value": 84.07,
+   "prev_date": "2026-11-30",
+   "prev_value": 85.83,
    "src": "Yahoo Finance (ICE Endex)",
    "spark": [
     94.9,
@@ -40,10 +40,11 @@
     91.7,
     87.3,
     83.2,
-    85.8
+    85.8,
+    84.1
    ],
-   "krw_m3": 1470.9,
-   "fx_used": 1449.87,
+   "krw_m3": 1438.7,
+   "fx_used": 1447.85,
    "heat_used": 42.551
   },
   "gas_whole": {
@@ -109,8 +110,8 @@
      20.87
     ]
    ],
-   "krw_m3": 357.7,
-   "fx_used": 1449.87,
+   "krw_m3": 357.2,
+   "fx_used": 1447.85,
    "heat_used": 42.551
   },
   "kcu": {
@@ -129,10 +130,10 @@
   "fx_eur": {
    "name": "원/유로",
    "unit": "원",
-   "date": "2026-11-30",
-   "value": 1449.87,
-   "prev_date": "2026-11-27",
-   "prev_value": 1462.65,
+   "date": "2026-12-01",
+   "value": 1447.85,
+   "prev_date": "2026-11-30",
+   "prev_value": 1449.87,
    "src": "ECB 기준환율"
   },
   "kau": {
@@ -184,7 +185,7 @@
    "item": "실물 EUA ETC",
    "unit": "€/톤",
    "date": "2026-12-01",
-   "value": 80.39,
+   "value": 80.16,
    "prev_date": "2026-11-30",
    "prev_value": 80.18,
    "src": "Yahoo Finance (SparkChange Physical Carbon EUA ETC, LSE)",
@@ -210,9 +211,9 @@
     80.51,
     80.62,
     80.18,
-    80.39
+    80.16
    ],
-   "krw_t": 116555
+   "krw_t": 116060
   }
  },
  "extra": {
