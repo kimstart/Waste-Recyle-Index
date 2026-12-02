@@ -1,54 +1,57 @@
 >> [plastic] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '폐플라스틱' 3건
+   [국내] '폐플라스틱' 5건
    [국내] '재생원료 플라스틱' 4건
-   [국내] '재생플라스틱' 5건
-   [국내] '플라스틱 재활용' 8건
-   [국내] '페트 재활용' 1건
-   [국내] '열분해유' 0건
-   [국내] '화학적 재활용' 4건
+   [국내] '재생플라스틱' 11건
+   [국내] '플라스틱 재활용' 13건
+   [국내] '페트 재활용' 2건
+   [국내] '열분해유' 2건
+   [국내] '화학적 재활용' 실패: HTTPError
    [국내] '폐비닐' 3건
-   [국내] '재생원료 사용 의무' 3건
-   [국내] '플라스틱 협약' 0건
-   [국내] '순환경제 플라스틱' 2건
-   [국내] '재활용 선별장' 0건
-   [국내] 반복 소재어: []
-   [해외] 'rPET' 5건
+   [국내] '재생원료 사용 의무' 2건
+   [국내] '플라스틱 협약' 1건
+   [국내] '순환경제 플라스틱' 5건
+   [국내] '재활용 선별장' 2건
+   [국내] 반복 소재어: ['수거']
+   [해외] 'rPET' 7건
    [해외] '"recycled PET"' 9건
-   [해외] '"chemical recycling"' 15건
+   [해외] '"chemical recycling"' 23건
    [해외] '"plastic pyrolysis"' 3건
-   [해외] '"recycled content" plastic' 10건
-   [해외] '"plastics treaty"' 10건
-   [해외] '"recycled polypropylene"' 4건
-   [해외] '"plastic recycling"' 20건
-   [해외] 'PPWR recycled' 9건
-   [해외] '"recycled plastic" prices' 28건
-   [해외 전문지] plasticsnews.com 23건
-   [해외 전문지] plasticstoday.com 13건
-   [해외 전문지] packaginginsights.com 7건
-   [해외 전문지] resource-recycling.com 14건
+   [해외] '"recycled content" plastic' 15건
+   [해외] '"plastics treaty"' 15건
+   [해외] '"recycled polypropylene"' 5건
+   [해외] '"plastic recycling"' 25건
+   [해외] 'PPWR recycled' 7건
+   [해외] '"recycled plastic" prices' 37건
+   [해외 전문지] plasticsnews.com 31건
+   [해외 전문지] plasticstoday.com 19건
+   [해외 전문지] packaginginsights.com 10건
+   [해외 전문지] resource-recycling.com 21건
    [해외 전문지] recyclingtoday.com 20건
-   [해외 전문지] recyclinginternational.com 9건
+   [해외 전문지] recyclinginternational.com 10건
    [해외 전문지] sustainableplastics.com 0건
-   [해외 전문지] euwid-recycling.com 5건
-   [해외 전문지] packagingeurope.com 12건
-   [해외 전문지] packaging-gateway.com 15건
-   [해외 전문지] letsrecycle.com 9건
-   [해외 전문지] icis.com 9건
-   [해외 RSS] Recycling Today 4건
-   [해외] 전문지 외 제외: Africa Sustainability Matters, Agriland, American Recycler, ChemEngOnline, EME Outlook Magazine, EnviroNews Nigeria, Food and Drink Technology, Il Sole 24 ORE, InDaily South Australia, LBB - Little Black Book, Mi-3.com.au., Multibagg AI, NationalWorld, NewsBytes, Newsweek, PR Newswire UK, Packaging News, Packaging Strategies, Pressat.co.uk, Recyclingportal, Sustainable Packaging News, The Cool Down, The Hindu, The Times of India, Weston Mercury, Wisevoter
->> [plastic] 국내 33건 → 12건, 해외 253건 → 7건
-   - [비건뉴스] 유색 페트병 분해 촉매, 자석 회수로 5회 연속 사용
-   - [해사신문] 울산항만공사, 폐플라스틱 활용 어촌 관광명소 조성
+   [해외 전문지] euwid-recycling.com 8건
+   [해외 전문지] packagingeurope.com 16건
+   [해외 전문지] packaging-gateway.com 17건
+   [해외 전문지] letsrecycle.com 17건
+   [해외 전문지] icis.com 16건
+   [해외 RSS] Recycling Today 5건
+   [해외] 전문지 외 제외: Africa Sustainability Matters, American Recycler, Bangladesh Sangbad Sangstha (BSS), Bioengineer.org, ChemEngOnline, Cosmetics Business, Dealroom, EME Outlook Magazine, EnviroNews Nigeria, Grocery Trade News, Hydrocarbon Engineering, Hydrocarbon Processing, IO+, Il Sole 24 ORE, Indian Chemical News, LBB - Little Black Book, Mi-3.com.au., Multibagg AI, NationalWorld, NewsBytes, Newsweek, PR Newswire, PR Newswire UK, Packaging News, Packaging Strategies, Recyclingportal, The Cool Down, The Guardian, The Hindu, The Times of India
+>> [plastic] 국내 50건 → 12건, 해외 336건 → 10건
+   - [비건뉴스] 폐가전 플라스틱서 브롬계 난연제 조각을 가려내는 이유
+   - [비건뉴스] 네덜란드 북부 병뚜껑 재활용 수익, 안내견 교육 지원
+   - [한국신용신문] SK이노베이션, 난제 '염소 제거' 美 열분해유 특허 거머쥐었다
+   - [전자신문] 폐섬유 재생원료·산불 피해목 땅속 저장…정부, 기획형 규제샌드박스 3건 선정
+   - [인천교육일보] 선원면 주민자치위원회, 마을 환경 정비 및 폐비닐 수거 활동 실시
+   - [뉴시스] "버리는 폐섬유로 플라스틱 제품 생산"…국조실, 기획형 규제샌드박스 추진
+   - [에이빙] 위드위, CES 2027서 초분광 AI 기반 폐플라스틱 자율선별 시스템 선보인다
+   - [이미디어] 페트병 재활용부터 물 절약까지…환경 국가표준 10년간 62종 제정
    - [ESG비즈니스리뷰] WTO, 플라스틱 무역 규칙 정비 속도… 2028년 관세 분류 개편
-   - [뉴스토마토] [IB토마토](배터리 재활용 청구서)③투자 부담 덜었지만…수익성 확보는 난제
+   - [서울Pn] 국립공원에 버려진 투명페트병, 수거에서 재활용 제품까지 한 번에 잇는다
    - [캐나다 한국일보] "온주 재활용 프로그램 추가 개편안 철회하라"
-   - [비건뉴스] “낡은 기타 줄, 왜 나눌까”…금속·나일론 재활용 경로 달라
    - [열린뉴스통신] 칠성사이다, 재생원료 페트병 전환 확대…새 플라스틱 원료 약 1300톤 절감
-   - [울산신문] UPA, 나사해수욕장 폐플라스틱활용 조형물 설치
-   - [디지털비즈온] 페트병 재활용부터 물 절약까지... '환경분야 국가표준 10년 성과백서' 발간
-   - [뉴스워커] 농협광주본부, '영농 폐비닐·저수지 쓰레기 집중 수거'... 지속 가능한 농업 환경 조성
-   - [내외뉴스통신] [경제] 60초마다 폐차 1대 해체·폐배터리서 리튬 추출...中, 순환경제 생태계 구축 가속화
-   - [https://www.2news.co.kr/] IFPEN, 플라스틱 재활용 연구로 '이브 쇼뱅상' 수여…과학 뉴스레터 62호서 박사 연구 11건 공개
+   - [ICIS] Proposed UK PET, rPET safeguard measures await government approval
+   - [Packaging Insights] Mondelēz’s Cadbury targets Christmas packaging waste with advent calendar redesign
+   - [EUWID Recycling and Waste Management] PPWR: Trilogue agreement on authorised representative exemption
    - [Circular Online] EU pushes 65% recycled plastic benchmark back 12 years as recyclers warn on investment
    - [Circular Online] Plastics treaty chair proposes excluding production limits from global deal
    - [Trendsnafrica] Kenya Explores Japanese Technology To Transform Plastic Waste Into Durable Roads
@@ -56,53 +59,53 @@
    - [Plastics News] Plastics Recycling Shows - Asia
    - [EUWID Recycling and Waste Management] Recycling Europe warns of waste management crisis as plastic waste export ban takes effect
    - [Packaging Gateway] Suntory moves La Casera PET portfolio to 100% rPET
-   [요약] 실패 HTTPError: 유색 페트병 분해 촉매, 자석 회수로 5회 연속 사용
-   [요약] 11/12건
->> data/news_plastic.json, history/news_plastic_20261202.json 저장
+   [요약] 12/12건
+>> data/news_plastic.json, history/news_plastic_20261203.json 저장
 >> [biogas] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '바이오가스' 2건
-   [국내] '바이오메탄' 2건
+   [국내] '바이오가스' 4건
+   [국내] '바이오메탄' 1건
    [국내] '바이오가스 생산목표제' 1건
-   [국내] '유기성폐자원' 1건
-   [국내] '음식물류폐기물 바이오가스' 1건
-   [국내] '가축분뇨 바이오가스' 0건
-   [국내] '혐기성소화' 0건
+   [국내] '유기성폐자원' 2건
+   [국내] '음식물류폐기물 바이오가스' 2건
+   [국내] '가축분뇨 바이오가스' 2건
+   [국내] '혐기성소화' 1건
    [국내] '하수슬러지 바이오가스' 1건
-   [국내] '바이오가스화시설' 2건
+   [국내] '바이오가스화시설' 3건
    [국내] '음식물쓰레기 처리' 0건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 25건
-   [해외] 'biogas' 56건
-   [해외] '"renewable natural gas"' 8건
+   [해외] 'biomethane' 36건
+   [해외] 'biogas' 61건
+   [해외] '"renewable natural gas"' 9건
    [해외] '"anaerobic digestion"' 12건
-   [해외] 'biomethane price' 7건
+   [해외] 'biomethane price' 10건
    [해외] '"guarantees of origin" biomethane' 6건
    [해외] 'biomethane grid injection' 3건
-   [해외] 'RNG landfill gas' 5건
-   [해외 전문지] bioenergy-news.com 7건
-   [해외 전문지] gasworld.com 15건
+   [해외] 'RNG landfill gas' 8건
+   [해외 전문지] bioenergy-news.com 9건
+   [해외 전문지] gasworld.com 29건
    [해외 전문지] endswasteandbioenergy.com 1건
-   [해외 전문지] argusmedia.com 1건
+   [해외 전문지] argusmedia.com 2건
    [해외 전문지] qcintel.com 1건
    [해외 전문지] biomassmagazine.com 12건
-   [해외 전문지] europeanbiogas.eu 1건
+   [해외 전문지] europeanbiogas.eu 2건
    [해외 전문지] biogasworld.com 0건
    [해외 전문지] montelnews.com 7건
-   [해외 전문지] wastedive.com 5건
->> [biogas] 국내 10건 → 4건, 해외 172건 → 10건
-   - [www.2news.co.kr] 오사카가스, 미국산 바이오메탄 미쓰이부동산 상업시설에 공급
+   [해외 전문지] wastedive.com 7건
+>> [biogas] 국내 17건 → 5건, 해외 215건 → 10건
+   - [비건뉴스] 영국 Ecotricity 가스 비건 인증…혐기성 소화 원료 따져
+   - [https://www.2news.co.kr/] 오사카가스, 미국산 바이오메탄 미쓰이부동산 상업시설에 공급
    - [서울Pn] 환경부·인제군·현대건설, 가축분뇨 통합 바이오가스화 추진 협약 체결
+   - [서울Pn] [보도자료] 가축분뇨 공동자원화 에너지화 시설 현장간담회
    - [아시아투데이] 바이오가스시설 착공 지연에 목포시 재정부담 가중
-   - [https://www.2news.co.kr/] 스코틀랜드 3개 지역, 바이오메탄으로 가스 수요 100% 충당 가능할까…SGN "18억 파운드 민간투자 유치 가능"
-   - [Biomass Magazine] Waga Energy and The Balkema Companies launch a second RNG project in Indiana
+   - [CHEManager] Secant Fuel Turns Landfill and Digester Gas into Low-Carbon Methanol
    - [S&P Global] Platts launches AIB unsubsidized manure and AIB unsubsidized waste European biomethane GO assessments from Dec. 1
-   - [The Economic Times] Emami Group to invest ₹2,000 crore in compressed biogas business across four states
-   - [Irish Independent] Planning application for Cork biogas plant declared invalid by council
    - [PotatoPro] Finnish Firms Plan to Store 4,000 Tonnes of Fire-Damaged Seed Potatoes Under Snow for Biogas
+   - [Renewables Now] Waga Energy to build 120 GWh landfill gas RNG unit in Indiana
+   - [energynews.pro] Energinet brings Denmark into the AIB Gas Scheme for biomethane
    - [Bioenergy Insight Magazine] New UK-India centre puts anaerobic digestion at heart of research
+   - [Bioenergy Insight Magazine] Tokyo Gas takes Japan’s first biomethane cargo from Malaysia
    - [The Nation Newspaper] Expert calls for rural biogas investments
+   - [Chemical Industry Digest] Refex Sustainability Solutions to Develop Compressed Biogas Projects in Tamil Nadu
    - [The Scotsman] ‘Biomethane islands’ could produce enough renewable gas for three Scots regions
-   - [Newswav] Gas Malaysia supplies certified biomethane for Japan BioLNG sale
-   - [Urban Acres] Bengaluru organic waste project targets biogas, fertiliser
-   [요약] 4/4건
->> data/news_biogas.json, history/news_biogas_20261202.json 저장
+   [요약] 5/5건
+>> data/news_biogas.json, history/news_biogas_20261203.json 저장
