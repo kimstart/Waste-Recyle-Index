@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 06:08",
+ "updated": "2026-12-04 10:24",
  "items": {
   "rec": {
    "name": "REC 현물",
@@ -185,10 +185,10 @@
    "name": "EU 배출권(EUA)",
    "item": "실물 EUA ETC",
    "unit": "€/톤",
-   "date": "2026-12-03",
-   "value": 81.43,
-   "prev_date": "2026-12-02",
-   "prev_value": 80.41,
+   "date": "2026-12-02",
+   "value": 80.41,
+   "prev_date": "2026-12-01",
+   "prev_value": 79.19,
    "src": "Yahoo Finance (SparkChange Physical Carbon EUA ETC, LSE)",
    "spark": [
     85.66,
@@ -212,10 +212,9 @@
     80.62,
     80.18,
     79.19,
-    80.41,
-    81.43
+    80.41
    ],
-   "krw_t": 116509
+   "krw_t": 115050
   }
  },
  "extra": {
