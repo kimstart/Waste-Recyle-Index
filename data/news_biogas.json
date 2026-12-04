@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04 20:06",
+ "updated": "2026-12-05 00:07",
  "domestic": [
+  {
+   "title": "하수 바이오가스 실록산은 왜 연소 전에 제거할까",
+   "source": "비건뉴스",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=416383",
+   "pub": "2026-12-04 22:51",
+   "more": 0,
+   "summary": "하수처리 과정에서 나온 바이오가스에서 실록산을 연소 전에 제거하는 이유는 연소 때 생기는 고체 물질이 엔진과 후단 설비에 쌓일 수 있기 때문이다. 설비에 따라서는 가동 중단과 유지관리 부담으로 이어질 수 있다. SCAQMD 자료에 따르면 실리카가 촉매의 활성 부위에 쌓이면 촉매 효율이 떨어질 수 있어, 촉매를 사용하는 설비에서는 연소 전 가스 정제가 특히 중요하다."
+  },
   {
    "title": "GHG 프로토콜, 바이오메탄 인증서 명확한 설명 추가",
    "source": "가스신문",
@@ -28,32 +36,60 @@
  ],
  "overseas": [
   {
-   "title": "Why Mass Spectrometry is Important for Real-Time Biogas Quality Monitoring",
-   "source": "AZoM",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1RWVTVEE3SlZsajhvTkRyV3ZmX0ZRdW8zaWphX3FnckJNYzBsSUdMR09ka1V4Yl85UkZXMUwyT0drZDFGNXpnQ3dwZ3paUFVkZHIzeTRkT09EcU81MFE?oc=5",
-   "pub": "2026-12-04 01:59",
+   "title": "WATCH: Tipperary locals continue fight against proposed biogas plant",
+   "source": "Tipperary Live",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTUtaGFQTTY0NE9Nam1ieU82SjVFRF85cHplaHE1SDZEM0ZWVGxoaTFlZzlsUzRMZlVRM0NmZ3hVTjRBZk9adEVxVFdxdXdodXlnVll3ODRHNk96Yl85OTRuUEh0bmU4VDQ3VGdzSTc0THktUGhuTld6cXM0cGhUaW1ja1BTMjJOY1lXUlZXRDdmdjBjdHNybTVDVzNWYUNaVEpqMFBqRF9pWG0xb1NXaEJjMlJsWTIwVEZENmJtVDZCZw?oc=5",
+   "pub": "2026-12-04 00:26",
    "more": 0
   },
   {
-   "title": "Goa rolls out CBG policy, plans five biogas plants",
-   "source": "The Goan",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMVhyWENxUDR5cG13bU45by1vUV9FSHZ1NFJVWk5JcF84NHp0QXV5dWk3MU5ZRnh0RWt6QVd3TjhrZF9zRE9UMG1ac0dkdjMxRHE1bFV3c0dMNG4yNExuOFBUV0lfMVpZVmNoczk3V21YVG9NbXZTZlZQX3M1QlZqcUdYa3dmUHZxY3NuWHVVajlKVlUxZHdkdVRn?oc=5",
-   "pub": "2026-12-03 04:42",
+   "title": "Madhya Pradesh Govt Plans to Make Gaushalas Self-Reliant Through Biogas, CBG and Cow-Based Products",
+   "source": "Indian Masterminds",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0RtT0lDSmlxTzRFakx3VFlkUi1Ua1lWd1QtX0lodzVXZVpVQmhtZ2RpV0ZpZTRoNmhwUWFUTE8xREh3ZGcwTUJxZnlibFVmNmtEUWphZkI3QmJOS2pNcDZPdkdyaXZqQUNIWWJsOWtqYzIyYTFldG8tQkVTc2NCQ09wT0x1dEdqNVZ6UHJzT2dnM2FEV0dMN3RmLWdDaXBqX0JiSDk3YVhUM0NpdmhB?oc=5",
+   "pub": "2026-12-03 21:47",
+   "more": 0
+  },
+  {
+   "title": "New biomethane plants come online in Tuscany and Piedmont",
+   "source": "Bioenergy Insight Magazine",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUTRDR2gzMnBNY1NVeDFTdlpCc0ZQREVycmVrQkQ3MjVQTlgyWXBuamloMHNDS3hrT3JRQ1JCUDhrNDFEQXBOa3pNZE0tTnBsVThaaHVySEhxLWlWTkRCbmw2Tm9LWDBEU1IyTndiSXlNdzdrdUY4LW9ZT1JjbHZDaWpGZG5QYjdQZy1JRDlaZC10ZFNKdlZ3bHp3?oc=5",
+   "pub": "2026-12-03 19:43",
    "more": 1
   },
   {
-   "title": "Biomethane could fully supply three Scottish regions, says SGN",
-   "source": "gasworld",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlhxQzBKRTRzclpOM1RlakNzSWtYdEZCS09mMjZSZWRwaWs3Zl9XbVRkSGhKaDQ1X3g3U29GQnBJWG9USG5BZjFrN21LS3ZzYUZZdV91S3pRYUtFUmZNdDNXbXdZUUVGemhXMXE2cGdSZHVTb0Z2dUlTQ0NKU2kzbkJVQWlLMkh6Q21xLWhTZU13Y1Fqa2NDSmxmNDV3Y3J1TGVHdnFwZHFnQ0hXZmc?oc=5",
-   "pub": "2026-12-02 21:21",
+   "title": "Gasum opens new biogas filling station in Vestby, Norway",
+   "source": "Cision News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnFIdkltbnBudWZaTEhwazZlRi1GOXRGUUh3M3ZucWFqV3pMVXdGS0hORF9DMDgyWVo1cERzbktXMHB4U2RHRXA0X2hzMmprZUc0ZlZreVdWZmVNSTJ0YTFZZDVsa2puQ0t4QjlOeU9zQS1uYnZmT19TTDFtSFpxWVRVZTRSX25OTF94a0V2cHVWMTVSUmQ5cTlKNnpwQQ?oc=5",
+   "pub": "2026-12-03 18:00",
    "more": 0
   },
   {
-   "title": "Monaghan communities left at ‘severe disadvantage’ on Biogas developments due to lack of planning guidelines",
-   "source": "Irish Independent",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTHlqNjVwSjNCbVZwalJTd2dJZXJkaWNSeUtDYl9Da0tzbFNVUG9FMHB2cjV6Z3R4X1QtWEVSVUxWdUpUcEtxSnV6eHI4czJ0a1FxR0ZRbFNLeXlEdXhiMzdZVGVvQ0g0N1NFcGRZTUVZWnV1S1N1b1VpUWc3RU9jSldKenI4LW9qWnI3ajJOMF92cXhKMkRlbkpfcEFzY0p4RWlwblRONnk3RVotVm04ekFuSDZCcmpMUFRTU2NFeTh2Y2hFM01HVHRxWU5UUDdTeUROU2NIbjlKWnN2LVlzblNNdXJfVlp5MVhXVndlSG5BaFd0TmV2YkZn?oc=5",
-   "pub": "2026-12-02 20:00",
-   "more": 2
+   "title": "AIEngineer raises $210K to lift India's biogas plant yields",
+   "source": "Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2tQR21xWEV1S0RFME1JOGRFLWRMel8wc1R4UkRnRlhuNi1KWlg5V3hCaUl1bzkzTjhzV0RmUE1JSHY4UWdNZmx4TWg0aVVRNkg3Vmw3dkVCVVQ1dUxrWThweWJoN1hqbDFHeDdVZjJZa2YtTmxWU00wVFNPemt4YlpqTkRpS3A3VVZaWkFhSFlVcVRTRjRB?oc=5",
+   "pub": "2026-12-03 16:58",
+   "more": 0
+  },
+  {
+   "title": "European Biomethane Trading Conference",
+   "source": "European Biogas Association",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBbUtFbF9NTkEyTk1qWDBUNUJrZXNuM3dZRGFRZ0VPdjZzYXdMN3ZYRW53YVZNT3ZiaUd4b2ROUjRKUnhTMVpXWW5fUG1lbE5OTWp3bFh0VHdmb3JGQmxyWUdn?oc=5",
+   "pub": "2026-12-03 00:11",
+   "more": 6
+  },
+  {
+   "title": "SGN study finds biomethane could fully supply three Scottish regions",
+   "source": "Bioenergy Insight Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3FLWU5pWDY1VjJtWTVnWHJSM1puN2dsc0pHeXRpRjJncVRCVEVzT0lfZXVHZGRsbTF0MVVubmxuRFM3NVFQTHlxYTJvV1NIMEJXZG9iZ2VoT2hoMWprb2FnTkNKRzVtQjVWamtOMnh0ZmhZTHhKeVpnLXFKZVdPT2xqNHZVRVNLM3dKLXQwYzlzRXYtNEppTEtzRXVnWGhDMXgwMVdvb1Y?oc=5",
+   "pub": "2026-12-02 19:41",
+   "more": 1
+  },
+  {
+   "title": "State Minister for Sports inaugurates biogas plant and visits stadium in Noakhali",
+   "source": "dhakamagazine.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYS1BTDZLTDRmZ2lBcEh4djhfQUNRRkQ0X2g4SWJEd2wzcUJtSmZIajhiRy0zQWx1RlRsYW1SeEZpd2NzeVItSjdOUTVFWTJubVRvMmd1OHVVbTA3eGp4SnZubnBDcTFvSTd3U0hlV1E4cE5CZkM0dTZLanJ4RE13ejNZdG1RdGJ4Vl9VcDdGbHc1QmNtcWFldWJyRG40MFNrRmU0aG9aQkQ0UEM3a0pUQjVPN0pna21HZDd1RHNFNmVBQWR2V3c?oc=5",
+   "pub": "2026-12-02 19:32",
+   "more": 6
   },
   {
    "title": "Secant Fuel Turns Landfill and Digester Gas into Low-Carbon Methanol",
@@ -63,39 +99,11 @@
    "more": 0
   },
   {
-   "title": "Longford residents invited to have their say on proposed anaerobic digester",
-   "source": "Longford Leader",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdGNuYjNIQnJmWk1CRjNsRjZwYW5NSnJnTFZaLWpTd3hOVDhaVnRPaUJxUjlzMEF4YkxnTVp2TU9Sa1JkblRWUTVOQTlMeTVxM1hRTEdBaUtFWnJVcHU0Mkp1VGpPa0hSVGpzVFBGNXNFRm5yZ0xEZGtud2FobzNkU0JhTHFsZDVqRGQxai1OeUM1bGV4dWxNR2djQTlvV2JQVG04UGZRd0QwNlZjMHJpcGRKbGtid3VoMjg3cVhlZEtjbHlXeE5xaQ?oc=5",
-   "pub": "2026-12-02 00:00",
-   "more": 1
-  },
-  {
-   "title": "Biogas from farm waste can offer clean energy and organic fertiliser – building a value chain in rural South Africa",
-   "source": "The Conversation",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMVZOZTFxbTk1NGE2bWZQQXBEZUx2eGdJbEJYVEhOeURVZTk0cEhZc1ZYTUJ2Um8tVkJpTEpXYi04dHdrTnZ3RmJYN1J1LWZDbEdiNXczZEg5TUFPc25yWVhlRjVPWUQ2S0l2TUp5NmZLMEVtTURDcjlBU2l6V3JWWWRZUzI1NEFZY0R2cmtIX3h2eUJxSHg4QmxWbnhLdzBvajdkTjN5dF95cDdBNVFnbGkzR1ItUy1qXzhnbHNxcGxHWDJXQVlRdk1UeDUxSmU1Vk5XeV9pOUNQd1BXWmpDbmt3?oc=5",
-   "pub": "2026-12-01 23:25",
-   "more": 1
-  },
-  {
-   "title": "Platts launches AIB unsubsidized manure and AIB unsubsidized waste European biomethane GO assessments from Dec. 1",
-   "source": "S&P Global",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPQmZONG5vVHhlZHlqNEhNV0h3c0lkU0x3Vjg0cWxFV2lHd0E0V1NYSE9ZZjY4VXgzWUdfNEplMnZpa1FKUjBiZzJ2eFFmc0FKUlgyeFhDa2J0LUlaY01TNW4wWmJCVlFLZEdQUUdQdm5hS3Y3WUJJMnFfRnA2OGY4SW5qOF9yc0pEV2lIeEI2OWtRb3ZBT09fU1NsOTVtWmFjSjF5eWZ1VHBVM0Q1ckRnX0NBR2ZYNmdFZ2FBcFNFclJGWHg4UEs0cWlJcFIxUHBSb09GTUVsSmQ4VzlpSFVDb0xud0M5bnBMbDhBQ24zWU9OQlhTOXJxc2ltaHZQUmhmS3JlNGRmZG80eU1Db3c1cXdpU0xhSUFwcmh3ZjBaNklnYk43a2pvUEpuS29jeGc?oc=5",
-   "pub": "2026-12-01 23:02",
-   "more": 4
-  },
-  {
-   "title": "Biomethane study identifies potential for Scotland’s gas network",
-   "source": "Trending Now Sustainable Construction",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZGhlUTM0UzJqMjMzOWw2ZXNWSF9xUkg5Q1dKOEgtMkdFcmJ3UUdYdjZrNzl6d3kyel9pQnhlYktPRnZZYmNQVV9HSHhyMlgxSWlTbUUybkNuVGlfbE15aWhKazNvUkdJTnFaVWNPSS1uaWRUd0Y2aEZYQ1YxT3VwNXVINU5vamF2QWNOQzFsRnJYRF9vTDBENVFROTJld2UzUS1tdk9GOGpIYmtaTnZIa1FXQW0tMFY0TDB1d0puYUxrLXBZY3Z0NEhVWTF5VDd3TDkyZmZjV24zbFpiLUZGa0hoWUJEWjc0eWFtZXlYcDJmc2JNYVhsZXBjYi0xaVE4WW03cUJqelFuUWdEUWRyOUlwdkJTSkdjb25XYjMxSldzUEN5Z1FvQzRFa1pQWHI5M3o2a1RNU05YVG8?oc=5",
-   "pub": "2026-12-01 21:48",
-   "more": 3
-  },
-  {
-   "title": "Emami Group enters compressed biogas market, plans to invest Rs 2,000 crore across West Bengal, Tamil Nad",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNRXQ2alVabDVrUTQ3dWpzQi1tbWhiREdnSG9jNXdmMzktSThZd2Z4RTJEVDB4LU5BNlFQVW5ibDZ2Y0lRNTBQZHUwV1lMWUEzejhUemdqaDYtWDlDUDRzR1ptOG0ydWJaaHRZdXNDNDBQTXQyT0lCODNsSmFKTk5JS1VwVjV2ZzYwbWViUG9yZ1V2LXM5MWZFNklmOEZERHctc1FvU1ZBSlU4ZDBITU9VRGdKX25meTRFdzNMUTV3R193TDhuZF8xTDEzMnp1V1VUam9GdDVJYzlJYjI3dnlDZnVwYW1JcUl6clp4Uk1HUmNHbFY2YVhaUGxsakZEbXpnNmFOZUIxemV1cWFPdGR2TkdiMDBpcnR0UWx0UmRqY0lVWjUxRlZZaEJlTFVCWi1WVGNycUxjUE1RdGdFeXVjVHk5RzFvTU1iVGdqTjJXTXFLNjFTSWQyVkxn0gHfAkFVX3lxTFBxOFhRQ3JqSjIwUC1JZVhDWUc0ZEtwU1ltM2VINDc4Tlk3eHVSQUxVT1R2ZjQ3dHpkVm82VnNIN3JsVUNhbHFhbTQyWC1MZmk2NUtFUHZwX2RYQl9SUzlUcmlKaGRqd1VFdlVVQTFiRjIweEduUVQ1RnZGQVZRd3BETDFWamttaHhpWUNNbFVVdUtpcXB5aE1waEhoQUVxUXcwZDg0WVBzazJqVnNwOEh5akNidWtza0dLOFdqWmhZOGQ1eU5FQWZHX0RCUUdBMlB4TzdiX3dHNFBmbFhRMkJqc2xiV2pvNDVGbno0aGQtbzBxVmFINk93WGJveTlqSzhyRE5oeXk5dkVKYzdMR0Q3Nkhac0pLWHpONU9Yd2hxT2pDSWhEN2RDMlFoTlFSdVRmNU1sc0FORFItU0F5NmM2enZ0aEVXR09manJ3dnlvY3p4dGt5dlQwR056WmMxWQ?oc=5",
-   "pub": "2026-12-01 21:26",
-   "more": 15
+   "title": "Emami Group announces entry into compressed biogas sector with planned investment of ₹2,000 crore",
+   "source": "BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaFU2cXR0TDkyckpTRXFTY2lkRnZhTXoySFBrMkNVTWNTMGQ4WFhpRXozUWowZzhlLW83OUM5SkdZT2FsS1hRMHplUHZhN3BVdTRhR0JTeXJWbEk1VVJ3SF80dGpuQm5tZnhTenVxV0VkdkhSMnNzVWhBZFpXdGE5UmlRbUU3QTE3YlktLVc2bnB0T3VXZ3RPWFJGRUdtWWlabm9QWk1QOE00dDNTU1dWMDZsU3pVcWdnSTZzWTd0MzViYmlrUHdsN2VCNVFHVEZrQk1wUi05a0QwWG1kNXhmMFJjTlptcWZJMHREWUFma3U1bE960gH7AUFVX3lxTE1JU2YwUDJxYnl6c3VjaVo3WHFTYUVFeDFvRmMyUV9fY2tGQjNveEplZHRCbF9aZGdiUVpnZHlVbzlOVktaRHpueGFKdFg4cG8wSHlUamE1NzhjdWFPS0p4WnFzUHRXOWp1UV9BeWpaSkpUc1V0OThqLXlxcmJ2R2kyZi1pOWxFRS1ES212NmhlX0V5ek9meXpRMWxESVBPWHdfS21GU1VQdjVVOEdXX1JULUt0bkR6bDZfSE1pT25Hd3g4Q0g1MXZNZS1ET3VUcGtQNWdFSlBNMnlJSmlzLW5FZWhzYXE5RF9Sa0FhYjVMRVlWTm9GU2sxZkNn?oc=5",
+   "pub": "2026-12-02 00:26",
+   "more": 14
   }
  ]
 }
