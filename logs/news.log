@@ -1,111 +1,74 @@
 >> [plastic] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '폐플라스틱' 9건
-   [국내] '재생원료 플라스틱' 3건
-   [국내] '재생플라스틱' 7건
-   [국내] '플라스틱 재활용' 13건
-   [국내] '페트 재활용' 2건
-   [국내] '열분해유' 2건
-   [국내] '화학적 재활용' 3건
-   [국내] '폐비닐' 2건
-   [국내] '재생원료 사용 의무' 0건
-   [국내] '플라스틱 협약' 3건
-   [국내] '순환경제 플라스틱' 2건
-   [국내] '재활용 선별장' 0건
+   [국내] '폐플라스틱' 실패: HTTPError
+   [국내] '재생원료 플라스틱' 실패: HTTPError
+   [국내] '재생플라스틱' 실패: HTTPError
+   [국내] '플라스틱 재활용' 실패: HTTPError
+   [국내] '페트 재활용' 실패: HTTPError
+   [국내] '열분해유' 실패: HTTPError
+   [국내] '화학적 재활용' 실패: HTTPError
+   [국내] '폐비닐' 실패: HTTPError
+   [국내] '재생원료 사용 의무' 실패: HTTPError
+   [국내] '플라스틱 협약' 실패: HTTPError
+   [국내] '순환경제 플라스틱' 실패: HTTPError
+   [국내] '재활용 선별장' 실패: HTTPError
    [국내] 반복 소재어: []
-   [해외] 'rPET' 6건
-   [해외] '"recycled PET"' 9건
-   [해외] '"chemical recycling"' 34건
-   [해외] '"plastic pyrolysis"' 9건
-   [해외] '"recycled content" plastic' 13건
-   [해외] '"plastics treaty"' 10건
-   [해외] '"recycled polypropylene"' 8건
-   [해외] '"plastic recycling"' 30건
-   [해외] 'PPWR recycled' 9건
-   [해외] '"recycled plastic" prices' 17건
-   [해외 전문지] plasticsnews.com 43건
-   [해외 전문지] plasticstoday.com 33건
-   [해외 전문지] packaginginsights.com 13건
-   [해외 전문지] resource-recycling.com 31건
-   [해외 전문지] recyclingtoday.com 29건
-   [해외 전문지] recyclinginternational.com 14건
-   [해외 전문지] sustainableplastics.com 0건
-   [해외 전문지] euwid-recycling.com 10건
-   [해외 전문지] packagingeurope.com 24건
-   [해외 전문지] packaging-gateway.com 21건
-   [해외 전문지] letsrecycle.com 20건
-   [해외 전문지] icis.com 17건
-   [해외 RSS] Recycling Today 2건
-   [해외] 전문지 외 제외: AZoCleantech, Africa Private Equity News, Bangladesh Sangbad Sangstha (BSS), Bioengineer.org, ChemEngOnline, Chemical Industry Digest, Cosmetics Business, DD News, Dealroom, Disney Plus, EnviroNews Nigeria, Fidelity Investments, FoodBev Media, Grocery Trade News, Hydrocarbon Processing, IO+, Indian Chemical News, P.M.EXPRESS, PR Newswire, Plastics Technology, Tech Times, The Allegheny Front, The Guardian, The New Nation, Waste Management Review, WebWire, Wisevoter, edie
->> [plastic] 국내 46건 → 12건, 해외 402건 → 9건
-   - [비건뉴스] 이탈리아, 음료병 재생원료 기준 미달에 톤당 500유로 과태료
-   - [IndexBox] 2024년 화학적 재활용 특허 출원 6% 감소, 2017년 이후 첫 감소 - 뉴스 및 통계
-   - [패트론타임스] 영종하늘도시 ‘쓰레기 산’ 행정대집행 예고… 대안으로 떠오른 ‘연속식 열분해 청소차
-   - [뉴시스] 페트병과 폐플라스틱으로 꾸민 업사이클 패션
-   - [전자신문] 대륜이앤티, 폐플라스틱을 산업용 소재로…재생수지·기능성 컴파운드 개발 강화
-   - [https://technovalue.com/] 버려지던 '꿈의 소재' 탄소섬유, 재활용하면 탄소를 줄인다
-   - [세계일보] 이레스, 재활용 플라스틱 컵 250개 활용한 ‘에코잡초블럭’ 공개
-   - [비건뉴스] 성동구, 폐플라스틱 열쇠고리 만들기…가족 6팀 모집
-   - [3Druck.com] 3D 프린팅: TH Köln, 산업용 재활용 플라스틱 개발
-   - [이뉴스투데이] KTR, 국내 포장재 기업 유럽 수출 지원
-   - [임팩트온] 국제 플라스틱 협약 새 협상 문서 공개…생산 규제·적용 범위 놓고 이견
-   - [경인매일] 광명시, 폐플라스틱 빨대 활용 ‘탄소중립 우산 만들기’ 실시
-   - [Plastics News] PE prices flatten as resin buyers weigh risks heading into 2027
-   - [Resource Recycling] Pushing back on plastics recycling myths
-   - [Packaging Europe] A full recap of the Packaging and Packaging Waste Regulation in 2026
-   - [ICIS] RES inaugerates 15,000 tonnes/year Italy pyrolysis oil plant
-   - [Plastics News] Amcor sees opportunities within PPWR, EPR
-   - [ChemAnalyst] Plastic Energy Targets 10,000-Tonne Capacity at Seville Recycling Plant by 2028
-   - [Packaging Insights] Mondelēz’s Cadbury targets Christmas packaging waste with advent calendar redesign
-   - [Packaging Europe] EU Council and Parliament simplify PPWR’s authorized representative rules
-   - [Plastics News] Green groups call new plastics treaty text a holiday gift to industry
-   [요약] 실패 HTTPError: 3D 프린팅: TH Köln, 산업용 재활용 플라스틱 개발
-   [요약] 실패 HTTPError: KTR, 국내 포장재 기업 유럽 수출 지원
-   [요약] 9/12건
+   [해외] 'rPET' 실패: HTTPError
+   [해외] '"recycled PET"' 실패: HTTPError
+   [해외] '"chemical recycling"' 실패: HTTPError
+   [해외] '"plastic pyrolysis"' 실패: HTTPError
+   [해외] '"recycled content" plastic' 실패: HTTPError
+   [해외] '"plastics treaty"' 실패: HTTPError
+   [해외] '"recycled polypropylene"' 실패: HTTPError
+   [해외] '"plastic recycling"' 실패: HTTPError
+   [해외] 'PPWR recycled' 실패: HTTPError
+   [해외] '"recycled plastic" prices' 실패: HTTPError
+   [해외 전문지] plasticsnews.com 실패: HTTPError
+   [해외 전문지] plasticstoday.com 실패: HTTPError
+   [해외 전문지] packaginginsights.com 실패: HTTPError
+   [해외 전문지] resource-recycling.com 실패: HTTPError
+   [해외 전문지] recyclingtoday.com 실패: HTTPError
+   [해외 전문지] recyclinginternational.com 실패: HTTPError
+   [해외 전문지] sustainableplastics.com 실패: HTTPError
+   [해외 전문지] euwid-recycling.com 실패: HTTPError
+   [해외 전문지] packagingeurope.com 실패: HTTPError
+   [해외 전문지] packaging-gateway.com 실패: HTTPError
+   [해외 전문지] letsrecycle.com 실패: HTTPError
+   [해외 전문지] icis.com 실패: HTTPError
+   [해외 RSS] Recycling Today 3건
+   [해외] 전문지 외 제외: 
+>> [plastic] 국내 0건 → 0건, 해외 3건 → 1건
+   - [Recycling Today] Suntory’s La Casera switches to 100 percent rPET bottles
+   [요약] 0/0건
 >> data/news_plastic.json, history/news_plastic_20261205.json 저장
 >> [biogas] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '바이오가스' 4건
-   [국내] '바이오메탄' 1건
-   [국내] '바이오가스 생산목표제' 1건
-   [국내] '유기성폐자원' 1건
-   [국내] '음식물류폐기물 바이오가스' 0건
-   [국내] '가축분뇨 바이오가스' 0건
-   [국내] '혐기성소화' 0건
-   [국내] '하수슬러지 바이오가스' 0건
-   [국내] '바이오가스화시설' 1건
-   [국내] '음식물쓰레기 처리' 0건
+   [국내] '바이오가스' 실패: HTTPError
+   [국내] '바이오메탄' 실패: HTTPError
+   [국내] '바이오가스 생산목표제' 실패: HTTPError
+   [국내] '유기성폐자원' 실패: HTTPError
+   [국내] '음식물류폐기물 바이오가스' 실패: HTTPError
+   [국내] '가축분뇨 바이오가스' 실패: HTTPError
+   [국내] '혐기성소화' 실패: HTTPError
+   [국내] '하수슬러지 바이오가스' 실패: HTTPError
+   [국내] '바이오가스화시설' 실패: HTTPError
+   [국내] '음식물쓰레기 처리' 실패: HTTPError
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 40건
-   [해외] 'biogas' 65건
-   [해외] '"renewable natural gas"' 10건
-   [해외] '"anaerobic digestion"' 18건
-   [해외] 'biomethane price' 17건
-   [해외] '"guarantees of origin" biomethane' 4건
-   [해외] 'biomethane grid injection' 4건
-   [해외] 'RNG landfill gas' 9건
-   [해외 전문지] bioenergy-news.com 13건
-   [해외 전문지] gasworld.com 36건
-   [해외 전문지] endswasteandbioenergy.com 2건
-   [해외 전문지] argusmedia.com 4건
-   [해외 전문지] qcintel.com 4건
-   [해외 전문지] biomassmagazine.com 16건
-   [해외 전문지] europeanbiogas.eu 1건
-   [해외 전문지] biogasworld.com 0건
-   [해외 전문지] montelnews.com 5건
-   [해외 전문지] wastedive.com 10건
->> [biogas] 국내 8건 → 4건, 해외 258건 → 10건
-   - [비건뉴스] 하수 바이오가스 실록산은 왜 연소 전에 제거할까
-   - [가스신문] GHG 프로토콜, 바이오메탄 인증서 명확한 설명 추가
-   - [아주경제] [NNA] 인도 에마미 그룹, 압축 바이오가스 분야에 진출
-   - [아시아투데이] 목포시, 바이오가스 생산실적 구매비 예견하고도 본예산 미편성…추경 의존
-   - [Tipperary Live] WATCH: Tipperary locals continue fight against proposed biogas plant
-   - [Indian Masterminds] Madhya Pradesh Govt Plans to Make Gaushalas Self-Reliant Through Biogas, CBG and Cow-Based Products
-   - [Bioenergy Insight Magazine] New biomethane plants come online in Tuscany and Piedmont
-   - [Cision News] Gasum opens new biogas filling station in Vestby, Norway
-   - [Dealroom] AIEngineer raises $210K to lift India's biogas plant yields
-   - [European Biogas Association] European Biomethane Trading Conference
-   - [Bioenergy Insight Magazine] SGN study finds biomethane could fully supply three Scottish regions
-   - [dhakamagazine.com] State Minister for Sports inaugurates biogas plant and visits stadium in Noakhali
-   - [CHEManager] Secant Fuel Turns Landfill and Digester Gas into Low-Carbon Methanol
-   - [BusinessLine] Emami Group announces entry into compressed biogas sector with planned investment of ₹2,000 crore
-   [요약] 4/4건
->> data/news_biogas.json, history/news_biogas_20261205.json 저장
+   [해외] 'biomethane' 실패: HTTPError
+   [해외] 'biogas' 실패: HTTPError
+   [해외] '"renewable natural gas"' 실패: HTTPError
+   [해외] '"anaerobic digestion"' 실패: HTTPError
+   [해외] 'biomethane price' 실패: HTTPError
+   [해외] '"guarantees of origin" biomethane' 실패: HTTPError
+   [해외] 'biomethane grid injection' 실패: HTTPError
+   [해외] 'RNG landfill gas' 실패: HTTPError
+   [해외 전문지] bioenergy-news.com 실패: HTTPError
+   [해외 전문지] gasworld.com 실패: HTTPError
+   [해외 전문지] endswasteandbioenergy.com 실패: HTTPError
+   [해외 전문지] argusmedia.com 실패: HTTPError
+   [해외 전문지] qcintel.com 실패: HTTPError
+   [해외 전문지] biomassmagazine.com 실패: HTTPError
+   [해외 전문지] europeanbiogas.eu 실패: HTTPError
+   [해외 전문지] biogasworld.com 실패: HTTPError
+   [해외 전문지] montelnews.com 실패: HTTPError
+   [해외 전문지] wastedive.com 실패: HTTPError
+>> [biogas] 국내 0건 → 0건, 해외 0건 → 0건
+>> [biogas] 기사가 없어 기존 파일 유지
