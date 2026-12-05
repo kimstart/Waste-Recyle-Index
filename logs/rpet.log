@@ -1,20 +1,3 @@
->> [검색] "rPET" prices 실패: HTTPError
->> [검색] "rPET" price tonne 실패: HTTPError
->> [검색] "recycled PET" prices 실패: HTTPError
->> [검색] "food-grade" rPET pellets 실패: HTTPError
->> [검색] rPET flakes prices 실패: HTTPError
->> [검색] "recycled polymer" prices PET 실패: HTTPError
->> [검색] rPET site:opis.com 실패: HTTPError
->> [검색] rPET site:argusmedia.com 실패: HTTPError
->> [검색] rPET site:spglobal.com 실패: HTTPError
->> [검색] rPET site:chemorbis.com 실패: HTTPError
->> [검색] rPET site:euwid-recycling.com 실패: HTTPError
->> [검색] "PET bales" prices 실패: HTTPError
->> [검색] rPET 가격 실패: HTTPError
->> [검색] 재생 페트 가격 실패: HTTPError
->> [검색] 식품용 rPET 실패: HTTPError
->> [검색] 재생 PET 칩 가격 실패: HTTPError
->> [검색] 페트 플레이크 가격 실패: HTTPError
->> [검색] 재생원료 페트 단가 실패: HTTPError
->> 기사 1건 확인, 자동 추출 0건 추가 (확인 60 · 자동 12)
->> data/rpet.json, history/rpet_20261205.json 저장
+>> [원문] HTTPError: India: PET shipments to EU fall 29% y-o-y in Jan-Sep'26 as r
+>> 기사 3건 확인, 자동 추출 0건 추가 (확인 60 · 자동 12)
+>> data/rpet.json, history/rpet_20261206.json 저장

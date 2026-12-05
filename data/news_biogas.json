@@ -1,13 +1,20 @@
 {
- "updated": "2026-12-05 00:07",
+ "updated": "2026-12-06 00:48",
  "domestic": [
   {
    "title": "하수 바이오가스 실록산은 왜 연소 전에 제거할까",
    "source": "비건뉴스",
    "link": "https://www.vegannews.co.kr/news/article.html?no=416383",
    "pub": "2026-12-04 22:51",
-   "more": 0,
+   "more": 1,
    "summary": "하수처리 과정에서 나온 바이오가스에서 실록산을 연소 전에 제거하는 이유는 연소 때 생기는 고체 물질이 엔진과 후단 설비에 쌓일 수 있기 때문이다. 설비에 따라서는 가동 중단과 유지관리 부담으로 이어질 수 있다. SCAQMD 자료에 따르면 실리카가 촉매의 활성 부위에 쌓이면 촉매 효율이 떨어질 수 있어, 촉매를 사용하는 설비에서는 연소 전 가스 정제가 특히 중요하다."
+  },
+  {
+   "title": "충주시, 바이오가스 활용 에너지 자립률 32% 달성…전국 160개 지자체 평가서 선진 하수행정 입증",
+   "source": "브레이크뉴스",
+   "link": "https://www.breaknews.com/1256977",
+   "pub": "2026-12-04 16:13",
+   "more": 0
   },
   {
    "title": "GHG 프로토콜, 바이오메탄 인증서 명확한 설명 추가",
@@ -16,94 +23,78 @@
    "pub": "2026-12-04 13:26",
    "more": 0,
    "summary": "가스월드에 따르면 온실가스 프로토콜(GHG 프로토콜)이 바이오메탄 인증서에 대한 입장을 명확히 했다. GHG 프로토콜은 2023년 8월 바이오메탄 인증서 회계 처리에 관한 중간 업데이트에 명확한 설명을 추가했다. 프랑스에서는 유럽 에너지 거래소가 2025년에 바이오가스 생산 인증서 등록제를 시작했으며, 이 제도는 천연가스 공급업체가 고객에게 최소한의 바이오메탄 비율을 제공하도록 요구한다."
-  },
-  {
-   "title": "[NNA] 인도 에마미 그룹, 압축 바이오가스 분야에 진출",
-   "source": "아주경제",
-   "link": "https://www.ajunews.com/view/20261203171715915",
-   "pub": "2026-12-03 17:18",
-   "more": 0,
-   "summary": "인도의 복합기업 에마미 그룹은 압축 바이오가스(CBG) 분야에 진출한다고 1일 발표했다. 남부 타밀나두주, 동부 서벵골주와 오디샤주, 북부 우타르프라데시주 등 4개 주에서 향후 5년간 총 약 200억 루피(약 346억 엔)를 투자할 방침이다. 매입 보장과 10년간의 가격 지원이 포함되어 있으며, 예산은 2373억 1000만 루피 규모다."
-  },
-  {
-   "title": "목포시, 바이오가스 생산실적 구매비 예견하고도 본예산 미편성…추경 의존",
-   "source": "아시아투데이",
-   "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001402",
-   "pub": "2026-12-03 13:34",
-   "more": 0,
-   "summary": "전년도 생산목표량·거래단가 등 추계 자료 확보에도 예산 요구 안 해 3일 아시아투데이 취재를 종합하면 목포시는 2027년도 본예산에 2025년도 바이오가스 생산실적 구매 비용으로 5556만원가량을 반영했으나 올해 발생분에 대한 거래비용은 편성하지 않았다. 지난해 목포시의 유기성 폐자원 발생량은 8만1923.7톤으로 바이오가스 생산목표량은 174만8516N㎥였다."
   }
  ],
  "overseas": [
   {
-   "title": "WATCH: Tipperary locals continue fight against proposed biogas plant",
-   "source": "Tipperary Live",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTUtaGFQTTY0NE9Nam1ieU82SjVFRF85cHplaHE1SDZEM0ZWVGxoaTFlZzlsUzRMZlVRM0NmZ3hVTjRBZk9adEVxVFdxdXdodXlnVll3ODRHNk96Yl85OTRuUEh0bmU4VDQ3VGdzSTc0THktUGhuTld6cXM0cGhUaW1ja1BTMjJOY1lXUlZXRDdmdjBjdHNybTVDVzNWYUNaVEpqMFBqRF9pWG0xb1NXaEJjMlJsWTIwVEZENmJtVDZCZw?oc=5",
-   "pub": "2026-12-04 00:26",
+   "title": "Hydron Energy showcases innovative RNG technology at Bailey Landfill",
+   "source": "Biomass Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeHJmcnBxZFdfcW9VWU11X2plX2tVZVdwZ2dxeDRWdWE5RFVZVzZabE43eHByTUtLUXVGaUxWYWFMWk5tZm5CczJQLUctOHRFNEhUeE1qRGFWa1lNVUttRko0MnROTUpsWlRYUHloWFl3ajdFQmZFMVMyb0wtVnBmSHAzTzhUZmdGWDlVOHhEdWFOeHlsbVR5dE1fbVI3Tk1lZzM3bUtVdE8?oc=5",
+   "pub": "2026-12-05 02:47",
    "more": 0
   },
   {
-   "title": "Madhya Pradesh Govt Plans to Make Gaushalas Self-Reliant Through Biogas, CBG and Cow-Based Products",
-   "source": "Indian Masterminds",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0RtT0lDSmlxTzRFakx3VFlkUi1Ua1lWd1QtX0lodzVXZVpVQmhtZ2RpV0ZpZTRoNmhwUWFUTE8xREh3ZGcwTUJxZnlibFVmNmtEUWphZkI3QmJOS2pNcDZPdkdyaXZqQUNIWWJsOWtqYzIyYTFldG8tQkVTc2NCQ09wT0x1dEdqNVZ6UHJzT2dnM2FEV0dMN3RmLWdDaXBqX0JiSDk3YVhUM0NpdmhB?oc=5",
-   "pub": "2026-12-03 21:47",
-   "more": 0
-  },
-  {
-   "title": "New biomethane plants come online in Tuscany and Piedmont",
+   "title": "CEGH launches monthly biomethane price benchmark",
    "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUTRDR2gzMnBNY1NVeDFTdlpCc0ZQREVycmVrQkQ3MjVQTlgyWXBuamloMHNDS3hrT3JRQ1JCUDhrNDFEQXBOa3pNZE0tTnBsVThaaHVySEhxLWlWTkRCbmw2Tm9LWDBEU1IyTndiSXlNdzdrdUY4LW9ZT1JjbHZDaWpGZG5QYjdQZy1JRDlaZC10ZFNKdlZ3bHp3?oc=5",
-   "pub": "2026-12-03 19:43",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWVTUDF5ZTVNckYxRXBMUTdBNzExRGgzLTlDTWhSSlBDQ0I5UzhMNm9PdnZScC1HM1BSUmYtRlFLOEJUWXZxTUloeVAyOHJyVUd3Vm15ZmtZNndBQ2NuR2pMeVRxVTJVdDJHWTZ5aXVjSjM3YW1EYnNyOGpjal9KUlR0WnBRaFFWaF9SVnRB?oc=5",
+   "pub": "2026-12-04 19:58",
    "more": 1
   },
   {
-   "title": "Gasum opens new biogas filling station in Vestby, Norway",
-   "source": "Cision News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnFIdkltbnBudWZaTEhwazZlRi1GOXRGUUh3M3ZucWFqV3pMVXdGS0hORF9DMDgyWVo1cERzbktXMHB4U2RHRXA0X2hzMmprZUc0ZlZreVdWZmVNSTJ0YTFZZDVsa2puQ0t4QjlOeU9zQS1uYnZmT19TTDFtSFpxWVRVZTRSX25OTF94a0V2cHVWMTVSUmQ5cTlKNnpwQQ?oc=5",
-   "pub": "2026-12-03 18:00",
+   "title": "Heygaz Biomethane raises debt financing package to more than €225 million",
+   "source": "energynews.pro",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWdubUJkeDZtNkxpVXI2TjVjekl0S0NqRUF6TUdva25MWUhZSDJIaloyd0FPbE9IQklzcHkxM1RSZFdlUGhJRmk3UmpfSEx0YlFqeGwzLUZvaGdjNXpyWGxXaW1SNlZlZGRDU1J4Vi14S2ZKRGYwd1NwTWVnMW5DdG9kTWlXeEdFVFZib2lQZW96ZS1KWE9ON3lqaWhzN3M?oc=5",
+   "pub": "2026-12-04 16:04",
+   "more": 2
+  },
+  {
+   "title": "HOME BIOGAS W1",
+   "source": "גלובס",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcndkZWhxVWRmeDh6bWh5b3N4M2lKRDFDRHJYM3JNekxsXzNyU0l4eVNCNjJ5RS1YSHUweFh6ZVltTDRhbXJ6R0tVOFNFenRRQzBOTkZwa2x1SWZfWFNLcmU4ZU11anFqZDlNQlJQdFpPeUp2Qi12RDFBd29aeVhXbHZEWGF3S1RYOVg2eVpjU1JmeUdZeVhPZkFlSQ?oc=5",
+   "pub": "2026-12-04 11:55",
    "more": 0
   },
   {
-   "title": "AIEngineer raises $210K to lift India's biogas plant yields",
-   "source": "Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2tQR21xWEV1S0RFME1JOGRFLWRMel8wc1R4UkRnRlhuNi1KWlg5V3hCaUl1bzkzTjhzV0RmUE1JSHY4UWdNZmx4TWg0aVVRNkg3Vmw3dkVCVVQ1dUxrWThweWJoN1hqbDFHeDdVZjJZa2YtTmxWU00wVFNPemt4YlpqTkRpS3A3VVZaWkFhSFlVcVRTRjRB?oc=5",
-   "pub": "2026-12-03 16:58",
+   "title": "California, Pennsylvania and Texas lead states in biogas capacity and capture potential",
+   "source": "Waste Today -",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWU5manJraGJIVTlSdHNwMTl4NWMyVGxSeFdmYTlOUHY2RVlSMWhBeHdPanNjLUdDZGxvWGRqMzQ2Y2o5NjNnLXhNT05pR05xa1lmSGZFaTZTMkdlWmtzUkVoT2gwd3FHcTZvY1paSHVwZ2RaWFlVN2w1Z29XblNBc0xzOElZd3lNYjhJdXU5c0JiWmZhY1lMRGpFdlVrb2EyVG1aM0xEWlBpWkx5bU0wdFpVWDUwS1Z4aURKUEpPSzJqdXFwQnp2blFNQkNKdw?oc=5",
+   "pub": "2026-12-04 00:39",
    "more": 0
   },
   {
-   "title": "European Biomethane Trading Conference",
-   "source": "European Biogas Association",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBbUtFbF9NTkEyTk1qWDBUNUJrZXNuM3dZRGFRZ0VPdjZzYXdMN3ZYRW53YVZNT3ZiaUd4b2ROUjRKUnhTMVpXWW5fUG1lbE5OTWp3bFh0VHdmb3JGQmxyWUdn?oc=5",
-   "pub": "2026-12-03 00:11",
-   "more": 6
+   "title": "Illinois EPA Office of Energy Announces Over $20 Million in Funding for Biomethane Emissions Reduction, Capture, and Utilization Projects",
+   "source": "Radio Monmouth, IL",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRVNsQUp0dzNHMlJ1cGdTMEhNX05JbVYyT0pRU2JJTFFoNzR3MDRMRWo2WjBVZXlyVnltMXRBeTE0YUxMUDRyS3Z1dkkzbjA0bjdwUnJxZTZLYlRob29RaFYxM2cwQUUwdWZVVHRzMmVPM3VFcHBJSElVSFhwaDRVZjZrT0JPQjNNVXM0bXJLU3hRQXh5NFBrNjdzOHNaenJ5cEJ1b05UTWNLTEFGSTR0TzRMYVp3aEFlSDhObnQ5NWdFM0o1aGhsQmxSZExIWjhweFVGS0F1aDZtSnhlOEgwcmtBYUY3ZWlDYW9sb0dHSEttQnRtY0E?oc=5",
+   "pub": "2026-12-03 23:44",
+   "more": 3
   },
   {
-   "title": "SGN study finds biomethane could fully supply three Scottish regions",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3FLWU5pWDY1VjJtWTVnWHJSM1puN2dsc0pHeXRpRjJncVRCVEVzT0lfZXVHZGRsbTF0MVVubmxuRFM3NVFQTHlxYTJvV1NIMEJXZG9iZ2VoT2hoMWprb2FnTkNKRzVtQjVWamtOMnh0ZmhZTHhKeVpnLXFKZVdPT2xqNHZVRVNLM3dKLXQwYzlzRXYtNEppTEtzRXVnWGhDMXgwMVdvb1Y?oc=5",
-   "pub": "2026-12-02 19:41",
+   "title": "Over 16,000 biogas plants operational in Gujarat, 20,000 more targeted: Govt",
+   "source": "The Hawk",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSzdva1RQMnphU3NEVzEzYU1uRGRjLWdlN1VpUkp3RHRvZnBXVmZ0NkpDTE5HZ3BmSkZRdks0amgzZWNhMUtfNEswRTVVczRUMlZFM01kdXFRbjM2dmN3TlkwVG0yUHUydHViTmtUTnlJRnNFV09BRmh2NHJ1OTdoU2ptZUVuME82OENnb3MxSk5ZUnYxOWx4bjVUdGQ2UW0wRkJiMkVTTVBuQmlmUDM1dmFnRWtnUGFPZG9sRC16eHQ?oc=5",
+   "pub": "2026-12-03 22:22",
+   "more": 2
+  },
+  {
+   "title": "‘An anaerobic digestion plant is not an incinerator’ – Sinn Féin TD",
+   "source": "Irish Farmers Journal",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVW1UWGNsR0I5WVpFRk9aX1hBLVJFbXFzcjlKVVdaZFVqdUxsZkk1NEtPTUFXalNtZXl4Yi1zREM5YU5MaGNTN0FIRDhGb3RFVkR3WVRmamxLWDJEXzA0cVMzSlAwNE4zbTZkVjYweVZ4QTB1cHZwZ1hOX2JlSkU4UjVaVDFmOW9BamNWYUQyY0VfMjdFZGhQTGc2NF9PRG81VnpPWGhpZzRUZmozN3g0?oc=5",
+   "pub": "2026-12-03 18:33",
+   "more": 0
+  },
+  {
+   "title": "Goa CBG policy offers incentives for five biogas plants",
+   "source": "urbanacres.in",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBETHRtd3VwZ0NhaDNGY0Q0dEpYYVVhSlAyZGNLOFpIYmlESHFKeDkyYkI4bmZ5OEpHMlB0dW9EM0p5ejMyaGgzcDB4RExaeG5nQkpsRHRCU25idWNuVUJXRXpyVDRwYk5iOG5iaG90WkxCTTJpUmExaA?oc=5",
+   "pub": "2026-12-03 17:07",
    "more": 1
   },
   {
-   "title": "State Minister for Sports inaugurates biogas plant and visits stadium in Noakhali",
-   "source": "dhakamagazine.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYS1BTDZLTDRmZ2lBcEh4djhfQUNRRkQ0X2g4SWJEd2wzcUJtSmZIajhiRy0zQWx1RlRsYW1SeEZpd2NzeVItSjdOUTVFWTJubVRvMmd1OHVVbTA3eGp4SnZubnBDcTFvSTd3U0hlV1E4cE5CZkM0dTZLanJ4RE13ejNZdG1RdGJ4Vl9VcDdGbHc1QmNtcWFldWJyRG40MFNrRmU0aG9aQkQ0UEM3a0pUQjVPN0pna21HZDd1RHNFNmVBQWR2V3c?oc=5",
-   "pub": "2026-12-02 19:32",
-   "more": 6
-  },
-  {
-   "title": "Secant Fuel Turns Landfill and Digester Gas into Low-Carbon Methanol",
-   "source": "CHEManager",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2U1eW5YemlMRndseldzTlBnQXdDUHltRTlxYUlpU0VVUkkzSkJqTTRuOXZDYm42NUJUcUs4YUNsU1VuYlNNZ010RlZtUFdPSFBnVzhveGdLMmV2U3dRUndTLU9nNGlIYmwta3o5N1NLTlRHR1p3bGpLcGJod2gwelRhTTFxQjVrNGZNYnJmR0xkaHJDM0FRY1g4SUMzclNES2gxSzNjWTJKWXZj?oc=5",
-   "pub": "2026-12-02 15:00",
-   "more": 0
-  },
-  {
-   "title": "Emami Group announces entry into compressed biogas sector with planned investment of ₹2,000 crore",
-   "source": "BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaFU2cXR0TDkyckpTRXFTY2lkRnZhTXoySFBrMkNVTWNTMGQ4WFhpRXozUWowZzhlLW83OUM5SkdZT2FsS1hRMHplUHZhN3BVdTRhR0JTeXJWbEk1VVJ3SF80dGpuQm5tZnhTenVxV0VkdkhSMnNzVWhBZFpXdGE5UmlRbUU3QTE3YlktLVc2bnB0T3VXZ3RPWFJGRUdtWWlabm9QWk1QOE00dDNTU1dWMDZsU3pVcWdnSTZzWTd0MzViYmlrUHdsN2VCNVFHVEZrQk1wUi05a0QwWG1kNXhmMFJjTlptcWZJMHREWUFma3U1bE960gH7AUFVX3lxTE1JU2YwUDJxYnl6c3VjaVo3WHFTYUVFeDFvRmMyUV9fY2tGQjNveEplZHRCbF9aZGdiUVpnZHlVbzlOVktaRHpueGFKdFg4cG8wSHlUamE1NzhjdWFPS0p4WnFzUHRXOWp1UV9BeWpaSkpUc1V0OThqLXlxcmJ2R2kyZi1pOWxFRS1ES212NmhlX0V5ek9meXpRMWxESVBPWHdfS21GU1VQdjVVOEdXX1JULUt0bkR6bDZfSE1pT25Hd3g4Q0g1MXZNZS1ET3VUcGtQNWdFSlBNMnlJSmlzLW5FZWhzYXE5RF9Sa0FhYjVMRVlWTm9GU2sxZkNn?oc=5",
-   "pub": "2026-12-02 00:26",
-   "more": 14
+   "title": "Emami Group plans Rs 2,000 crore investment in compressed biogas sector",
+   "source": "Mid-Day",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdDljUDh6REhaOFF5QzVrbml6cTJfbGQ3LV9nbUt2MUdEMVJ6dVE2czZfY3BmeG5DbjJheUUzVDh0MnlqcFdUcllXQWJuTFB6TUs0Z0ZRbXJyTC1UNGstU2VqZ0FlNk9WNm1CU3MwWmM0QTJuSHVXUnYxS3dHUnRoNnFuUWRwOTBYdnlJdVBqVDlUY3pKbDBSVXo2bm0wQUNub194blEwNWZVbXc3NDdMVlRCdmNLemI5a2lOUW45NE1UMTNfMEE?oc=5",
+   "pub": "2026-12-03 04:30",
+   "more": 10
   }
  ]
 }
