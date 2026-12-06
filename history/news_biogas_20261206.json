@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06 00:48",
+ "updated": "2026-12-06 12:20",
  "domestic": [
   {
    "title": "하수 바이오가스 실록산은 왜 연소 전에 제거할까",
    "source": "비건뉴스",
    "link": "https://www.vegannews.co.kr/news/article.html?no=416383",
    "pub": "2026-12-04 22:51",
-   "more": 1,
+   "more": 0,
    "summary": "하수처리 과정에서 나온 바이오가스에서 실록산을 연소 전에 제거하는 이유는 연소 때 생기는 고체 물질이 엔진과 후단 설비에 쌓일 수 있기 때문이다. 설비에 따라서는 가동 중단과 유지관리 부담으로 이어질 수 있다. SCAQMD 자료에 따르면 실리카가 촉매의 활성 부위에 쌓이면 촉매 효율이 떨어질 수 있어, 촉매를 사용하는 설비에서는 연소 전 가스 정제가 특히 중요하다."
   },
   {
@@ -27,6 +27,20 @@
  ],
  "overseas": [
   {
+   "title": "Construction begins on liquefied biogas facility at the Port of Gothenburg in Sweden",
+   "source": "Biomass Magazine",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbHBNQVJZQ3A1WnlmY05QYkJjTVFxWDFyTkxQbHdYNnRidC1lVlgzbnBoekkwRDRvek4wQVl6ek9lcml6VVR2ZGdhQ3ExQnI0MFNUT3dDQ0FTSGkwc0tkUXpRaVgtLU50Ui1TSlEyWEYtZ3BVd0N5bGZ0VDZqclU0RldfWjlkdzRXNUtnTEZlbmdmTC1JcWtuaHZuSFBRSnJaejMyejFHSnlaR2swOENvNEphR09rcFJjSUwtR0RB?oc=5",
+   "pub": "2026-12-05 18:02",
+   "more": 0
+  },
+  {
+   "title": "Mixing plant material with manure may be key to profitable biogas production",
+   "source": "Biomass Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRGxVamwxWjMtZDcwbXVSZUxlbE0tTnNYcU1Gd2U5MlRDc09sSmhsV3N2SDl1ci1hZmdtZ0NsY29OUVFmY3Z0U3Nsa29NMWJsQlBqLVFjbHc1Q3FFWmdzRnB6MEdiRHhDYzNqNVZxQ2IxZVJ1VVFFUFBzV0s4TFQ4V2NkbmxPTElkbUUyeGhhNEpkb1ZxTlpJZDFieHhXbDdTYVhTX2Zxbjh1Y0diWVdUUVJrMA?oc=5",
+   "pub": "2026-12-05 05:41",
+   "more": 0
+  },
+  {
    "title": "Hydron Energy showcases innovative RNG technology at Bailey Landfill",
    "source": "Biomass Magazine",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeHJmcnBxZFdfcW9VWU11X2plX2tVZVdwZ2dxeDRWdWE5RFVZVzZabE43eHByTUtLUXVGaUxWYWFMWk5tZm5CczJQLUctOHRFNEhUeE1qRGFWa1lNVUttRko0MnROTUpsWlRYUHloWFl3ajdFQmZFMVMyb0wtVnBmSHAzTzhUZmdGWDlVOHhEdWFOeHlsbVR5dE1fbVI3Tk1lZzM3bUtVdE8?oc=5",
@@ -45,42 +59,28 @@
    "source": "energynews.pro",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWdubUJkeDZtNkxpVXI2TjVjekl0S0NqRUF6TUdva25MWUhZSDJIaloyd0FPbE9IQklzcHkxM1RSZFdlUGhJRmk3UmpfSEx0YlFqeGwzLUZvaGdjNXpyWGxXaW1SNlZlZGRDU1J4Vi14S2ZKRGYwd1NwTWVnMW5DdG9kTWlXeEdFVFZib2lQZW96ZS1KWE9ON3lqaWhzN3M?oc=5",
    "pub": "2026-12-04 16:04",
-   "more": 2
-  },
-  {
-   "title": "HOME BIOGAS W1",
-   "source": "גלובס",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcndkZWhxVWRmeDh6bWh5b3N4M2lKRDFDRHJYM3JNekxsXzNyU0l4eVNCNjJ5RS1YSHUweFh6ZVltTDRhbXJ6R0tVOFNFenRRQzBOTkZwa2x1SWZfWFNLcmU4ZU11anFqZDlNQlJQdFpPeUp2Qi12RDFBd29aeVhXbHZEWGF3S1RYOVg2eVpjU1JmeUdZeVhPZkFlSQ?oc=5",
-   "pub": "2026-12-04 11:55",
-   "more": 0
-  },
-  {
-   "title": "California, Pennsylvania and Texas lead states in biogas capacity and capture potential",
-   "source": "Waste Today -",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWU5manJraGJIVTlSdHNwMTl4NWMyVGxSeFdmYTlOUHY2RVlSMWhBeHdPanNjLUdDZGxvWGRqMzQ2Y2o5NjNnLXhNT05pR05xa1lmSGZFaTZTMkdlWmtzUkVoT2gwd3FHcTZvY1paSHVwZ2RaWFlVN2w1Z29XblNBc0xzOElZd3lNYjhJdXU5c0JiWmZhY1lMRGpFdlVrb2EyVG1aM0xEWlBpWkx5bU0wdFpVWDUwS1Z4aURKUEpPSzJqdXFwQnp2blFNQkNKdw?oc=5",
-   "pub": "2026-12-04 00:39",
-   "more": 0
-  },
-  {
-   "title": "Illinois EPA Office of Energy Announces Over $20 Million in Funding for Biomethane Emissions Reduction, Capture, and Utilization Projects",
-   "source": "Radio Monmouth, IL",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRVNsQUp0dzNHMlJ1cGdTMEhNX05JbVYyT0pRU2JJTFFoNzR3MDRMRWo2WjBVZXlyVnltMXRBeTE0YUxMUDRyS3Z1dkkzbjA0bjdwUnJxZTZLYlRob29RaFYxM2cwQUUwdWZVVHRzMmVPM3VFcHBJSElVSFhwaDRVZjZrT0JPQjNNVXM0bXJLU3hRQXh5NFBrNjdzOHNaenJ5cEJ1b05UTWNLTEFGSTR0TzRMYVp3aEFlSDhObnQ5NWdFM0o1aGhsQmxSZExIWjhweFVGS0F1aDZtSnhlOEgwcmtBYUY3ZWlDYW9sb0dHSEttQnRtY0E?oc=5",
-   "pub": "2026-12-03 23:44",
    "more": 3
   },
   {
-   "title": "Over 16,000 biogas plants operational in Gujarat, 20,000 more targeted: Govt",
-   "source": "The Hawk",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSzdva1RQMnphU3NEVzEzYU1uRGRjLWdlN1VpUkp3RHRvZnBXVmZ0NkpDTE5HZ3BmSkZRdks0amgzZWNhMUtfNEswRTVVczRUMlZFM01kdXFRbjM2dmN3TlkwVG0yUHUydHViTmtUTnlJRnNFV09BRmh2NHJ1OTdoU2ptZUVuME82OENnb3MxSk5ZUnYxOWx4bjVUdGQ2UW0wRkJiMkVTTVBuQmlmUDM1dmFnRWtnUGFPZG9sRC16eHQ?oc=5",
-   "pub": "2026-12-03 22:22",
+   "title": "Miranda House sets up biogas plant to process 50-60 kg kitchen waste daily; over 200 students placed",
+   "source": "ThePrint",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa20tQ1Q3N1hrT29NbzNTQlpJa0owSC0zM2dBOWdKaFk3ZmhIM1hGejkxRVFpdmhIbWZkUC1tREJHa1hydFpqQm1rUklhbk5BWk95UDJyN0tLbVhsc0llaERJSktVcUIzZ0RiNlluZEJsUlJPTW5RS3AzaGQ4TGtfVF9TMlhucDlzb3RCQmxkVVE5RTJhTDF4cVRSZ3RYNzdWaWJnX0JsNDZSSEtRZ1BGdzFnVlVIbTNLRDhKY2hlZFlab2dkVVAwWDB2WjdVLXfSAdQBQVVfeXFMUHN4SUxlSjgtRUJUclRPb0hvT3o1QjEteGt6YlFQMnV1UjB5cmdOMFpnNlpGd2tYTGh2U0p6RXBISGpKTlJ0aWxaRV9xSDFnZmZ1RVppc213bVJLQTdhVHJWZmc5ekxqaEhjc1JiTTRuVG5lb29OcnRHd2FLVHB6cDNVSzU5RTVtckNUZHdoUG9SMGlLNjdaYmcxNXpXTTJTZWdPVTZUWVVxOHlXczZjeGNYc0NDV3poRjBEUDgwN00yVkZDZGVES01maV9PNE9yYnpRaGw?oc=5",
+   "pub": "2026-12-03 22:54",
    "more": 2
   },
   {
-   "title": "‘An anaerobic digestion plant is not an incinerator’ – Sinn Féin TD",
-   "source": "Irish Farmers Journal",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVW1UWGNsR0I5WVpFRk9aX1hBLVJFbXFzcjlKVVdaZFVqdUxsZkk1NEtPTUFXalNtZXl4Yi1zREM5YU5MaGNTN0FIRDhGb3RFVkR3WVRmamxLWDJEXzA0cVMzSlAwNE4zbTZkVjYweVZ4QTB1cHZwZ1hOX2JlSkU4UjVaVDFmOW9BamNWYUQyY0VfMjdFZGhQTGc2NF9PRG81VnpPWGhpZzRUZmozN3g0?oc=5",
-   "pub": "2026-12-03 18:33",
-   "more": 0
+   "title": "Over 16,000 biogas plants operational in Gujarat, 20,000 more targeted: Govt",
+   "source": "Social News XYZ",
+   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQZG1meFhDOTNVNk5XQ190N25IdUE0QThJYXo5QTVPOUxwWnFESzF1STJObWYtTzJYSHl5b1B1Z0JNYi1nd3JXNnhqb2RBcTA1cTlGMkJjaFFxb3p0NUttTWlRaHJUaDJ6WE4yRVdDZTdlbm5tQ0pQTEFtdWstcTlxa21BamN6WEpFUXYyaDZEMkJFQ1VMSEJ0bE0tWEVodHRDRndmU052NDRNNTIzeFBxWGRlam4wbTk3bVZUempmQ2NwUHdEa3haeHFGRE5SdE11Y0hjVWVrZGdvODIxLWtnZ2hVN1VrMUYxOFFzUmx6NTdURzFEVS1vUUtMV0tqYXBZNUZFd1Nnb3hzd0VER2Iyb0dla2x3YlJtOERtTWVPSHl2OGNiM0dFMmlNWUxrLXA3OW5BaGhwdW5BQTBPV0hlem1idE1EenF0TzNF0gHLAkFVX3lxTFBkbWZ4WEM5M1U2TldDX3Q3bkh1QTRBOElhejlBNU85THBacURLMXVJMk5tZi1PMlhIeXlvUHVnQk1iLWd3clc2eGpvZEFxMDVxOUYyQmNoUXFvenQ1S21NaVFoclRoMnpYTjJFV0NlN2Vubm1DSlBMQW11ay1xOXFrbUFqY3pYSkVRdjJoNkQyQkVDVUxIQnRsTS1YRWh0dENGd2ZTTnY0NE01MjN4UHFYZGVqbjBtOTdtVlR6amZDY3BQd0RreFp4cUZETlJ0TXVjSGNVZWtkZ284MjEta2dnaFU3VWsxRjE4UXNSbHo1N1RHMURVLW9RS0xXS2phcFk1RkV3U2dveHN3RURHYjJvR2VrbHdiUm04RG1NZU9IeXY4Y2IzR0UyaU1ZTGstcDc5bkFoaHB1bkFBME9XSGV6bWJ0TUR6cXRPM0U?oc=5",
+   "pub": "2026-12-03 22:19",
+   "more": 2
+  },
+  {
+   "title": "Madhya Pradesh Govt Plans to Make Gaushalas Self-Reliant Through Biogas, CBG and Cow-Based Products",
+   "source": "Indian Masterminds",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0RtT0lDSmlxTzRFakx3VFlkUi1Ua1lWd1QtX0lodzVXZVpVQmhtZ2RpV0ZpZTRoNmhwUWFUTE8xREh3ZGcwTUJxZnlibFVmNmtEUWphZkI3QmJOS2pNcDZPdkdyaXZqQUNIWWJsOWtqYzIyYTFldG8tQkVTc2NCQ09wT0x1dEdqNVZ6UHJzT2dnM2FEV0dMN3RmLWdDaXBqX0JiSDk3YVhUM0NpdmhB?oc=5",
+   "pub": "2026-12-03 21:47",
+   "more": 1
   },
   {
    "title": "Goa CBG policy offers incentives for five biogas plants",
@@ -90,11 +90,11 @@
    "more": 1
   },
   {
-   "title": "Emami Group plans Rs 2,000 crore investment in compressed biogas sector",
-   "source": "Mid-Day",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdDljUDh6REhaOFF5QzVrbml6cTJfbGQ3LV9nbUt2MUdEMVJ6dVE2czZfY3BmeG5DbjJheUUzVDh0MnlqcFdUcllXQWJuTFB6TUs0Z0ZRbXJyTC1UNGstU2VqZ0FlNk9WNm1CU3MwWmM0QTJuSHVXUnYxS3dHUnRoNnFuUWRwOTBYdnlJdVBqVDlUY3pKbDBSVXo2bm0wQUNub194blEwNWZVbXc3NDdMVlRCdmNLemI5a2lOUW45NE1UMTNfMEE?oc=5",
-   "pub": "2026-12-03 04:30",
-   "more": 10
+   "title": "Emami Group to Invest ₹2,000 Crore in Compressed Biogas and Renewable Energy Sector",
+   "source": "Chemical Industry Digest",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSzJyUVVaOHlIUUpnT2JDdXBMMURnOEdqY2ducldIb2NDNjJwaGh1ZGJtS2sxRXpsUXppQlk2RG1yeDdGRGQ5M09JaHc2b1JVdnZLMWlicFlPbm9pU2M4cHgyeG5MVlJlVlo5a2pzTmViMGdLU1B2ZFNVaWFaRDk2aWY3LTRFdGFrTk9jYkNpRWlpYks4YXlNY013YkJwOVpvclBQLV82emZ3bUxGalE?oc=5",
+   "pub": "2026-12-03 15:41",
+   "more": 8
   }
  ]
 }
