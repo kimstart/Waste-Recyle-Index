@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06 12:20",
+ "updated": "2026-12-07 00:49",
  "domestic": [
   {
    "title": "하수 바이오가스 실록산은 왜 연소 전에 제거할까",
    "source": "비건뉴스",
    "link": "https://www.vegannews.co.kr/news/article.html?no=416383",
    "pub": "2026-12-04 22:51",
-   "more": 0,
+   "more": 1,
    "summary": "하수처리 과정에서 나온 바이오가스에서 실록산을 연소 전에 제거하는 이유는 연소 때 생기는 고체 물질이 엔진과 후단 설비에 쌓일 수 있기 때문이다. 설비에 따라서는 가동 중단과 유지관리 부담으로 이어질 수 있다. SCAQMD 자료에 따르면 실리카가 촉매의 활성 부위에 쌓이면 촉매 효율이 떨어질 수 있어, 촉매를 사용하는 설비에서는 연소 전 가스 정제가 특히 중요하다."
   },
   {
@@ -27,17 +27,24 @@
  ],
  "overseas": [
   {
+   "title": "Cabinet approves Rs 23,731-crore GOBARdhan Scheme to scale up compressed biogas production",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkVmUm9ybXVIRlBJWkcxdG1LZDNkSDBYZWh2UHhidlVxQUM4LW0wM2xIQXFYTnRYQmV0YmZUQ184d3VsQURYNU5ZOExOZ2pqOHF4ZjQxVWd1Z0V0ZGRDSlN6OU9CUnE0Ulo3cmtkeHpfM3ZVVDFwNDM2Tm1FTWhKZC1tVnc2d2xIcEE2djRpMXZNWHdRQ3lWZzhTQW9WNV9JNE5EMHBkN2VJTm4wSFR2dDVfR0R0dw?oc=5",
+   "pub": "2026-12-06 13:07",
+   "more": 0
+  },
+  {
+   "title": "Kanakapura gets South’s first compressed biogas plant",
+   "source": "The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVnVUaHhxVGNWd1B4V1NBdC1vTU5TcVhJSkxza2YzNnotNXJTUmRsazU3VUVEOW96Q01BWWRDNU5Bc1J1eWdQT29TMDl3NVZfcktVdjFxYlJiWXY3WWJFOWlDQVY4WWpselNfS2tYeTJnMmVVWkVTbFNFU2tTYk5FY1dhN1VsVjc5UEN1X01IRDdraWJKTExiOWtmWkNwQUk5Sl84TUU5TEVOaUZ2NDhRNUFBdVnSAcIBQVVfeXFMT3BVZ01nYWRJR0FueUJfSkdnS1pwYlY1clpkVl9LSE9zZzhKN1ZiM2F0T05rQ0ppQlptVUw2cWRsa25TbEotMnZVbVdmOGt5clp0T1RCVVNETDVZV0NLN2NpdkszMU1IdHdJUWR4YlVaeEdaWDNBamdhOUNBeGdnM0JXWjNETVkwM1EzbFlBaThQY3N4MTJkUUlTeVF3UW1aVUtJTXRlSVYxcmFzTGVCZzFTY0ltckg2NkkzbUNpLUtHaXc?oc=5",
+   "pub": "2026-12-06 11:52",
+   "more": 0
+  },
+  {
    "title": "Construction begins on liquefied biogas facility at the Port of Gothenburg in Sweden",
    "source": "Biomass Magazine",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbHBNQVJZQ3A1WnlmY05QYkJjTVFxWDFyTkxQbHdYNnRidC1lVlgzbnBoekkwRDRvek4wQVl6ek9lcml6VVR2ZGdhQ3ExQnI0MFNUT3dDQ0FTSGkwc0tkUXpRaVgtLU50Ui1TSlEyWEYtZ3BVd0N5bGZ0VDZqclU0RldfWjlkdzRXNUtnTEZlbmdmTC1JcWtuaHZuSFBRSnJaejMyejFHSnlaR2swOENvNEphR09rcFJjSUwtR0RB?oc=5",
    "pub": "2026-12-05 18:02",
-   "more": 0
-  },
-  {
-   "title": "Mixing plant material with manure may be key to profitable biogas production",
-   "source": "Biomass Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRGxVamwxWjMtZDcwbXVSZUxlbE0tTnNYcU1Gd2U5MlRDc09sSmhsV3N2SDl1ci1hZmdtZ0NsY29OUVFmY3Z0U3Nsa29NMWJsQlBqLVFjbHc1Q3FFWmdzRnB6MEdiRHhDYzNqNVZxQ2IxZVJ1VVFFUFBzV0s4TFQ4V2NkbmxPTElkbUUyeGhhNEpkb1ZxTlpJZDFieHhXbDdTYVhTX2Zxbjh1Y0diWVdUUVJrMA?oc=5",
-   "pub": "2026-12-05 05:41",
    "more": 0
   },
   {
@@ -48,6 +55,20 @@
    "more": 0
   },
   {
+   "title": "Himanta Biswa Sarma inspects sites for Rs 250 crore dairy, biogas projects",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX09PSjkzVEJMZkFrR1lldGVMWmFnWkVjRkhjcG4wYm8zUUhGRWpPb0lMMmxrWXBCUDZrUU0wZllBSmtGYy1INEd1UWk2T2FJSFdEQ1Y5TGhkdExEdkx1emhnck5PZU1BT0pWRzVlbFkwQWQzdjFScHhRTVIzZVJ1ZTVWMWp5NDQ5WE9QaWtYRlFIbHJNdWlCUk9IZmYzTUVIWkM5ejBSYU5UcnBsc2hoLTZsZXo1S09ZTVY1dUVMM3hWQWZ5TF9BTTVoV25WeGFmVmhRZ9IB2gFBVV95cUxQTE9CRlhhZUxkWXBERnFjTzRLaGVEZnNycWVrWGNOUEhFNkVQSGlTYU11LXUzVnY0aWZ4WG9xT01PbGFkYjdGR19hSUdKWm9DdHlER0xSU2ZUQVFwRnQ3RnZLRGZkcUVaZWV4ZUhLZnZIMzZKWmtnanoyYkhyT3dWVFJxLUEtWUh0NDRscTNtRjN1bW16M0NMTjNyazdUZ0Jfa1dfUWhuQjYwWXFyYzh6NnBZWmI0dEF0eGoxVUVWZGxsUmJrcEtqaEx6U3RzNnAzZWp2MG5FUnE5Zw?oc=5",
+   "pub": "2026-12-05 01:18",
+   "more": 2
+  },
+  {
+   "title": "DU's Miranda House sets up biogas plant to process 50-60 kg kitchen waste daily; over 200 students placed",
+   "source": "EdexLive",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTFJIdHVLbWppUlB2QlVkdTdWQi1YSUlUb3g4UlR1NzBKeVNFbnkwcENUeUViQ2pDNFpiSlNhRVg4akhLU0s0MDY2cUdtbVQ4UG9GTTdWNF9abmtWQWtiVlNYaEtlYmt0RzNJQU5mUzZJQUNaTGpweVVISll1dVpURzJTNzYyX0xCV1dPcGFCVC0wNkhhQUVUMW9QTjZtY1RvanVpM0FKTTBTQWcwNkdyZURBMXlJbS1NM3ZUUmJhcl92U3BSamUxUGtCVlFISDdCSTNGc3lR0gHWAUFVX3lxTE1MUkh0dUttamlSUHZCVWR1N1ZCLVhJSVRveDhSVHU3MEp5U0VueTBwQ1R5RWJDakM0WmJKU2FFWDhqSEtTSzQwNjZxR21tVDhQb0ZNN1Y0X1pua1ZBa2JWU1hoS2Via3RHM0lBTmZTNklBQ1pManB5VUhKWXV1WlRHMlM3NjJfTEJXV09wYUJULTA2SGFBRVQxb1BONm1jVG9qdWkzQUpNMFNBZzA2R3JlREExeUltLU0zdlRSYmFyX3ZTcFJqZTFQa0JWUUhIN0JJM0ZzeVE?oc=5",
+   "pub": "2026-12-05 00:29",
+   "more": 1
+  },
+  {
    "title": "CEGH launches monthly biomethane price benchmark",
    "source": "Bioenergy Insight Magazine",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWVTUDF5ZTVNckYxRXBMUTdBNzExRGgzLTlDTWhSSlBDQ0I5UzhMNm9PdnZScC1HM1BSUmYtRlFLOEJUWXZxTUloeVAyOHJyVUd3Vm15ZmtZNndBQ2NuR2pMeVRxVTJVdDJHWTZ5aXVjSjM3YW1EYnNyOGpjal9KUlR0WnBRaFFWaF9SVnRB?oc=5",
@@ -55,46 +76,25 @@
    "more": 1
   },
   {
-   "title": "Heygaz Biomethane raises debt financing package to more than €225 million",
-   "source": "energynews.pro",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWdubUJkeDZtNkxpVXI2TjVjekl0S0NqRUF6TUdva25MWUhZSDJIaloyd0FPbE9IQklzcHkxM1RSZFdlUGhJRmk3UmpfSEx0YlFqeGwzLUZvaGdjNXpyWGxXaW1SNlZlZGRDU1J4Vi14S2ZKRGYwd1NwTWVnMW5DdG9kTWlXeEdFVFZib2lQZW96ZS1KWE9ON3lqaWhzN3M?oc=5",
-   "pub": "2026-12-04 16:04",
-   "more": 3
-  },
-  {
-   "title": "Miranda House sets up biogas plant to process 50-60 kg kitchen waste daily; over 200 students placed",
-   "source": "ThePrint",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa20tQ1Q3N1hrT29NbzNTQlpJa0owSC0zM2dBOWdKaFk3ZmhIM1hGejkxRVFpdmhIbWZkUC1tREJHa1hydFpqQm1rUklhbk5BWk95UDJyN0tLbVhsc0llaERJSktVcUIzZ0RiNlluZEJsUlJPTW5RS3AzaGQ4TGtfVF9TMlhucDlzb3RCQmxkVVE5RTJhTDF4cVRSZ3RYNzdWaWJnX0JsNDZSSEtRZ1BGdzFnVlVIbTNLRDhKY2hlZFlab2dkVVAwWDB2WjdVLXfSAdQBQVVfeXFMUHN4SUxlSjgtRUJUclRPb0hvT3o1QjEteGt6YlFQMnV1UjB5cmdOMFpnNlpGd2tYTGh2U0p6RXBISGpKTlJ0aWxaRV9xSDFnZmZ1RVppc213bVJLQTdhVHJWZmc5ekxqaEhjc1JiTTRuVG5lb29OcnRHd2FLVHB6cDNVSzU5RTVtckNUZHdoUG9SMGlLNjdaYmcxNXpXTTJTZWdPVTZUWVVxOHlXczZjeGNYc0NDV3poRjBEUDgwN00yVkZDZGVES01maV9PNE9yYnpRaGw?oc=5",
-   "pub": "2026-12-03 22:54",
+   "title": "Heygaz Biomethane raises debt financing to more than €225m",
+   "source": "Bioenergy Insight Magazine",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVW9kMEl6ZW9rWDJRRUpLcm1CcWVXX29UaE1adGJtOHc3Y1BidkNIYXdvN1pkcjcwTGNQU1FyQkczMzF4M1cycUUyMk9wbGU0RGpkODNyVTBaeE9MTk5BMFN5RVNfaTJuN1pSOExFSi1qUTBfXzBRVHUzdnZuU0hQVUd5eDRYYzNKdWxUaWtxcVgyUjhCNXB6bVJxQQ?oc=5",
+   "pub": "2026-12-04 19:58",
    "more": 2
   },
   {
-   "title": "Over 16,000 biogas plants operational in Gujarat, 20,000 more targeted: Govt",
-   "source": "Social News XYZ",
-   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQZG1meFhDOTNVNk5XQ190N25IdUE0QThJYXo5QTVPOUxwWnFESzF1STJObWYtTzJYSHl5b1B1Z0JNYi1nd3JXNnhqb2RBcTA1cTlGMkJjaFFxb3p0NUttTWlRaHJUaDJ6WE4yRVdDZTdlbm5tQ0pQTEFtdWstcTlxa21BamN6WEpFUXYyaDZEMkJFQ1VMSEJ0bE0tWEVodHRDRndmU052NDRNNTIzeFBxWGRlam4wbTk3bVZUempmQ2NwUHdEa3haeHFGRE5SdE11Y0hjVWVrZGdvODIxLWtnZ2hVN1VrMUYxOFFzUmx6NTdURzFEVS1vUUtMV0tqYXBZNUZFd1Nnb3hzd0VER2Iyb0dla2x3YlJtOERtTWVPSHl2OGNiM0dFMmlNWUxrLXA3OW5BaGhwdW5BQTBPV0hlem1idE1EenF0TzNF0gHLAkFVX3lxTFBkbWZ4WEM5M1U2TldDX3Q3bkh1QTRBOElhejlBNU85THBacURLMXVJMk5tZi1PMlhIeXlvUHVnQk1iLWd3clc2eGpvZEFxMDVxOUYyQmNoUXFvenQ1S21NaVFoclRoMnpYTjJFV0NlN2Vubm1DSlBMQW11ay1xOXFrbUFqY3pYSkVRdjJoNkQyQkVDVUxIQnRsTS1YRWh0dENGd2ZTTnY0NE01MjN4UHFYZGVqbjBtOTdtVlR6amZDY3BQd0RreFp4cUZETlJ0TXVjSGNVZWtkZ284MjEta2dnaFU3VWsxRjE4UXNSbHo1N1RHMURVLW9RS0xXS2phcFk1RkV3U2dveHN3RURHYjJvR2VrbHdiUm04RG1NZU9IeXY4Y2IzR0UyaU1ZTGstcDc5bkFoaHB1bkFBME9XSGV6bWJ0TUR6cXRPM0U?oc=5",
-   "pub": "2026-12-03 22:19",
-   "more": 2
+   "title": "New biomethane plants come online in Tuscany and Piedmont",
+   "source": "Bioenergy Insight Magazine",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUTRDR2gzMnBNY1NVeDFTdlpCc0ZQREVycmVrQkQ3MjVQTlgyWXBuamloMHNDS3hrT3JRQ1JCUDhrNDFEQXBOa3pNZE0tTnBsVThaaHVySEhxLWlWTkRCbmw2Tm9LWDBEU1IyTndiSXlNdzdrdUY4LW9ZT1JjbHZDaWpGZG5QYjdQZy1JRDlaZC10ZFNKdlZ3bHp3?oc=5",
+   "pub": "2026-12-04 19:58",
+   "more": 0
   },
   {
-   "title": "Madhya Pradesh Govt Plans to Make Gaushalas Self-Reliant Through Biogas, CBG and Cow-Based Products",
-   "source": "Indian Masterminds",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0RtT0lDSmlxTzRFakx3VFlkUi1Ua1lWd1QtX0lodzVXZVpVQmhtZ2RpV0ZpZTRoNmhwUWFUTE8xREh3ZGcwTUJxZnlibFVmNmtEUWphZkI3QmJOS2pNcDZPdkdyaXZqQUNIWWJsOWtqYzIyYTFldG8tQkVTc2NCQ09wT0x1dEdqNVZ6UHJzT2dnM2FEV0dMN3RmLWdDaXBqX0JiSDk3YVhUM0NpdmhB?oc=5",
-   "pub": "2026-12-03 21:47",
+   "title": "Over PLN 8 million from NCBR for water recovery technology from biogas plants",
+   "source": "Politechnika Łódzka",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcFhSUF9IRVY0bmJEVjYyYmVJZFlZTlcxOHkzb21GVWNaeUJEdWZFdmJJOS1qUmtrTXlLcTMwWkpxRlBMUG1KWUs4S2lkQ3BRUFFfdGNLd0M2aEZRak9lVWgwcGtfV1ZpYlVjVV9hTE9tYlN5NG5sSkY2bmpWTzRSaUZneE1FSm43elNqNjMzdkJzNXNyZlVyQ3NIZ254TVNk?oc=5",
+   "pub": "2026-12-04 19:15",
    "more": 1
-  },
-  {
-   "title": "Goa CBG policy offers incentives for five biogas plants",
-   "source": "urbanacres.in",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBETHRtd3VwZ0NhaDNGY0Q0dEpYYVVhSlAyZGNLOFpIYmlESHFKeDkyYkI4bmZ5OEpHMlB0dW9EM0p5ejMyaGgzcDB4RExaeG5nQkpsRHRCU25idWNuVUJXRXpyVDRwYk5iOG5iaG90WkxCTTJpUmExaA?oc=5",
-   "pub": "2026-12-03 17:07",
-   "more": 1
-  },
-  {
-   "title": "Emami Group to Invest ₹2,000 Crore in Compressed Biogas and Renewable Energy Sector",
-   "source": "Chemical Industry Digest",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSzJyUVVaOHlIUUpnT2JDdXBMMURnOEdqY2ducldIb2NDNjJwaGh1ZGJtS2sxRXpsUXppQlk2RG1yeDdGRGQ5M09JaHc2b1JVdnZLMWlicFlPbm9pU2M4cHgyeG5MVlJlVlo5a2pzTmViMGdLU1B2ZFNVaWFaRDk2aWY3LTRFdGFrTk9jYkNpRWlpYks4YXlNY013YkJwOVpvclBQLV82emZ3bUxGalE?oc=5",
-   "pub": "2026-12-03 15:41",
-   "more": 8
   }
  ]
 }
