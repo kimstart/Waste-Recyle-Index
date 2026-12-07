@@ -1,38 +1,58 @@
 {
- "updated": "2026-12-07 12:37",
+ "updated": "2026-12-08 04:57",
  "domestic": [
+  {
+   "title": "북아일랜드, 바이오메탄 가스망 보강비 분담안 15일까지 의견 수렴",
+   "source": "비건뉴스",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=417936",
+   "pub": "2026-12-07 15:59",
+   "more": 0,
+   "summary": "북아일랜드가 가축 분뇨와 음식물류 폐기물 등에서 만든 바이오메탄을 기존 가스망에 공급하기 위한 비용 분담안을 놓고 현지시간 오는 15일 오후 5시까지 의견을 받는다. 북아일랜드 경제부와 농업·환경·농촌부는 지난 10월 20일 공개한 바이오메탄 전략·정책 협의안에 이 같은 방향을 담았다. 현행 방식에서는 생산자가 자체 연결비뿐 아니라 접속에 필요한 가스망 보강비도 부담한다."
+  },
   {
    "title": "2035년 곡물 사일리지 시장 전망: 낙농 축군 확대와 바이오가스 수요가 성장 견인",
    "source": "IndexBox",
    "link": "https://www.indexbox.io/ko/blog/grain-silages-market-forecast-to-2035-dairy-herd-expansion-and-biogas-demand-drive-growth/",
    "pub": "2026-12-07 03:26",
    "more": 0
-  },
-  {
-   "title": "하수 바이오가스 실록산은 왜 연소 전에 제거할까",
-   "source": "비건뉴스",
-   "link": "https://www.vegannews.co.kr/news/article.html?no=416383",
-   "pub": "2026-12-04 22:51",
-   "more": 0,
-   "summary": "하수처리 과정에서 나온 바이오가스에서 실록산을 연소 전에 제거하는 이유는 연소 때 생기는 고체 물질이 엔진과 후단 설비에 쌓일 수 있기 때문이다. 설비에 따라서는 가동 중단과 유지관리 부담으로 이어질 수 있다. SCAQMD 자료에 따르면 실리카가 촉매의 활성 부위에 쌓이면 촉매 효율이 떨어질 수 있어, 촉매를 사용하는 설비에서는 연소 전 가스 정제가 특히 중요하다."
-  },
-  {
-   "title": "충주시, 바이오가스 활용 에너지 자립률 32% 달성…전국 160개 지자체 평가서 선진 하수행정 입증",
-   "source": "브레이크뉴스",
-   "link": "https://www.breaknews.com/1256977",
-   "pub": "2026-12-04 16:13",
-   "more": 0
-  },
-  {
-   "title": "GHG 프로토콜, 바이오메탄 인증서 명확한 설명 추가",
-   "source": "가스신문",
-   "link": "https://www.gasnews.com/news/articleViewAmp.html?idxno=128014",
-   "pub": "2026-12-04 13:26",
-   "more": 0,
-   "summary": "가스월드에 따르면 온실가스 프로토콜(GHG 프로토콜)이 바이오메탄 인증서에 대한 입장을 명확히 했다. GHG 프로토콜은 2023년 8월 바이오메탄 인증서 회계 처리에 관한 중간 업데이트에 명확한 설명을 추가했다. 프랑스에서는 유럽 에너지 거래소가 2025년에 바이오가스 생산 인증서 등록제를 시작했으며, 이 제도는 천연가스 공급업체가 고객에게 최소한의 바이오메탄 비율을 제공하도록 요구한다."
   }
  ],
  "overseas": [
+  {
+   "title": "European biomethane output rises 13% as installed capacity reaches 8.2bcm",
+   "source": "Bioenergy Insight Magazine",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdTNDclNuWV90ekhVaEhFbENrbkxIUG9oQWJlNEVRWHp0Z1AzRm96bERWYWQ2MVhRZ2xVMlFzRzlSZ2RVYVI3N0Z0QTloWUZqb0FPLUtib1dVR29waWdjVzE2Z3B6QWs3S2ZZblFnR3Nubm1laVExUHFOcEo0azcwOUFQYm1vMFJvRmNtVkpMV0R5SzQydWtoUDJnMThySk8zN1dDUU9TQ2w5R3R2MkE?oc=5",
+   "pub": "2026-12-08 02:13",
+   "more": 0
+  },
+  {
+   "title": "'What a waste': Study warns biogas sector struggling to keep pace with surge in demand",
+   "source": "BusinessGreen",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMUp2TWQyUWxZZUFvS2FZa2U3aFBYOVhHeGFKRUZjTkVoQ1V0SlF3OGkzM1BHalJKN19jdEowaF9KRFBrenpycTg2OC1GbGNKa2xDamdyX1pkQl9fVmNhWVlibkF3OEtySE9TZVd4cDJEOUFvdWdiajhkVXhpNm5WcHpCdGFwN0xCNTNFMUJ0NWpicnhreFZNbTJCUlZHaHQ3dVJMTzhn?oc=5",
+   "pub": "2026-12-08 01:59",
+   "more": 0
+  },
+  {
+   "title": "Clean Energy to Provide Nationwide RNG Fueling for Penske Truck Leasing’s New X15N Fleet Offering",
+   "source": "Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYlptUVhBckE2R1JieURLZl9qZHFlNDJQNkx4TVdwT2R1ZWg3NXJfaGpPQVo3eDJtV2NBYUtzckN0NUhvM09RbktlQ1ktTXh5enFuWmJkam5LeWNtRjdiY2F6SzFaWEVlTlAtODJuX3R3RlR2Yk1qTFljM0hTQ01qbGI1blZMaWhUS3pSbHRFTVZ3czA4cmFsT0wzQkJvdVFCLVlQb21HLUNmUQ?oc=5",
+   "pub": "2026-12-07 20:38",
+   "more": 1
+  },
+  {
+   "title": "Clifford Chance advises lenders and hedging banks on the financing of nine agricultural biomethane projects developed by Tenea Energies",
+   "source": "Legal Desire",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc1BNSXY5WWlFV1ZKQTVPUDlvdXZiN3FHV0xOUVIzbkJrTy1kaXU3dHV5MndzaDc5NGNvQTl0dWxRWVVyV3ctc2FiNzFreGhRS0RnNGNmakU2b0V2SDhvY0xlcVAyeU9nbkZ3bjdiMnhOYmFWUHhQYV9pSDkxenFtMWxXWFFBU1lqeWJDWUtCV2xLUTVwZEctLTZmSDI2bEpNY0F0cU5DNG5ZYUdkMjZWallTQkJVSHdpcXdLUnNCaTF4aExvRVA4emtVTTVudHBIQjdGNkRTRUsyUmxLOWVmN3U3dVB2OTlIQjhxQW9VMXJ1QQ?oc=5",
+   "pub": "2026-12-07 19:17",
+   "more": 2
+  },
+  {
+   "title": "Gasum opens new biogas filling station in Vestby, Norway",
+   "source": "Cyprus Shipping News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGpMc043V3BQYk9SOEk4dHVHZGU0WnpzUzIwOE80SC10RlpFZklmMFlxNW96RlItYnA5anJBSFFLTGlvSW5TVEJoOEcwREZKVV9yUjJwcnRLa2xtNEcwYkF1Rzk1U3VFSU4zQ2V0N1czOVhhTDlSX2Y4YjZVSlVPSUpiUEdHNkl6Z1RSQllZMm5Kb3lzN3pBb0EtX21GVVE?oc=5",
+   "pub": "2026-12-07 12:48",
+   "more": 0
+  },
   {
    "title": "Construction begins on liquefied biogas facility at the Port of Gothenburg in Sweden",
    "source": "Biomass Magazine",
@@ -41,67 +61,32 @@
    "more": 0
   },
   {
+   "title": "Assam plans Rs 250 crore dairy and biogas projects to strengthen rural economy",
+   "source": "BioEnergy Times",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXAyYVV2WS1COU9mRThHWHhjRlZ4Sm9SaFZsY2JZSUdhT05kSUd3UE95S2J4dHBkdXh5Yk9za25zSExJOW1mRmxOOXE0aUxNM0ptM3o2cjdZUENaUUV5TWJ0RV9PckY0TDlKV3FZRENxRC1sNzBKTTBWRmpzTHhwZ05BSnJhNFVlQldUS3ZNRE5TY2VDcDdoMHVxNGxNOE1XQ01veVk4X29idw?oc=5",
+   "pub": "2026-12-05 16:30",
+   "more": 2
+  },
+  {
    "title": "Biogas from farm waste can offer clean energy and organic fertiliser",
    "source": "Moneyweb",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN1dRQTFLYlcxYk5NVFNxcUIwblBmWDRHNjNNWDY2Si13VlJFWE5yM25LNGJTNHJUbEd1MGF0MUttWE1NeGh0aXEycXR4RnpDZlI3TXNxeTdFRjZENV9BRXg4U01nT1J4b1h4T3NKVmVSV1JwZFFHdXZuakNWY21kSlpjaE1ob1pFOWdPNjdGaW9IY2lEUlVNQWhQTWZPc3JaNTBKbmV5TU9fa0JuSTYwWm5oT1o?oc=5",
    "pub": "2026-12-05 11:00",
-   "more": 1
+   "more": 3
   },
   {
-   "title": "Hydron Energy showcases innovative RNG technology at Bailey Landfill",
-   "source": "Biomass Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeHJmcnBxZFdfcW9VWU11X2plX2tVZVdwZ2dxeDRWdWE5RFVZVzZabE43eHByTUtLUXVGaUxWYWFMWk5tZm5CczJQLUctOHRFNEhUeE1qRGFWa1lNVUttRko0MnROTUpsWlRYUHloWFl3ajdFQmZFMVMyb0wtVnBmSHAzTzhUZmdGWDlVOHhEdWFOeHlsbVR5dE1fbVI3Tk1lZzM3bUtVdE8?oc=5",
-   "pub": "2026-12-05 02:47",
-   "more": 0
-  },
-  {
-   "title": "Himanta Biswa Sarma inspects sites for Rs 250 crore dairy, biogas projects",
-   "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX09PSjkzVEJMZkFrR1lldGVMWmFnWkVjRkhjcG4wYm8zUUhGRWpPb0lMMmxrWXBCUDZrUU0wZllBSmtGYy1INEd1UWk2T2FJSFdEQ1Y5TGhkdExEdkx1emhnck5PZU1BT0pWRzVlbFkwQWQzdjFScHhRTVIzZVJ1ZTVWMWp5NDQ5WE9QaWtYRlFIbHJNdWlCUk9IZmYzTUVIWkM5ejBSYU5UcnBsc2hoLTZsZXo1S09ZTVY1dUVMM3hWQWZ5TF9BTTVoV25WeGFmVmhRZ9IB2gFBVV95cUxQTE9CRlhhZUxkWXBERnFjTzRLaGVEZnNycWVrWGNOUEhFNkVQSGlTYU11LXUzVnY0aWZ4WG9xT01PbGFkYjdGR19hSUdKWm9DdHlER0xSU2ZUQVFwRnQ3RnZLRGZkcUVaZWV4ZUhLZnZIMzZKWmtnanoyYkhyT3dWVFJxLUEtWUh0NDRscTNtRjN1bW16M0NMTjNyazdUZ0Jfa1dfUWhuQjYwWXFyYzh6NnBZWmI0dEF0eGoxVUVWZGxsUmJrcEtqaEx6U3RzNnAzZWp2MG5FUnE5Zw?oc=5",
-   "pub": "2026-12-05 01:18",
+   "title": "Heygaz Biomethane ottiene nuovi finanziamenti per incrementare la produzione di biometano in Europa",
+   "source": "HydroNews",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS281aWlVYkJPZEJIaTVaWXk4TFBTQ3Z6TFFGNWhvdmRZajVYQm84c3l6LV9JNC1YYVNlalpqU29MTWZaM3ZsYkNCTlJIaXV0bDRqelR0dmZPSjRoV01BTUI3dV9yTXhqN3JtN0NfTXN6MDVlZkxSN1YtdWgxTnFXdXAwcWtLU29wYkhsYk1kdXJZcDV1dGNSTkNsdGt5SGFDRUg4UXdhTEZQREHSAc8BQVVfeXFMUGplRUVpZ2N0cmlvZ0Y0M0JPSk5aZWtaM3ZJbV9jWjlkUHVZYzREMUxwVjlWWURIM3hMX2NJbzdkOHI3MnVhNC1DTzBDOUNqWmFFbC1FV1VvdnNIQmFNOGlTb1RYanl0QUcxbHRzOThPWV9Ea3RERThPWnMzbjVIZHNXZVNaZ0xFOE4xLXZhLVVuRDlka255VmJEdkVucXROWnlmRE9PMHh2emMxek5JQllyb1E0d01UT0JsRDVWeEFmcTRqTGtweU85OEVhQlNn?oc=5",
+   "pub": "2026-12-05 05:28",
    "more": 2
   },
   {
-   "title": "DU's Miranda House sets up biogas plant to process 50-60 kg kitchen waste daily; over 200 students placed",
-   "source": "EdexLive",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTFJIdHVLbWppUlB2QlVkdTdWQi1YSUlUb3g4UlR1NzBKeVNFbnkwcENUeUViQ2pDNFpiSlNhRVg4akhLU0s0MDY2cUdtbVQ4UG9GTTdWNF9abmtWQWtiVlNYaEtlYmt0RzNJQU5mUzZJQUNaTGpweVVISll1dVpURzJTNzYyX0xCV1dPcGFCVC0wNkhhQUVUMW9QTjZtY1RvanVpM0FKTTBTQWcwNkdyZURBMXlJbS1NM3ZUUmJhcl92U3BSamUxUGtCVlFISDdCSTNGc3lR0gHWAUFVX3lxTE1MUkh0dUttamlSUHZCVWR1N1ZCLVhJSVRveDhSVHU3MEp5U0VueTBwQ1R5RWJDakM0WmJKU2FFWDhqSEtTSzQwNjZxR21tVDhQb0ZNN1Y0X1pua1ZBa2JWU1hoS2Via3RHM0lBTmZTNklBQ1pManB5VUhKWXV1WlRHMlM3NjJfTEJXV09wYUJULTA2SGFBRVQxb1BONm1jVG9qdWkzQUpNMFNBZzA2R3JlREExeUltLU0zdlRSYmFyX3ZTcFJqZTFQa0JWUUhIN0JJM0ZzeVE?oc=5",
-   "pub": "2026-12-05 00:29",
-   "more": 1
-  },
-  {
-   "title": "CEGH launches monthly biomethane price benchmark",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWVTUDF5ZTVNckYxRXBMUTdBNzExRGgzLTlDTWhSSlBDQ0I5UzhMNm9PdnZScC1HM1BSUmYtRlFLOEJUWXZxTUloeVAyOHJyVUd3Vm15ZmtZNndBQ2NuR2pMeVRxVTJVdDJHWTZ5aXVjSjM3YW1EYnNyOGpjal9KUlR0WnBRaFFWaF9SVnRB?oc=5",
-   "pub": "2026-12-04 19:58",
-   "more": 1
-  },
-  {
-   "title": "New biomethane plants come online in Tuscany and Piedmont",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUTRDR2gzMnBNY1NVeDFTdlpCc0ZQREVycmVrQkQ3MjVQTlgyWXBuamloMHNDS3hrT3JRQ1JCUDhrNDFEQXBOa3pNZE0tTnBsVThaaHVySEhxLWlWTkRCbmw2Tm9LWDBEU1IyTndiSXlNdzdrdUY4LW9ZT1JjbHZDaWpGZG5QYjdQZy1JRDlaZC10ZFNKdlZ3bHp3?oc=5",
-   "pub": "2026-12-04 19:58",
-   "more": 0
-  },
-  {
-   "title": "Illinois opens $20.7m grant round for biomethane projects",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ1NXZXllaXh3a3NkSVFNWl9ibFBjRDlTN1ZPb2dUeG5sTklkYjE0Sk5QZGMtd01KV2N4d2NUUEVnQ2hGOV9aZ0lPX2VvY2Fld2pJRDBYMHV2UGFjdE5jbEZ3dWlNa3puSUdaYm91eXFOUi1kYWZ6ZDlyQTR4S3M2VjlxdmphbktCN0FIWEd0cVFsSVpTeUlPZQ?oc=5",
-   "pub": "2026-12-04 19:45",
-   "more": 0
-  },
-  {
-   "title": "Over PLN 8 million from NCBR for water recovery technology from biogas plants",
-   "source": "Politechnika Łódzka",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcFhSUF9IRVY0bmJEVjYyYmVJZFlZTlcxOHkzb21GVWNaeUJEdWZFdmJJOS1qUmtrTXlLcTMwWkpxRlBMUG1KWUs4S2lkQ3BRUFFfdGNLd0M2aEZRak9lVWgwcGtfV1ZpYlVjVV9hTE9tYlN5NG5sSkY2bmpWTzRSaUZneE1FSm43elNqNjMzdkJzNXNyZlVyQ3NIZ254TVNk?oc=5",
-   "pub": "2026-12-04 19:15",
-   "more": 1
-  },
-  {
-   "title": "Heygaz Biomethane raises debt financing package to more than €225 million",
-   "source": "energynews.pro",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWdubUJkeDZtNkxpVXI2TjVjekl0S0NqRUF6TUdva25MWUhZSDJIaloyd0FPbE9IQklzcHkxM1RSZFdlUGhJRmk3UmpfSEx0YlFqeGwzLUZvaGdjNXpyWGxXaW1SNlZlZGRDU1J4Vi14S2ZKRGYwd1NwTWVnMW5DdG9kTWlXeEdFVFZib2lQZW96ZS1KWE9ON3lqaWhzN3M?oc=5",
-   "pub": "2026-12-04 16:04",
-   "more": 3
+   "title": "Miranda House sets up biogas plant to process 50-60 kg kitchen waste daily; over 200 students placed",
+   "source": "ET EnergyWorld",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbm92djdVUFZiMG8zZk5jUms1X3pQNUFsWkQ3eUhSZm1scld3YzFJOW5zdHpKRzBMdE1tR09sWkZISzdxLW5aZ2JHM3pidmRoejNtb1h1WVEzQXk1ak4yaVdLNURyTUcyeDBXNTV4Y2cwYXFZUkhnWFhwaFc0MGkxQXdIcFczSl91cjdaOVl5UVZPRm5ScXYwOGxRTnhlMDlxOXdKQjBNX0xfVnIwTVhGekZvaVRRUUhOVGxtNi12djVGNUVNeFN0OXVPZkh6THZrMENCNGd6LUVIcFJmdVpCTGxIQnhsaU5WbzVPU3Q5Tjc0WHBpWE1icW9mZlJLOEHSAYQCQVVfeXFMT21Lc1NJM1NxQldoMURXbkJRTmdrZFE2TkZRclgzazdweDViWkptT3lOaTQ0b0RzUDZIaVlVWWZ2dVV0RERvSE44MnhDSnlNVnM2cmwyNFl3VkFMRmlsLXUwS0ZXZnNLdWRrRzlVUV9Nd2ptMk01SHVHSXJUQ1Z6eHo1R1BwREEyQlRjVlVicHlhNEFhbUoyU0o2a2g2WTd2Y01DZGN6bTlnajZXeDdYdEZkdzhmdWZBTm53aUM2TnM0UDhzX1cwZFRxNHViclhjeUNVZEZFY3pEOEw4MnoxQXJaZTZoOEc1emQxRVN2bnZ2czFjSmpiSkwxYkJnblU1QktJaUE?oc=5",
+   "pub": "2026-12-05 05:16",
+   "more": 2
   }
  ]
 }

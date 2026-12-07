@@ -1,106 +1,106 @@
->> [plastic] 수집 범위 국내 73시간 / 해외 73시간
-   [국내] '폐플라스틱' 6건
-   [국내] '재생원료 플라스틱' 3건
+>> [plastic] 수집 범위 국내 36시간 / 해외 72시간
+   [국내] '폐플라스틱' 5건
+   [국내] '재생원료 플라스틱' 7건
    [국내] '재생플라스틱' 11건
-   [국내] '플라스틱 재활용' 15건
-   [국내] '페트 재활용' 4건
-   [국내] '열분해유' 4건
-   [국내] '화학적 재활용' 5건
-   [국내] '폐비닐' 4건
-   [국내] '재생원료 사용 의무' 1건
-   [국내] '플라스틱 협약' 3건
-   [국내] '순환경제 플라스틱' 4건
-   [국내] '재활용 선별장' 1건
+   [국내] '플라스틱 재활용' 10건
+   [국내] '페트 재활용' 2건
+   [국내] '열분해유' 1건
+   [국내] '화학적 재활용' 4건
+   [국내] '폐비닐' 1건
+   [국내] '재생원료 사용 의무' 2건
+   [국내] '플라스틱 협약' 4건
+   [국내] '순환경제 플라스틱' 6건
+   [국내] '재활용 선별장' 0건
    [국내] 반복 소재어: []
-   [해외] 'rPET' 4건
-   [해외] '"recycled PET"' 실패: HTTPError
-   [해외] '"chemical recycling"' 15건
-   [해외] '"plastic pyrolysis"' 8건
-   [해외] '"recycled content" plastic' 실패: HTTPError
-   [해외] '"plastics treaty"' 10건
+   [해외] 'rPET' 8건
+   [해외] '"recycled PET"' 10건
+   [해외] '"chemical recycling"' 13건
+   [해외] '"plastic pyrolysis"' 2건
+   [해외] '"recycled content" plastic' 10건
+   [해외] '"plastics treaty"' 6건
    [해외] '"recycled polypropylene"' 7건
-   [해외] '"plastic recycling"' 18건
-   [해외] 'PPWR recycled' 10건
+   [해외] '"plastic recycling"' 13건
+   [해외] 'PPWR recycled' 8건
    [해외] '"recycled plastic" prices' 12건
-   [해외 전문지] plasticsnews.com 22건
-   [해외 전문지] plasticstoday.com 41건
-   [해외 전문지] packaginginsights.com 5건
+   [해외 전문지] plasticsnews.com 23건
+   [해외 전문지] plasticstoday.com 38건
+   [해외 전문지] packaginginsights.com 9건
    [해외 전문지] resource-recycling.com 17건
-   [해외 전문지] recyclingtoday.com 23건
-   [해외 전문지] recyclinginternational.com 7건
+   [해외 전문지] recyclingtoday.com 27건
+   [해외 전문지] recyclinginternational.com 5건
    [해외 전문지] sustainableplastics.com 0건
-   [해외 전문지] euwid-recycling.com 4건
-   [해외 전문지] packagingeurope.com 11건
-   [해외 전문지] packaging-gateway.com 14건
+   [해외 전문지] euwid-recycling.com 5건
+   [해외 전문지] packagingeurope.com 18건
+   [해외 전문지] packaging-gateway.com 10건
    [해외 전문지] letsrecycle.com 10건
-   [해외 전문지] icis.com 10건
-   [해외 RSS] Recycling Today 3건
-   [해외] 전문지 외 제외: AP News, Africa Private Equity News, BigMint, Chemical Industry Digest, Eagle-Tribune, Free Press Journal, Goshen News, Inside FMCG, KSAT, PR Newswire UK, Richmond Register, Toronto Star, Wisevoter, www.suaralandak.co.id
->> [plastic] 국내 61건 → 12건, 해외 251건 → 5건
+   [해외 전문지] icis.com 16건
+   [해외 RSS] Recycling Today 4건
+   [해외] 전문지 외 제외: AP News, Demócrata, Eagle-Tribune, Facebook, Free Press Journal, HUB-4.COM, Hydrocarbon Engineering, Inside FMCG, KSAT, Multibagg AI, PR Newswire UK, Toronto Star, Wisevoter, www.suaralandak.co.id, 매일경제
+>> [plastic] 국내 53건 → 12건, 해외 271건 → 7건
+   - [매일경제] 테라클, 화학적 재활용 상용화 '눈앞' 당진 플랜트 첫 시운전 착수
+   - [매일경제] 수퍼빈, 버려진 페트병, AI로 모아 플라스틱 순환경제 견인
+   - [임팩트온] 일본 리버·스미토모화학, 폐차 플라스틱 車부품 원료로 재활용…연 1700톤 처리
+   - [비건뉴스] 바젤협약 플라스틱 폐기물 회의 8~11일 개최
+   - [임팩트온] 美 타깃, 플라스틱 봉투 규제 위반으로 175억원 낸다...부직포 가방이 문제
+   - [임팩트온] 베올리아, 대만서 반도체·제약 폐유기용제 재활용…연 2만3500톤 처리·순도 99.5% 목표
+   - [시흥저널] 시흥녹색환경지원센터, '르완다'에 플라스틱 폐기물 관리모델 제시
    - [패트론타임스] 쓰레기 대란 막는 ‘달리는 자원순환 플랜트’… 연속식 열분해 청소차가 중요한 이유
-   - [www.famtimes.co.kr] 플라스틱 5g 넘게 삼킨 슴새 새끼, 번식지로 거의 못 돌아왔다
+   - [임팩트온] 【ESG Deal】판탈라사, 해상 AI 데이터센터 투자 조달·테라웨이브, 레이저 지열 굴착기술 투자 유치·노르덱스·RWE, 재활용 풍력 블레이드 개발
+   - [팸타임스 FAM Times] 플라스틱 5g 넘게 삼킨 슴새 새끼, 번식지로 거의 못 돌아왔다
    - [비건뉴스] 폐배터리 재활용, 전처리에서 원료 손실 가장 컸다
-   - [IndexBox] 클린 플래닛 에너지, 콴타퓨엘로부터 스키베 화학적 재활용 설비 인수
-   - [충청도민일보] 충주 신니면 어린이들, 재활용 화폐로 지역 농산물 소비 체험
    - [제민일보] 의류 생산 폐섬유로 재생원료 만든다…정부, 옥상온실 단열 등 3건 실증
-   - [대구MBC] 자동차 폐범퍼 재활용해 섬유 원사 제조 성공
-   - [비건뉴스] 재활용 선별장 경사판은 포장재 모양으로 갈라낸다
-   - [전자신문] 연구진이 폐플라스틱 열분해유 속불순물 종류별로 분석실험을 하고 있다.
-   - [비건뉴스] 잉글랜드, 비닐 포장재·봉투 분리수거 의무 2030년으로 연기
-   - [미주중앙일보] KTR, 포장협회와 ‘포장재 기업 수출’ 지원 협약
-   - [뉴시스] 페트병과 폐플라스틱으로 꾸민 업사이클 패션
+   - [Plastics News] Will PE producers hold their price gains in 2027?
+   - [EUWID Recycling and Waste Management] Clean Planet Energy acquires Quantafuel's pyrolysis plant in Skive
+   - [Plastics News] Incoming California governor pressured to defend plastics EPR law
+   - [Packaging Europe] Preparing for PPWR Article 6: Why label choice starts with the complete packaging
+   - [Plastics News] From recycling to machinery: How Asia is reshaping the global plastics market
+   - [Packaging Europe] Depolymerization technology licensed for 70,000 metric tons of rPET
    - [Packaging Insights] High-PCR Nanolayer Packaging Films | Peak Nano
-   - [Plastics News] PE prices flatten as resin buyers weigh risks heading into 2027
-   - [Plastics News] L.A. Olympics pushed to drop single-use plastic for reusables
-   - [Recycling Today] Suntory’s La Casera switches to 100 percent rPET bottles
-   - [Plastics News] Covestro invests in Chinese automotive plastics recycler Ausell
    [요약] 실패 HTTPError: 플라스틱 5g 넘게 삼킨 슴새 새끼, 번식지로 거의 못 돌아왔다
-   [요약] 8/12건
->> data/news_plastic.json, history/news_plastic_20261207.json 저장
->> [biogas] 수집 범위 국내 73시간 / 해외 73시간
-   [국내] '바이오가스' 4건
+   [요약] 11/12건
+>> data/news_plastic.json, history/news_plastic_20261208.json 저장
+>> [biogas] 수집 범위 국내 36시간 / 해외 72시간
+   [국내] '바이오가스' 2건
    [국내] '바이오메탄' 2건
    [국내] '바이오가스 생산목표제' 0건
    [국내] '유기성폐자원' 0건
-   [국내] '음식물류폐기물 바이오가스' 0건
-   [국내] '가축분뇨 바이오가스' 0건
-   [국내] '혐기성소화' 0건
-   [국내] '하수슬러지 바이오가스' 1건
-   [국내] '바이오가스화시설' 0건
+   [국내] '음식물류폐기물 바이오가스' 1건
+   [국내] '가축분뇨 바이오가스' 1건
+   [국내] '혐기성소화' 2건
+   [국내] '하수슬러지 바이오가스' 0건
+   [국내] '바이오가스화시설' 1건
    [국내] '음식물쓰레기 처리' 0건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 33건
-   [해외] 'biogas' 44건
-   [해외] '"renewable natural gas"' 12건
-   [해외] '"anaerobic digestion"' 8건
+   [해외] 'biomethane' 35건
+   [해외] 'biogas' 52건
+   [해외] '"renewable natural gas"' 11건
+   [해외] '"anaerobic digestion"' 7건
    [해외] 'biomethane price' 11건
    [해외] '"guarantees of origin" biomethane' 1건
-   [해외] 'biomethane grid injection' 2건
-   [해외] 'RNG landfill gas' 8건
-   [해외 전문지] bioenergy-news.com 8건
-   [해외 전문지] gasworld.com 20건
+   [해외] 'biomethane grid injection' 3건
+   [해외] 'RNG landfill gas' 4건
+   [해외 전문지] bioenergy-news.com 11건
+   [해외 전문지] gasworld.com 17건
    [해외 전문지] endswasteandbioenergy.com 1건
-   [해외 전문지] argusmedia.com 2건
-   [해외 전문지] qcintel.com 5건
+   [해외 전문지] argusmedia.com 1건
+   [해외 전문지] qcintel.com 3건
    [해외 전문지] biomassmagazine.com 13건
    [해외 전문지] europeanbiogas.eu 0건
    [해외 전문지] biogasworld.com 0건
    [해외 전문지] montelnews.com 0건
-   [해외 전문지] wastedive.com 5건
->> [biogas] 국내 7건 → 4건, 해외 173건 → 10건
+   [해외 전문지] wastedive.com 4건
+>> [biogas] 국내 9건 → 2건, 해외 174건 → 10건
+   - [비건뉴스] 북아일랜드, 바이오메탄 가스망 보강비 분담안 15일까지 의견 수렴
    - [IndexBox] 2035년 곡물 사일리지 시장 전망: 낙농 축군 확대와 바이오가스 수요가 성장 견인
-   - [비건뉴스] 하수 바이오가스 실록산은 왜 연소 전에 제거할까
-   - [브레이크뉴스] 충주시, 바이오가스 활용 에너지 자립률 32% 달성…전국 160개 지자체 평가서 선진 하수행정 입증
-   - [가스신문] GHG 프로토콜, 바이오메탄 인증서 명확한 설명 추가
+   - [Bioenergy Insight Magazine] European biomethane output rises 13% as installed capacity reaches 8.2bcm
+   - [BusinessGreen] 'What a waste': Study warns biogas sector struggling to keep pace with surge in demand
+   - [Quantisnow] Clean Energy to Provide Nationwide RNG Fueling for Penske Truck Leasing’s New X15N Fleet Offering
+   - [Legal Desire] Clifford Chance advises lenders and hedging banks on the financing of nine agricultural biomethane projects developed by Tenea Energies
+   - [Cyprus Shipping News] Gasum opens new biogas filling station in Vestby, Norway
    - [Biomass Magazine] Construction begins on liquefied biogas facility at the Port of Gothenburg in Sweden
+   - [BioEnergy Times] Assam plans Rs 250 crore dairy and biogas projects to strengthen rural economy
    - [Moneyweb] Biogas from farm waste can offer clean energy and organic fertiliser
-   - [Biomass Magazine] Hydron Energy showcases innovative RNG technology at Bailey Landfill
-   - [The Economic Times] Himanta Biswa Sarma inspects sites for Rs 250 crore dairy, biogas projects
-   - [EdexLive] DU's Miranda House sets up biogas plant to process 50-60 kg kitchen waste daily; over 200 students placed
-   - [Bioenergy Insight Magazine] CEGH launches monthly biomethane price benchmark
-   - [Bioenergy Insight Magazine] New biomethane plants come online in Tuscany and Piedmont
-   - [Bioenergy Insight Magazine] Illinois opens $20.7m grant round for biomethane projects
-   - [Politechnika Łódzka] Over PLN 8 million from NCBR for water recovery technology from biogas plants
-   - [energynews.pro] Heygaz Biomethane raises debt financing package to more than €225 million
-   [요약] 2/4건
->> data/news_biogas.json, history/news_biogas_20261207.json 저장
+   - [HydroNews] Heygaz Biomethane ottiene nuovi finanziamenti per incrementare la produzione di biometano in Europa
+   - [ET EnergyWorld] Miranda House sets up biogas plant to process 50-60 kg kitchen waste daily; over 200 students placed
+   [요약] 1/2건
+>> data/news_biogas.json, history/news_biogas_20261208.json 저장
