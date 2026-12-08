@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 20:12",
+ "updated": "2026-12-08 22:36",
  "items": {
   "rec": {
    "name": "REC 현물",
@@ -184,7 +184,7 @@
    "item": "실물 EUA ETC",
    "unit": "€/톤",
    "date": "2026-12-08",
-   "value": 79.68,
+   "value": 79.0,
    "prev_date": "2026-12-07",
    "prev_value": 79.38,
    "src": "Yahoo Finance (SparkChange Physical Carbon EUA ETC, LSE)",
@@ -210,9 +210,9 @@
     81.43,
     80.46,
     79.38,
-    79.68
+    79.0
    ],
-   "krw_t": 113611
+   "krw_t": 112641
   }
  },
  "extra": {
