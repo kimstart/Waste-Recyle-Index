@@ -1,108 +1,111 @@
 >> [plastic] 수집 범위 국내 36시간 / 해외 72시간
    [국내] '폐플라스틱' 4건
    [국내] '재생원료 플라스틱' 6건
-   [국내] '재생플라스틱' 실패: HTTPError
-   [국내] '플라스틱 재활용' 14건
-   [국내] '페트 재활용' 4건
-   [국내] '열분해유' 1건
-   [국내] '화학적 재활용' 4건
-   [국내] '폐비닐' 0건
+   [국내] '재생플라스틱' 12건
+   [국내] '플라스틱 재활용' 15건
+   [국내] '페트 재활용' 5건
+   [국내] '열분해유' 0건
+   [국내] '화학적 재활용' 실패: HTTPError
+   [국내] '폐비닐' 1건
    [국내] '재생원료 사용 의무' 3건
-   [국내] '플라스틱 협약' 3건
-   [국내] '순환경제 플라스틱' 11건
-   [국내] '재활용 선별장' 10건
-   [국내] 반복 소재어: []
-   [해외] 'rPET' 8건
+   [국내] '플라스틱 협약' 1건
+   [국내] '순환경제 플라스틱' 8건
+   [국내] '재활용 선별장' 9건
+   [국내] 반복 소재어: ['수요']
+   [해외] 'rPET' 6건
    [해외] '"recycled PET"' 9건
-   [해외] '"chemical recycling"' 10건
+   [해외] '"chemical recycling"' 9건
    [해외] '"plastic pyrolysis"' 1건
-   [해외] '"recycled content" plastic' 10건
+   [해외] '"recycled content" plastic' 9건
    [해외] '"plastics treaty"' 6건
    [해외] '"recycled polypropylene"' 6건
-   [해외] '"plastic recycling"' 10건
-   [해외] 'PPWR recycled' 8건
-   [해외] '"recycled plastic" prices' 11건
-   [해외 전문지] plasticsnews.com 23건
-   [해외 전문지] plasticstoday.com 41건
-   [해외 전문지] packaginginsights.com 18건
-   [해외 전문지] resource-recycling.com 실패: HTTPError
-   [해외 전문지] recyclingtoday.com 28건
-   [해외 전문지] recyclinginternational.com 3건
+   [해외] '"plastic recycling"' 13건
+   [해외] 'PPWR recycled' 9건
+   [해외] '"recycled plastic" prices' 10건
+   [해외 전문지] plasticsnews.com 24건
+   [해외 전문지] plasticstoday.com 34건
+   [해외 전문지] packaginginsights.com 20건
+   [해외 전문지] resource-recycling.com 13건
+   [해외 전문지] recyclingtoday.com 29건
+   [해외 전문지] recyclinginternational.com 5건
    [해외 전문지] sustainableplastics.com 0건
-   [해외 전문지] euwid-recycling.com 실패: HTTPError
-   [해외 전문지] packagingeurope.com 19건
-   [해외 전문지] packaging-gateway.com 9건
-   [해외 전문지] letsrecycle.com 10건
-   [해외 전문지] icis.com 12건
-   [해외 RSS] Recycling Today 6건
-   [해외] 전문지 외 제외: Bay News 9, Demócrata, Eagle-Tribune, Facebook, Free Press Journal, HUB-4.COM, Herald.Wales, Hydrocarbon Engineering, Il Sole 24 ORE, Inside FMCG, KSAT, Multibagg AI, Toronto Star, Wisevoter, www.suaralandak.co.id, 매일경제
->> [plastic] 국내 60건 → 12건, 해외 248건 → 6건
+   [해외 전문지] euwid-recycling.com 8건
+   [해외 전문지] packagingeurope.com 17건
+   [해외 전문지] packaging-gateway.com 8건
+   [해외 전문지] letsrecycle.com 8건
+   [해외 전문지] icis.com 9건
+   [해외 RSS] Recycling Today 7건
+   [해외] 전문지 외 제외: Blueberries Consulting, Cleantech Group, Demócrata, Facebook, Hawaii Free Press, Herald.Wales, Hydrocarbon Engineering, Il Sole 24 ORE, Inside FMCG, Multibagg AI, www.suaralandak.co.id, 매일경제
+>> [plastic] 국내 64건 → 12건, 해외 260건 → 9건
+   - [비건뉴스] 일본, 폐식용유 든 플라스틱병·폐인조잔디 재활용 실증
+   - [비건뉴스] 울진 폐비닐, 로덴·하이덴으로 나눠 배출
+   - [IndexBox] 저급 플라스틱 재활용: 장벽은 기술이 아닌 수요 - 뉴스 및 통계
+   - [코리아쉬핑가제트] 로지스올, 재생 플라스틱 파렛트 국제 환경성 인증 획득
    - [비건뉴스] 안전벨트 자투리·페트병 섬유가 르노 조에 원단으로
    - [테크M] [탄소중립과 혁신V] (15)한국 순환경제 모델의 아시아 확장
-   - [비건뉴스] 춘천 신북 재활용도움센터, 1년간 재활용품 28톤 매각
-   - [https://www.2news.co.kr/] 아케마, 유럽 바이오 기반 플라스틱 수요 촉진 유노미아 연구 결과 환영
    - [에너지프로슈머] 탄소포집부터 폐플라스틱 재활용까지…환경기술 우수성과 20선 선정
-   - [IndexBox] 식품 포장 수요에 힘입어 2035년까지 확장 전망인 플라스틱 트레이 성형기 시장
    - [IndexBox] 경질 투명 플라스틱 시장 2035년 전망: 경량 자동차 글레이징 수요가 성장 견인 - 뉴스 및 통계
    - [충청탑뉴스] "재활용품 선별 과정 직접 보고 배워요"… 천안도시공사, 재활용선별장 견학·체험 연중 운영
    - [중앙일보] [라이프 트렌드&] 병 입구 낮추고 재생 페트 3억 개 생산 … 플라스틱 줄이기에 진심
+   - [브런치] 페트병에서 혼방 헌옷으로 옮겨가는 화학적 재활용
    - [매일경제] 수퍼빈, 버려진 페트병, AI로 모아 플라스틱 순환경제 견인
-   - [임팩트온] 일본 리버·스미토모화학, 폐차 플라스틱 車부품 원료로 재활용…연 1700톤 처리
-   - [임팩트온] 美 타깃, 플라스틱 봉투 규제 위반으로 175억원 낸다...부직포 가방이 문제
-   - [Plastics News] Will PE producers hold their price gains in 2027?
+   - [Plastics News] Brightmark plans to sell plastic pellets from idled Indiana pyrolysis plant
+   - [EUWID Recycling and Waste Management] PET recycling: German flake prices edge higher in November
+   - [letsrecycle.com] EXPORT ANALYSIS: Can the UK keep its plastic waste at home?
+   - [EUWID Recycling and Waste Management] Clean Planet Energy acquires Quantafuel's pyrolysis plant in Skive
    - [Plastics News] Incoming California governor pressured to defend plastics EPR law
    - [Packaging Europe] Preparing for PPWR Article 6: Why label choice starts with the complete packaging
    - [Plastics News] From recycling to machinery: How Asia is reshaping the global plastics market
    - [Packaging Europe] Depolymerization technology licensed for 70,000 metric tons of rPET
    - [Packaging Insights] High-PCR Nanolayer Packaging Films | Peak Nano
-   [요약] 실패 URLError: 탄소포집부터 폐플라스틱 재활용까지…환경기술 우수성과 20선 선정
    [요약] 실패 URLError: "재활용품 선별 과정 직접 보고 배워요"… 천안도시공사, 재활용선별장 견
-   [요약] 실패 HTTPError: [라이프 트렌드&] 병 입구 낮추고 재생 페트 3억 개 생산 … 플라스틱
-   [요약] 7/12건
->> data/news_plastic.json, history/news_plastic_20261208.json 저장
+   [요약] 실패 HTTPError: 페트병에서 혼방 헌옷으로 옮겨가는 화학적 재활용
+   [요약] 6/12건
+>> data/news_plastic.json, history/news_plastic_20261209.json 저장
 >> [biogas] 수집 범위 국내 36시간 / 해외 72시간
    [국내] '바이오가스' 2건
-   [국내] '바이오메탄' 3건
+   [국내] '바이오메탄' 4건
    [국내] '바이오가스 생산목표제' 0건
    [국내] '유기성폐자원' 1건
    [국내] '음식물류폐기물 바이오가스' 1건
    [국내] '가축분뇨 바이오가스' 1건
-   [국내] '혐기성소화' 2건
+   [국내] '혐기성소화' 3건
    [국내] '하수슬러지 바이오가스' 0건
    [국내] '바이오가스화시설' 2건
    [국내] '음식물쓰레기 처리' 0건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 35건
+   [해외] 'biomethane' 32건
    [해외] 'biogas' 52건
-   [해외] '"renewable natural gas"' 13건
-   [해외] '"anaerobic digestion"' 9건
-   [해외] 'biomethane price' 13건
-   [해외] '"guarantees of origin" biomethane' 1건
-   [해외] 'biomethane grid injection' 2건
+   [해외] '"renewable natural gas"' 16건
+   [해외] '"anaerobic digestion"' 8건
+   [해외] 'biomethane price' 12건
+   [해외] '"guarantees of origin" biomethane' 0건
+   [해외] 'biomethane grid injection' 1건
    [해외] 'RNG landfill gas' 3건
-   [해외 전문지] bioenergy-news.com 10건
-   [해외 전문지] gasworld.com 17건
+   [해외 전문지] bioenergy-news.com 6건
+   [해외 전문지] gasworld.com 28건
    [해외 전문지] endswasteandbioenergy.com 1건
-   [해외 전문지] argusmedia.com 1건
-   [해외 전문지] qcintel.com 11건
-   [해외 전문지] biomassmagazine.com 13건
+   [해외 전문지] argusmedia.com 4건
+   [해외 전문지] qcintel.com 6건
+   [해외 전문지] biomassmagazine.com 12건
    [해외 전문지] europeanbiogas.eu 0건
    [해외 전문지] biogasworld.com 0건
    [해외 전문지] montelnews.com 0건
-   [해외 전문지] wastedive.com 4건
->> [biogas] 국내 12건 → 3건, 해외 185건 → 10건
+   [해외 전문지] wastedive.com 3건
+>> [biogas] 국내 14건 → 4건, 해외 184건 → 10건
+   - [가스신문] SGN, 스코틀랜드 3개 지역에 바이오메탄 공급
    - [https://www.2news.co.kr/] 프랑스 나트랑·SDE03·GRDF, 물랭 지역 바이오메탄 역송 설비 가동
    - [굿모닝경제] 포스코이앤씨, 인니서 첫 해외 바이오가스 개발 추진…경제성 분석 착수
    - [비건뉴스] 북아일랜드, 바이오메탄 가스망 보강비 분담안 15일까지 의견 수렴
+   - [ENDS Waste & Bioenergy] ‘Massive problem’: Green gas funding bottleneck hurts AD plant prospects
+   - [Argus Media] Dutch senate approves renewable gas blending obligation
+   - [Trade Brains] SFC Environmental Eyes ₹7,000 Cr Order Pipeline: Can Water Recycling and Biogas Drive 30% Annual Growth?
    - [The Blunt Times] IIT Gandhinagar Researchers Develop Catalyst to Turn Biogas into Valuable Industrial Fuel
-   - [Table.Briefings] Biomethane: BUND warns of a supply shortage in the building sector
    - [Dalton Daily Citizen] Renewable natural gas facility planned for Old Dixie Landfill
+   - [ANDAMAN SHEEKHA] Sustainable Energy for Nicobar: Farmers Trained at Perka Model Biogas Plant
+   - [Bioenergy Insight Magazine] European biomethane output rises 13% as installed capacity reaches 8.2bcm
+   - [BusinessGreen] 'What a waste': Study warns biogas sector struggling to keep pace with surge in demand
    - [Waste Dive] California leads biogas deployment; RNG news from Divert, WM, Waga
-   - [DC Advisory] DC Advisory advises Heygaz, an InfraVia-backed company, on the top-up financing of its pan-European biomethane platform
-   - [Interfax-Ukraine] How I-Maximum Created a New LPG Market in Poland for Biomethane: Expert View from Andrey Dorofeyev
-   - [Cyprus Shipping News] Gasum opens new biogas filling station in Vestby, Norway
    - [The Times of India] Goa govt unveils policy to boost compressed biogas plants
-   - [Biomass Magazine] Construction begins on liquefied biogas facility at the Port of Gothenburg in Sweden
-   - [BioEnergy Times] Hydron Energy demonstrates biogas upgrading technology to reduce renewable natural gas production costs
-   [요약] 3/3건
->> data/news_biogas.json, history/news_biogas_20261208.json 저장
+   [요약] 4/4건
+>> data/news_biogas.json, history/news_biogas_20261209.json 저장
