@@ -1,1 +1,27 @@
->> 오늘 이미 확인함(2026-12-07 12:08) → 하루 한 번만 조회
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT 결과공개] 2026-10-24~2026-12-08: 151건 확인
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT 입찰공고] 진행 공고 확인 49건
+>> [세대수] 응답 항목: ['bjdCode', 'codeAptNm', 'codeHallNm', 'codeHeatNm', 'codeMgrNm', 'codeSaleNm', 'doroJuso', 'hoCnt', 'kaptAcompany', 'kaptAddr', 'kaptBaseFloor', 'kaptBcompany', 'kaptCode', 'kaptDongCnt', 'kaptFax', 'kaptMarea', 'kaptMparea135', 'kaptMparea136', 'kaptMparea60', 'kaptMparea85', 'kaptName', 'kaptTarea', 'kaptTel', 'kaptTopFloor', 'kaptUrl', 'kaptUsedate', 'kaptdEcntp', 'kaptdaCnt', 'ktownFlrNo', 'privArea', 'zipcode']
+>> [세대수] 새로 조회 4건, 누적 768개 단지
+>> [K-APT] /bid/bidDetail.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> 저장: 1633건 · 상태 {'재공고': 8, '신규공고': 30, '취소': 400, '유찰': 436, '낙찰': 729, '입찰마감': 9, '낙찰무효': 21} · 시스템 {'K-APT': 1101, 'KG2B전자입찰': 478, '아파트장터 A2P': 43, '한국환경공단': 7, '아파트비드포유': 4} · 상세 1건 읽음 · 1년 채우기 완료
+   2026-11-26 남양주시  | K-APT | 다산펜테리움 리버테라스1차 | 폐기물관리법에 따른 재활용품 매각업체선정 공고 | 낙찰 7,929,600
+   2026-11-26 인천    | K-APT | 청라웰카운티1차아파트 | 재활용품 수거업체 선정 입찰공고(1차) | 낙찰 16,068,240
+   2026-11-25 서울    | KG2B전자입찰 | 힐스테이트메디알레 | 재활용수거업체 | 낙찰 40,294,440
+   2026-11-25 파주시   | 아파트장터 A2 | 힐스테이트 더운정아파트 | 재활용품 수거업체 선정 입찰공고 | 낙찰 11,249,280
+   2026-11-25 성남시   | 아파트장터 A2 | 하대원아튼빌 | 재활용품 수거업체 선정 입찰 공고 | 낙찰 77,555,448
+   2026-11-23 용인시   | K-APT | 흥덕11단지경남아너스빌 | 재활용품수거용역 재입찰 | 낙찰 11,772,000
+   2026-11-23 서울    | K-APT | 월계사슴2단지 | 재활용품 수거 용역업체 선정 입찰 공고 | 낙찰 19,530,000
+   2026-11-23 파주시   | K-APT | 파주운정한울마을5단지 | 재활용품수거업체 선정 입찰공고 | 낙찰 21,300,840
+   2026-11-20 인천    | KG2B전자입찰 | 구월유승한내들퍼스티지아파트 | 재활용품 수거업체 선정 입찰공고 | 낙찰 10,320,000
+   2026-11-20 경기    | 아파트장터 A2 | 에버랜드역 칸타빌 아파트 | 폐기물(재활용) 처리업체 선정 공고 | 낙찰 3,340,800
