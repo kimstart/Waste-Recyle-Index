@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-09 03:51",
+ "updated": "2026-12-09 15:50",
  "domestic": [
+  {
+   "title": "【ESG Deal】체인크래프트, 친환경 화학원료 생산 투자유치·어스엔, 산업폐열 저장 기술 상용화·포테닉스, 바이오메탄 생산효율 개선 자금 조달",
+   "source": "임팩트온",
+   "link": "https://www.impacton.net/news/articleView.html?idxno=31036",
+   "pub": "2026-12-09 12:22",
+   "more": 0,
+   "summary": "체인크래프트, 석유·팜유 대체 화학원료 생산에 1억5800만유로 조달 지난 8일 네덜란드 바이오화학 기업 체인크래프트(ChainCraft)가 식품 부산물 기반 석유화학 대체 원료 생산시설 구축을 위해 1억5800만유로(약 2265억원) 이상의 자금을 조달했다고 밝혔다. 레오닉, 에너지 설비 시공 AI 투자유치·베르데, 바이오차 아스팔트 상용화·잉지동리, 에너지 관리 AI 투자유치"
+  },
   {
    "title": "SGN, 스코틀랜드 3개 지역에 바이오메탄 공급",
    "source": "가스신문",
@@ -16,25 +24,16 @@
    "pub": "2026-12-08 08:49",
    "more": 0,
    "summary": "잉여 재생가스를 배급망에서 수송망으로 전환… 2030년 알리에주 그린가스 비중 30% 달성 기반 마련 현재 알리에주에는 10개의 바이오메탄 생산 시설이 가동 중이며, 연간 164기가와트시(GWh)의 가스를 지역 배급망에 주입하고 있다. 여기에 9개의 신규 프로젝트가 가스망 운영사에 타당성 조사를 요청한 상태로, 2030년까지 그린가스 비중 30% 달성을 목표로 빠르게 성장하고 있다."
-  },
-  {
-   "title": "포스코이앤씨, 인니서 첫 해외 바이오가스 개발 추진…경제성 분석 착수",
-   "source": "굿모닝경제",
-   "link": "https://www.goodkyung.com/news/articleView.html?idxno=294273",
-   "pub": "2026-12-07 18:10",
-   "more": 0,
-   "summary": "포스코이앤씨가 인도네시아에서 첫번째 해외 바이오가스 사업개발을 검토하고 있다. 포스코이앤씨는 지난 1일 경상국립대 산학협력단과 5995만원 규모의 원료 성상조사 및 현지 기술 컨설팅 용역 계약을 체결했다. 포스코이앤씨는 팜유 생산시설 1곳을 대상으로 263억원 규모의 자원화 시설 개발과 여러 생산시설을 연계한 776억원 규모의 통합 자원화 클러스터 구축에 따른 경제성 분석을 한다."
-  },
-  {
-   "title": "북아일랜드, 바이오메탄 가스망 보강비 분담안 15일까지 의견 수렴",
-   "source": "비건뉴스",
-   "link": "https://www.vegannews.co.kr/news/article.html?no=417936",
-   "pub": "2026-12-07 15:59",
-   "more": 0,
-   "summary": "북아일랜드가 가축 분뇨와 음식물류 폐기물 등에서 만든 바이오메탄을 기존 가스망에 공급하기 위한 비용 분담안을 놓고 현지시간 오는 15일 오후 5시까지 의견을 받는다. 북아일랜드 경제부와 농업·환경·농촌부는 지난 10월 20일 공개한 바이오메탄 전략·정책 협의안에 이 같은 방향을 담았다. 현행 방식에서는 생산자가 자체 연결비뿐 아니라 접속에 필요한 가스망 보강비도 부담한다."
   }
  ],
  "overseas": [
+  {
+   "title": "Clean Energy to provide nationwide RNG fueling for Penske Truck Leasing’s new X15N fleet offering",
+   "source": "Biomass Magazine",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUEJMOUlaVm1hSkY3eEpWNjRjZy1uMGtPT1VlV1E1dkcxT0dNV1M4eFc1MU41NVJwNm5nRkhVMEttaEdETFppRndDNHBKSENqbVVyUWc0NEVCVGlLYnBJSjFTbkNMNVJTYk55cFBESGtlNTZpZXNxOG1fb1FoYjYtUW1DN0JVYVJjUU9NLTlmUFJ1OXJkNGVmRll3UWF2SGI3MXhMMnVFM3RHeGc1dzNXd0dFbTJINURLYW1VM0hVeHFEdWltRlYtUTlTQ2ZzUQ?oc=5",
+   "pub": "2026-12-09 08:09",
+   "more": 0
+  },
   {
    "title": "‘Massive problem’: Green gas funding bottleneck hurts AD plant prospects",
    "source": "ENDS Waste & Bioenergy",
@@ -57,6 +56,13 @@
    "more": 0
   },
   {
+   "title": "Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility",
+   "source": "Waste360",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXZ3cllXR2lpLUF4MEV6Z1JnQkMyNnJWMHktOVVuamZNbzNqMkwtWXdSTTN6dDdsRllVVzZRWC1oOGpCLWRlRFV2NGRzd0FtbXRpcm5PVS1zZERQak5WY2VCb1lfbUkwVTZmUEJvQ083Rk5PU1dCX0NOMjRTeC1kTGxqNF9ZdVVKVmFiNTZkSG1SMzk3VDRCcGFjblNzcXNYMlFaRlZzM2xYY2NHdEFEdUxWLXE1dw?oc=5",
+   "pub": "2026-12-08 20:06",
+   "more": 2
+  },
+  {
    "title": "IIT Gandhinagar Researchers Develop Catalyst to Turn Biogas into Valuable Industrial Fuel",
    "source": "The Blunt Times",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGwxRl9SdzdxcGZDdW0ydmhVYTRneUUwQ1NlWFY1N0EtLW10QTBuU0ZxOEwtajlycW9VSkhrOVNQOWR1Vy1iMnN4UnVoWU12Snh5cUk5Y1djRzBvR3RMS00tX252UW9wWDRoNU16RGRLUjBnSHB1MnRSWVNfYnVHSGphWGpWTjhmUEpMeHJDTHlyX1BCUFVWLVZraUhsNjg2TE1JX3VrYm8xY1dVQTgyUzFrYUtnZDJkeDdUbktR?oc=5",
@@ -64,25 +70,11 @@
    "more": 0
   },
   {
-   "title": "Renewable natural gas facility planned for Old Dixie Landfill",
-   "source": "Dalton Daily Citizen",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUnVCZGJEdlZhNGw0Mi16ZG95dnJ5Rk5oRmtlXzNBNzNGU0VBYlVMTjhXQ1djUzVNS3d5cS1nZGZObG9lUVVGOUk1UGUxSnZtbk0wbmNqbkJSNXFpdFo3Zld4bUxXWkpRR3pfYjNXbHRjaUpTQmlsbV84Rnp4YWVwZGdFMzlSM1UwNmhRNmZqT1Qwc2g5ZEJNTFJpNWcyZlJC?oc=5",
-   "pub": "2026-12-08 07:23",
-   "more": 3
-  },
-  {
-   "title": "Sustainable Energy for Nicobar: Farmers Trained at Perka Model Biogas Plant",
-   "source": "ANDAMAN SHEEKHA",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nTGRuNUJVbExSS3paRTNOWWVRLVVmR2YyWXZfd2JWVkd1YU9YVDB3eTQtemU0LVFOWnpES3hqRXMwZVB1SlJZV05B?oc=5",
-   "pub": "2026-12-08 03:17",
-   "more": 0
-  },
-  {
-   "title": "European biomethane output rises 13% as installed capacity reaches 8.2bcm",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdTNDclNuWV90ekhVaEhFbENrbkxIUG9oQWJlNEVRWHp0Z1AzRm96bERWYWQ2MVhRZ2xVMlFzRzlSZ2RVYVI3N0Z0QTloWUZqb0FPLUtib1dVR29waWdjVzE2Z3B6QWs3S2ZZblFnR3Nubm1laVExUHFOcEo0azcwOUFQYm1vMFJvRmNtVkpMV0R5SzQydWtoUDJnMThySk8zN1dDUU9TQ2w5R3R2MkE?oc=5",
-   "pub": "2026-12-08 02:12",
-   "more": 0
+   "title": "Dalton-Whitfield Solid Waste Authority and Waga Energy to Produce RNG at Old Dixie Landfill in Dalton, Georgia",
+   "source": "www.sharewise.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTWVpVGNvUnVQSi1ic0FTSzdMT2taczA4MXRfTmFXRlJhbXpmUU5yRkhUdVAyMVpUNHZlWndTYUdvYW1td0VCTXVXb3AtRUdPY2YyYlRnV3IzREJGNEJxSTJLYXZYa2FtMU55SlRSaUwzd2ZMNXE1blI4M25pdk9YM3AzaDJDcG1iVlhISlJ4Yy1nLTBOdURORnVYVy04NWR6T1R3ZGtMOEs5WEVOdjZKLXhtNFRxRlZrM1U5aF9vZnF1V1pnU0FZYlE2R0tUSUpTYTdmMVc4VnV5N0ZDQ3FkMFBjTmZxRGhRYzJkZWdlUlV6WGMxd1UzSUg2Z1A2Rm40VDVhbXVCLTM?oc=5",
+   "pub": "2026-12-08 02:00",
+   "more": 2
   },
   {
    "title": "'What a waste': Study warns biogas sector struggling to keep pace with surge in demand",
@@ -99,11 +91,11 @@
    "more": 0
   },
   {
-   "title": "Goa govt unveils policy to boost compressed biogas plants",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN2pSb01pTXBqRnJrVl9EX2c2cWZkYVZ2MjZkNnZPSl9ab1Ryd1Y2aUw4LUh4eWUyUF9yV1ZFc2FqajJDVGV6bDNkT1Z2RmFUWnpiaENfQld3Vk01cjNWN3RKc0ZSOTVqdGF3T05rQUkxNEJOQWNNY0VIVnN4MW9sd3k1VzFwV3JYSFYyTGt1THItc3B3XzA5UUk0Y0JiTnRGaG13S1BCR29XXy1yVUtEc0pKSndZbzVxUjQwR1FUY0F1ZkR4OThB0gHMAUFVX3lxTFBMUG1ELUtjVHJrTVZiZFBRVWpnYjZTWFlRZW5NREFncVBxRnozODBHNmRTNDJtVFB5ekdZZFpTWDhmS0cxZTlpZkh6d29DdHVqajk1MXRaOGl2bEtNMThBdFhLNDNFNVNoRXJRbDhXM1g0cmx5SlFMSzE3OFFtZ0E3VUtIOThobHo0eE1iM3BDWEJDNzB2b2M2OUhYTkptWF9mSTJZdnVfWk9zaThkUVpJa0VlaVB6bEVFcFJIb0tPRGVobXBrYi1qQW85aQ?oc=5",
-   "pub": "2026-12-06 05:41",
-   "more": 4
+   "title": "Goa launches 10-year Compressed Biogas Policy to boost clean energy",
+   "source": "Daijiworld",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPaVlsdkk5YUh3QWU2X25PNmVEV3d0X3hOQ1JMTkU4bG5yWEVPbGE4dEh4R2dLbnZMYTY5aDZTZHFQWlBDckpicHA5YmpHSUhENWlESlFyRzBlT3RfRENvOUYtSzRxdzF6bUE?oc=5",
+   "pub": "2026-12-06 21:40",
+   "more": 1
   }
  ]
 }
