@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-09 15:50",
+ "updated": "2026-12-10 06:25",
  "domestic": [
+  {
+   "title": "세종시, 바이오가스 목표량 149.6% 달성…1억1,800만원 수익",
+   "source": "내외일보",
+   "link": "https://www.naewoeilbo.com/news/articleView.html?idxno=2473824",
+   "pub": "2026-12-10 05:11",
+   "more": 0,
+   "summary": "세종시가 바이오가스 생산목표제를 시행한 첫해 목표량을 49.6% 초과 달성하고, 초과 생산실적 판매로 1억1,800만 원의 재정수입을 올렸다. 세종시는 2025년 바이오가스 생산량이 약 222만Nm³로, 생산목표량인 약 148만Nm³의 149.6%를 기록했다고 10일 밝혔다. 이는 전체 초과 생산실적의 98.8%로, 약 1억1,800만 원의 수입을 거뒀다."
+  },
+  {
+   "title": "액비 탱크 트럭 시장 2035년 전망: 규제와 바이오가스 수요가 성장 견인 - 뉴스 및 통계",
+   "source": "IndexBox",
+   "link": "https://www.indexbox.io/ko/blog/liquid-manure-tanker-truck-market-forecast-to-2035-driven-by-nutrient-management-rules-and-biogas-feedstock-demand/",
+   "pub": "2026-12-09 19:51",
+   "more": 0
+  },
   {
    "title": "【ESG Deal】체인크래프트, 친환경 화학원료 생산 투자유치·어스엔, 산업폐열 저장 기술 상용화·포테닉스, 바이오메탄 생산효율 개선 자금 조달",
    "source": "임팩트온",
@@ -8,25 +23,30 @@
    "pub": "2026-12-09 12:22",
    "more": 0,
    "summary": "체인크래프트, 석유·팜유 대체 화학원료 생산에 1억5800만유로 조달 지난 8일 네덜란드 바이오화학 기업 체인크래프트(ChainCraft)가 식품 부산물 기반 석유화학 대체 원료 생산시설 구축을 위해 1억5800만유로(약 2265억원) 이상의 자금을 조달했다고 밝혔다. 레오닉, 에너지 설비 시공 AI 투자유치·베르데, 바이오차 아스팔트 상용화·잉지동리, 에너지 관리 AI 투자유치"
-  },
-  {
-   "title": "SGN, 스코틀랜드 3개 지역에 바이오메탄 공급",
-   "source": "가스신문",
-   "link": "https://www.gasnews.com/news/articleViewAmp.html?idxno=128073",
-   "pub": "2026-12-08 17:26",
-   "more": 0,
-   "summary": "바이오에너지뉴스닷컴에 따르면 가스 유통업체인 SGN은 스코틀랜드의 세 지역에 천연가스 대신 지역에서 생산된 바이오메탄만으로 공급할 수 있다는 타당성 조사 결과를 발표했다. 바이오메탄 아일랜드 연구는 인버네스, 에어셔, 에든버러를 대상으로 진행되었다. 총 자본 투자는 MW당 230만 파운드를 기준으로 약 29억 파운드로 추산되며, 이 중 7억 파운드는 자본, 22억 파운드는 부채이다."
-  },
-  {
-   "title": "프랑스 나트랑·SDE03·GRDF, 물랭 지역 바이오메탄 역송 설비 가동",
-   "source": "https://www.2news.co.kr/",
-   "link": "https://www.2news.co.kr/news/articleView.html?idxno=35106",
-   "pub": "2026-12-08 08:49",
-   "more": 0,
-   "summary": "잉여 재생가스를 배급망에서 수송망으로 전환… 2030년 알리에주 그린가스 비중 30% 달성 기반 마련 현재 알리에주에는 10개의 바이오메탄 생산 시설이 가동 중이며, 연간 164기가와트시(GWh)의 가스를 지역 배급망에 주입하고 있다. 여기에 9개의 신규 프로젝트가 가스망 운영사에 타당성 조사를 요청한 상태로, 2030년까지 그린가스 비중 30% 달성을 목표로 빠르게 성장하고 있다."
   }
  ],
  "overseas": [
+  {
+   "title": "RegatecX – Renewable Gas Technology Conference",
+   "source": "European Biogas Association",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVBXTVhFaFJ5YU1KZXZMeHc2M2J2LTlDOUozNmcwYWxTajNZLThMcUp6eXpjUURHaTBwNHhqM1E4S1Z6TzYzQURDaWgwR1NoUjg3cl9JWHc3QzYzcEtPTE9fVEdFcl90VXROLUw2cHlaNks5b3EyWDJXYTNQckZFRUJWMmVKSUxh?oc=5",
+   "pub": "2026-12-10 00:08",
+   "more": 0
+  },
+  {
+   "title": "ADBA: Why biogas and biomethane could transform the UK’s journey to net zero",
+   "source": "Innovation News Network",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcExmUllrV241allOeXhpWDNhRzllY2lkdlY5d015RjhMQzI5eU53aW9fNmV2cnllSlVoQjhxSnExNXdhbkFJaWplUnFIQmZCZmdOYXBXMWw5dExTT3JfRG9FX0Jub2ZkVjg3YzJWc19sTkFtRXp4c1hZX0tpdDR1dklYZ1RfRXpTSE9FcEhOVDhFWGJpTi1lUHhIMnBHUkVWOWlXMjhpcThDSHV4cTlIX09zUFdEek5GalNJ?oc=5",
+   "pub": "2026-12-09 20:36",
+   "more": 0
+  },
+  {
+   "title": "PGN and Unilever eyes POME-based biomethane to supply industry through 34,000KM gas network",
+   "source": "Indonesia Business Post",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb3pkZHNKcEctLVhVTjFpY1k4QmFNOFdTY05DdzlhbDMtd0RFUmdPYTdpR3Q3eXV3d3NXbkpOUVpoWnBkbi1wa1NxREZzYUZteHlwOUNQV25WWFNXdWhvUlJvWk9fZF90cnpIdnZBdC1TekxyWTh4cW9ieHI4Q1p2WkNLV0hDM1p4LUh3UVBiTWJuaWxWMXVtVXQ5ZXVfR09YNV9ZenZscjI1RWt5Nkg0UnE2X1VYYV9HU3BFSWxLREVOX04tMGs5V0w0b1Iya3g4Z0tmd05FX3h3eVExRndmUno3T2xsZw?oc=5",
+   "pub": "2026-12-09 18:43",
+   "more": 1
+  },
   {
    "title": "Clean Energy to provide nationwide RNG fueling for Penske Truck Leasing’s new X15N fleet offering",
    "source": "Biomass Magazine",
@@ -42,20 +62,6 @@
    "more": 0
   },
   {
-   "title": "Dutch senate approves renewable gas blending obligation",
-   "source": "Argus Media",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1g1NmhOZXdIck5keThKcERQaHpYTGV0QXBOUHZYdFFaRDcySFZFcExEQTZkb0ZtYlRSMHhSYmNxMkRaLVFJc000MWQ3ZEhkeEZtNko5djFFVmZaT1Y4R1VKYTEzNlkwajJrWjZVZmxka1ZOX19mR0tTQmJ3WnY2azBWSlMyeXhBNHdGTDFBZ3BrZVRndVVFQ0tIcTNROThUeEEtcmNYbXBYLUlLbFB3ajZPSkpySnBvdnpldmowQzdsNGgwNVE?oc=5",
-   "pub": "2026-12-09 01:18",
-   "more": 0
-  },
-  {
-   "title": "SFC Environmental Eyes ₹7,000 Cr Order Pipeline: Can Water Recycling and Biogas Drive 30% Annual Growth?",
-   "source": "Trade Brains",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM21WZV9WdllkNl9wdnNWNjJZdWtYSy0zamxvWHVmRlR4TVZfRzVpRjdXVlNZNWtwcFgzRFY1VVlCVEN4c0FKZ2ZwS0RxTmpQcW9vZ2RvTmlsQWpVeXhLel9hd0V0d3NLRWRWS1lvTFN4eEFsVW44QW5hM0c2aVc0bnlaWm9jODBWRHRYOW1RN1FmT0cxR1hJYkZCLUpwc3ZNQTliWFZFdGJReHNDRkxmenQ3a25zbTJoMXBKcUM3TTlfaENnbjRWcHpzaGIzcTNkbGFsbDNwREVkLXdDX2dz?oc=5",
-   "pub": "2026-12-09 00:30",
-   "more": 0
-  },
-  {
    "title": "Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility",
    "source": "Waste360",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXZ3cllXR2lpLUF4MEV6Z1JnQkMyNnJWMHktOVVuamZNbzNqMkwtWXdSTTN6dDdsRllVVzZRWC1oOGpCLWRlRFV2NGRzd0FtbXRpcm5PVS1zZERQak5WY2VCb1lfbUkwVTZmUEJvQ083Rk5PU1dCX0NOMjRTeC1kTGxqNF9ZdVVKVmFiNTZkSG1SMzk3VDRCcGFjblNzcXNYMlFaRlZzM2xYY2NHdEFEdUxWLXE1dw?oc=5",
@@ -63,25 +69,11 @@
    "more": 2
   },
   {
-   "title": "IIT Gandhinagar Researchers Develop Catalyst to Turn Biogas into Valuable Industrial Fuel",
-   "source": "The Blunt Times",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGwxRl9SdzdxcGZDdW0ydmhVYTRneUUwQ1NlWFY1N0EtLW10QTBuU0ZxOEwtajlycW9VSkhrOVNQOWR1Vy1iMnN4UnVoWU12Snh5cUk5Y1djRzBvR3RMS00tX252UW9wWDRoNU16RGRLUjBnSHB1MnRSWVNfYnVHSGphWGpWTjhmUEpMeHJDTHlyX1BCUFVWLVZraUhsNjg2TE1JX3VrYm8xY1dVQTgyUzFrYUtnZDJkeDdUbktR?oc=5",
-   "pub": "2026-12-08 16:42",
-   "more": 0
-  },
-  {
    "title": "Dalton-Whitfield Solid Waste Authority and Waga Energy to Produce RNG at Old Dixie Landfill in Dalton, Georgia",
    "source": "www.sharewise.com",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTWVpVGNvUnVQSi1ic0FTSzdMT2taczA4MXRfTmFXRlJhbXpmUU5yRkhUdVAyMVpUNHZlWndTYUdvYW1td0VCTXVXb3AtRUdPY2YyYlRnV3IzREJGNEJxSTJLYXZYa2FtMU55SlRSaUwzd2ZMNXE1blI4M25pdk9YM3AzaDJDcG1iVlhISlJ4Yy1nLTBOdURORnVYVy04NWR6T1R3ZGtMOEs5WEVOdjZKLXhtNFRxRlZrM1U5aF9vZnF1V1pnU0FZYlE2R0tUSUpTYTdmMVc4VnV5N0ZDQ3FkMFBjTmZxRGhRYzJkZWdlUlV6WGMxd1UzSUg2Z1A2Rm40VDVhbXVCLTM?oc=5",
    "pub": "2026-12-08 02:00",
-   "more": 2
-  },
-  {
-   "title": "'What a waste': Study warns biogas sector struggling to keep pace with surge in demand",
-   "source": "BusinessGreen",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMUp2TWQyUWxZZUFvS2FZa2U3aFBYOVhHeGFKRUZjTkVoQ1V0SlF3OGkzM1BHalJKN19jdEowaF9KRFBrenpycTg2OC1GbGNKa2xDamdyX1pkQl9fVmNhWVlibkF3OEtySE9TZVd4cDJEOUFvdWdiajhkVXhpNm5WcHpCdGFwN0xCNTNFMUJ0NWpicnhreFZNbTJCUlZHaHQ3dVJMTzhn?oc=5",
-   "pub": "2026-12-08 01:59",
-   "more": 1
+   "more": 4
   },
   {
    "title": "California leads biogas deployment; RNG news from Divert, WM, Waga",
@@ -91,11 +83,18 @@
    "more": 0
   },
   {
-   "title": "Goa launches 10-year Compressed Biogas Policy to boost clean energy",
-   "source": "Daijiworld",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPaVlsdkk5YUh3QWU2X25PNmVEV3d0X3hOQ1JMTkU4bG5yWEVPbGE4dEh4R2dLbnZMYTY5aDZTZHFQWlBDckpicHA5YmpHSUhENWlESlFyRzBlT3RfRENvOUYtSzRxdzF6bUE?oc=5",
-   "pub": "2026-12-06 21:40",
-   "more": 1
+   "title": "Goa launches compressed biogas policy to scale up CBG plants",
+   "source": "Bioenergy Insight Magazine",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR1ZWaEREeFFiN0djR3ZKdmhxb1JEMzVUZGlBZEotQ2FCLWU0bjRZQmF6bzdBa1RtQ0wzLW11RmlIbV9WUVZCaF9EeUV0dVk4Q1dmc3plcWZHaEVxbGUycHE4NG1CV1g4VXpJYW5zX1Y4OUhOYlI4MGlRM0VjaDBSZjd2R2hNMnJkMEI4QXFrbDZjTFphWk5hNWVDa2o2QQ?oc=5",
+   "pub": "2026-12-07 20:12",
+   "more": 3
+  },
+  {
+   "title": "Biogas From Farm Waste Can Offer Clean Energy And Organic Fertiliser – Building A Value Chain In Rural South Africa",
+   "source": "Infrastructure News",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWkt3R3JHSFRDdnBmdzNPMGNCNDFfRWNON0V4OXB0SGh1NWVNNEZwMk96U29McUhJY3gzMUtydGxIUGswYncwQU1Va0FwMzVKWTVoa2E1MGUwSW80OUdMTDEzZHpGWEpGX05Ea3BwYjNFN3ZqQ1ExdER1VWxvMFV0Y0RnM0FocFFOOFF6SVc0bm93aVJFOTVnalZCTnBVZE9HdFRqaWYtQlo0MzlSdTlIcE50MDhaYlZLZDY1aVd0R0VZeWJ5aTRrQ1ZQaEJBNzZ1Y0ZZazN5YVlRcjRJSmd4QWVreHdrRld1Q09iMkVYOA?oc=5",
+   "pub": "2026-12-07 13:01",
+   "more": 8
   }
  ]
 }
