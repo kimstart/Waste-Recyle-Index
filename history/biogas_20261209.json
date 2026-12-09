@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 15:05",
+ "updated": "2026-12-09 20:54",
  "items": {
   "rec": {
    "name": "REC 현물",
@@ -15,10 +15,10 @@
    "name": "TTF 천연가스",
    "item": "근월물",
    "unit": "€/MWh",
-   "date": "2026-12-08",
-   "value": 79.44,
-   "prev_date": "2026-12-07",
-   "prev_value": 74.51,
+   "date": "2026-12-09",
+   "value": 75.85,
+   "prev_date": "2026-12-08",
+   "prev_value": 79.44,
    "src": "Yahoo Finance (ICE Endex)",
    "spark": [
     82.5,
@@ -41,9 +41,10 @@
     81.4,
     80.2,
     74.5,
-    79.4
+    79.4,
+    75.8
    ],
-   "krw_m3": 1343.2,
+   "krw_m3": 1282.5,
    "fx_used": 1430.54,
    "heat_used": 42.551
   },
@@ -184,10 +185,10 @@
    "name": "EU 배출권(EUA)",
    "item": "실물 EUA ETC",
    "unit": "€/톤",
-   "date": "2026-12-07",
-   "value": 79.38,
-   "prev_date": "2026-12-04",
-   "prev_value": 80.46,
+   "date": "2026-12-09",
+   "value": 78.1,
+   "prev_date": "2026-12-08",
+   "prev_value": 77.73,
    "src": "Yahoo Finance (SparkChange Physical Carbon EUA ETC, LSE)",
    "spark": [
     83.42,
@@ -210,9 +211,11 @@
     80.41,
     81.43,
     80.46,
-    79.38
+    79.38,
+    77.73,
+    78.1
    ],
-   "krw_t": 113556
+   "krw_t": 111725
   }
  },
  "extra": {
