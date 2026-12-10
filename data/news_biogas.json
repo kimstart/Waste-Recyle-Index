@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-10 19:31",
+ "updated": "2026-12-11 08:11",
  "domestic": [
+  {
+   "title": "DNV, 2억 2,500만 유로 넘는 Heygaz 바이오메탄 포트폴리오 지원 - 뉴스 및 통계",
+   "source": "IndexBox",
+   "link": "https://www.indexbox.io/ko/blog/dnv-advises-heygaz-on-225m-biomethane-portfolio-across-five-european-countries/",
+   "pub": "2026-12-10 22:10",
+   "more": 0
+  },
   {
    "title": "폐자원의 재발견…세종시 바이오가스로 재정 수입 확보",
    "source": "중도일보",
@@ -22,46 +29,45 @@
    "source": "내외일보",
    "link": "https://www.naewoeilbo.com/news/articleView.html?idxno=2473824",
    "pub": "2026-12-10 05:11",
-   "more": 19,
+   "more": 22,
    "summary": "세종시가 바이오가스 생산목표제를 시행한 첫해 목표량을 49.6% 초과 달성하고, 초과 생산실적 판매로 1억1,800만 원의 재정수입을 올렸다. 세종시는 2025년 바이오가스 생산량이 약 222만Nm³로, 생산목표량인 약 148만Nm³의 149.6%를 기록했다고 10일 밝혔다. 이는 전체 초과 생산실적의 98.8%로, 약 1억1,800만 원의 수입을 거뒀다."
-  },
-  {
-   "title": "액비 탱크 트럭 시장 2035년 전망: 규제와 바이오가스 수요가 성장 견인 - 뉴스 및 통계",
-   "source": "IndexBox",
-   "link": "https://www.indexbox.io/ko/blog/liquid-manure-tanker-truck-market-forecast-to-2035-driven-by-nutrient-management-rules-and-biogas-feedstock-demand/",
-   "pub": "2026-12-09 19:51",
-   "more": 0
-  },
-  {
-   "title": "【ESG Deal】체인크래프트, 친환경 화학원료 생산 투자유치·어스엔, 산업폐열 저장 기술 상용화·포테닉스, 바이오메탄 생산효율 개선 자금 조달",
-   "source": "임팩트온",
-   "link": "https://www.impacton.net/news/articleView.html?idxno=31036",
-   "pub": "2026-12-09 12:22",
-   "more": 0,
-   "summary": "체인크래프트, 석유·팜유 대체 화학원료 생산에 1억5800만유로 조달 지난 8일 네덜란드 바이오화학 기업 체인크래프트(ChainCraft)가 식품 부산물 기반 석유화학 대체 원료 생산시설 구축을 위해 1억5800만유로(약 2265억원) 이상의 자금을 조달했다고 밝혔다. 레오닉, 에너지 설비 시공 AI 투자유치·베르데, 바이오차 아스팔트 상용화·잉지동리, 에너지 관리 AI 투자유치"
   }
  ],
  "overseas": [
   {
-   "title": "RegatecX – Renewable Gas Technology Conference",
-   "source": "European Biogas Association",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVBXTVhFaFJ5YU1KZXZMeHc2M2J2LTlDOUozNmcwYWxTajNZLThMcUp6eXpjUURHaTBwNHhqM1E4S1Z6TzYzQURDaWgwR1NoUjg3cl9JWHc3QzYzcEtPTE9fVEdFcl90VXROLUw2cHlaNks5b3EyWDJXYTNQckZFRUJWMmVKSUxh?oc=5",
-   "pub": "2026-12-10 00:08",
-   "more": 1
+   "title": "Osaka Gas makes Japan’s first ship-to-ship biomethane delivery to oceangoing vessel",
+   "source": "International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRWFBNmZaNmU4N1dnRnZvcURreDdQQlk4a3FJU2lnR29MTXE2SldBa2tKTWlhZjZlNU9BS2JqODdyMktpNmJvYm9lam1Md2NuMkNJSzlDYkxRdVI0dEFzT2MxbkxBTDlDaV9Xa2t4NWxLS1ZjZGRkMTA0bHpsS21Td0IyQ2U5MGRXMFJRNzE4dDRyS3ZqekJ1Z2k2UVpZUDM1cGxiYzlWVi1Ydw?oc=5",
+   "pub": "2026-12-11 01:27",
+   "more": 0
+  },
+  {
+   "title": "Portable Biogas Digester",
+   "source": "Manila Standard",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNEF2ay1KQ0RHcEh2LTFJZmwtU0VYeExNQnJJZmtGYk1hd2lpM1VMRUNHOW8ycmRUVS1MRjNMc29HVm5qQlNJcWxNdWJCZENuLVZPVUhRZTRNMC05WUxLd3piWnA1WmdYRjVzMzQxX3lhQXAzdzBDcE9KNVZFS0VhUTNUUjlaMjJnVXFWdUUxT3g3UTA?oc=5",
+   "pub": "2026-12-10 23:41",
+   "more": 0
+  },
+  {
+   "title": "Hydron Energy Tests Single-Stage Biogas Upgrading Technology in Canada",
+   "source": "energynews.pro",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlV5bEpyTDFjazljNnFObFNsLWQwY2JFa3drczB0OFJRZHAzVWpSb0N2aXJNNTFiWHpWeDRuYjE5WlZ0bnczUlozR1Y3dWhxUFA5ckkyT0U4TUtVNkF2S0tJa3g2cWxhSk1mQlJuZkxEWUhMTjZ1T2RpOWwxNGxlX2JORXNWRTB1dHRfNVM4X3dRX04zQS12bmRFOXk?oc=5",
+   "pub": "2026-12-10 08:31",
+   "more": 0
   },
   {
    "title": "ADBA: Why biogas and biomethane could transform the UK’s journey to net zero",
    "source": "Innovation News Network",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcExmUllrV241allOeXhpWDNhRzllY2lkdlY5d015RjhMQzI5eU53aW9fNmV2cnllSlVoQjhxSnExNXdhbkFJaWplUnFIQmZCZmdOYXBXMWw5dExTT3JfRG9FX0Jub2ZkVjg3YzJWc19sTkFtRXp4c1hZX0tpdDR1dklYZ1RfRXpTSE9FcEhOVDhFWGJpTi1lUHhIMnBHUkVWOWlXMjhpcThDSHV4cTlIX09zUFdEek5GalNJ?oc=5",
    "pub": "2026-12-09 20:36",
-   "more": 0
+   "more": 1
   },
   {
    "title": "Gasum opens 14th Norwegian biogas station at Vestby",
    "source": "Bioenergy Insight Magazine",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEg0bzc1RWk4QkZtYnk4Z01wQlBNX1VLUGdMVVVLb2JqZGtVSVhaX3FoTll1a3pnR1k2MzJ1d3YtNXpGUnY5Z2o3VHRRVUp2dXo5Q202bDZObVVuMW5Ecm1DcW1yMm9GTF93ZUJlcnFXdi0ycEpRR1k2MGVlUzVBZzBqT0pRRm9aU0p5d1huUmEtdw?oc=5",
    "pub": "2026-12-09 19:40",
-   "more": 0
+   "more": 1
   },
   {
    "title": "Clean Energy to provide nationwide RNG fueling for Penske Truck Leasing’s new X15N fleet offering",
@@ -71,46 +77,32 @@
    "more": 0
   },
   {
-   "title": "‘Massive problem’: Green gas funding bottleneck hurts AD plant prospects",
-   "source": "ENDS Waste & Bioenergy",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdjdfZkpYNVUtUHdWblpSOGFqYXpuTUM5Z2J2Q01vWTZtZTNwbkZma0ZyVkFzQmNkOUJCN3FGN1JmcXVTZ3lDSGpLVENsTW9zQWhsbGVXcWFTMlV4bVZkeHQ1cjBBNG1Xei1waE9WTG5hb2VwLXV4N25VNXhwdWtjYl9remVCZENPNVJhNENOX2tjUGJZQ1VMSnVkUGtjaUtTYzFyb0RWeGZjdWV4bnduUjdHM2lkV0ZDYnJOamRaXzU?oc=5",
-   "pub": "2026-12-09 02:02",
-   "more": 0
+   "title": "Dutch senate approves renewable gas blending obligation",
+   "source": "Argus Media",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1g1NmhOZXdIck5keThKcERQaHpYTGV0QXBOUHZYdFFaRDcySFZFcExEQTZkb0ZtYlRSMHhSYmNxMkRaLVFJc000MWQ3ZEhkeEZtNko5djFFVmZaT1Y4R1VKYTEzNlkwajJrWjZVZmxka1ZOX19mR0tTQmJ3WnY2azBWSlMyeXhBNHdGTDFBZ3BrZVRndVVFQ0tIcTNROThUeEEtcmNYbXBYLUlLbFB3ajZPSkpySnBvdnpldmowQzdsNGgwNVE?oc=5",
+   "pub": "2026-12-09 01:18",
+   "more": 1
   },
   {
    "title": "Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility",
    "source": "Waste360",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXZ3cllXR2lpLUF4MEV6Z1JnQkMyNnJWMHktOVVuamZNbzNqMkwtWXdSTTN6dDdsRllVVzZRWC1oOGpCLWRlRFV2NGRzd0FtbXRpcm5PVS1zZERQak5WY2VCb1lfbUkwVTZmUEJvQ083Rk5PU1dCX0NOMjRTeC1kTGxqNF9ZdVVKVmFiNTZkSG1SMzk3VDRCcGFjblNzcXNYMlFaRlZzM2xYY2NHdEFEdUxWLXE1dw?oc=5",
    "pub": "2026-12-08 20:06",
-   "more": 2
-  },
-  {
-   "title": "Planning application for large-scale Macroom biogas plant declared invalid by Cork County Council",
-   "source": "The Southern Star",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVJWcGk5QkJ5cXl0aHJJeEotbVhuQVV3WmotdDhEeEpJSk1IeDZtM1hEZDQxVUFybWVpYlJ0TmJrSFFVdVBqTzZwd2dzbk9OeC1ZX1Vsd2VIaUd0ajd4SGFaMk5HUFl1aE1rbHY1Z3BJZnQ2Wks4VkpmcjRncnluel9rdXFOclpBdFJva3FxRXNUQ2V6MlUzV3VuS2VYRUtzUlJz?oc=5",
-   "pub": "2026-12-08 17:27",
    "more": 4
   },
   {
-   "title": "Sustainable Energy for Nicobar: Farmers Trained at Perka Model Biogas Plant",
-   "source": "ANDAMAN SHEEKHA",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nTGRuNUJVbExSS3paRTNOWWVRLVVmR2YyWXZfd2JWVkd1YU9YVDB3eTQtemU0LVFOWnpES3hqRXMwZVB1SlJZV05B?oc=5",
-   "pub": "2026-12-08 03:17",
-   "more": 2
+   "title": "IIT Gandhinagar Researchers Develop Catalyst to Turn Biogas into Valuable Industrial Fuel",
+   "source": "The Blunt Times",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGwxRl9SdzdxcGZDdW0ydmhVYTRneUUwQ1NlWFY1N0EtLW10QTBuU0ZxOEwtajlycW9VSkhrOVNQOWR1Vy1iMnN4UnVoWU12Snh5cUk5Y1djRzBvR3RMS00tX252UW9wWDRoNU16RGRLUjBnSHB1MnRSWVNfYnVHSGphWGpWTjhmUEpMeHJDTHlyX1BCUFVWLVZraUhsNjg2TE1JX3VrYm8xY1dVQTgyUzFrYUtnZDJkeDdUbktR?oc=5",
+   "pub": "2026-12-08 16:42",
+   "more": 4
   },
   {
-   "title": "Dalton-Whitfield Solid Waste Authority and Waga Energy to Produce RNG at Old Dixie Landfill in Dalton, Georgia",
-   "source": "www.sharewise.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTWVpVGNvUnVQSi1ic0FTSzdMT2taczA4MXRfTmFXRlJhbXpmUU5yRkhUdVAyMVpUNHZlWndTYUdvYW1td0VCTXVXb3AtRUdPY2YyYlRnV3IzREJGNEJxSTJLYXZYa2FtMU55SlRSaUwzd2ZMNXE1blI4M25pdk9YM3AzaDJDcG1iVlhISlJ4Yy1nLTBOdURORnVYVy04NWR6T1R3ZGtMOEs5WEVOdjZKLXhtNFRxRlZrM1U5aF9vZnF1V1pnU0FZYlE2R0tUSUpTYTdmMVc4VnV5N0ZDQ3FkMFBjTmZxRGhRYzJkZWdlUlV6WGMxd1UzSUg2Z1A2Rm40VDVhbXVCLTM?oc=5",
-   "pub": "2026-12-08 02:00",
-   "more": 6
-  },
-  {
-   "title": "California leads biogas deployment; RNG news from Divert, WM, Waga",
-   "source": "Waste Dive",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQnlFLUtxYmR4VUdrYkY2VzU0Z3R2UHQ5Q3lDbUEwTmZacXlHNjRoLVNWeGtlMmp0bzBMc1JuQVg2UnF1WlFWNXRHQkFucXlLYk9CbGwyejUxZjY3V2N2ZTlZN2JPMjZ5NHI2ZnJ3cklPbldEVUVhX1d5RXZGTHp4c2NuQkRHQ2w5alBZQjRrc2JSUEJNMkhyVzE1b1RjZV9paEYxWEZRcHE2NkRHTUZzOU45YWNEWjA?oc=5",
-   "pub": "2026-12-08 01:39",
-   "more": 0
+   "title": "Improving Pressure Monitoring and Compressor Protection in Biogas Plants",
+   "source": "EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODJ4U2w4cEFpNF9tNE50NWVTay1tSkV5OEp2aXNsdEVDZ3NGZG5kN08xYXlBY3RhSHI0MzBsRHhReF9URlJTc1dSaDdsUllHcFptODRYV2s3M3J1QWlBVkx2ZXF3amJ0cWVwVnVBQVdpMTVIaEExVGU1MVZHZi1kSGVHSWVRT29JUWJ1RVZ0VkhyM095WlQ3NDN4QmV5OEQ0dnBqcQ?oc=5",
+   "pub": "2026-12-08 09:42",
+   "more": 12
   }
  ]
 }
