@@ -1,1 +1,21 @@
->> 오늘 이미 확인함(2026-12-10 19:19) → 하루 한 번만 조회
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT 결과공개] 2026-10-27~2026-12-11: 169건 확인
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT 입찰공고] 진행 공고 확인 44건
+>> [세대수] 응답 항목: ['bjdCode', 'codeAptNm', 'codeHallNm', 'codeHeatNm', 'codeMgrNm', 'codeSaleNm', 'doroJuso', 'hoCnt', 'kaptAcompany', 'kaptAddr', 'kaptBaseFloor', 'kaptBcompany', 'kaptCode', 'kaptDongCnt', 'kaptFax', 'kaptMarea', 'kaptMparea135', 'kaptMparea136', 'kaptMparea60', 'kaptMparea85', 'kaptName', 'kaptTarea', 'kaptTel', 'kaptTopFloor', 'kaptUrl', 'kaptUsedate', 'kaptdEcntp', 'kaptdaCnt', 'ktownFlrNo', 'privArea', 'zipcode']
+>> [세대수] 새로 조회 1건, 누적 773개 단지
+>> 저장: 1649건 · 상태 {'신규공고': 27, '재공고': 5, '취소': 403, '낙찰': 743, '유찰': 441, '입찰마감': 9, '낙찰무효': 21} · 시스템 {'K-APT': 1113, '아파트장터 A2P': 44, 'KG2B전자입찰': 481, '한국환경공단': 7, '아파트비드포유': 4} · 상세 1건 읽음 · 1년 채우기 완료
+   2026-12-04 부천시   | K-APT | 부천춘의(공단) | 부천춘의단지 재활용품(폐의류 제외) 수거사업자 선정 입 | 낙찰 3,045,120
+   2026-12-01 고양시   | K-APT | 킨텍스아이파크 | 재활용업자 선정 입찰공고 | 낙찰 36,495,000
+   2026-12-01 포천시   | KG2B전자입찰 | 포천 아이파크2차 | 재활용품 수거업자 선정 입찰공고(재공고) | 낙찰 6,085,200
+   2026-11-30 경기    | KG2B전자입찰 | 위례자이더파크 | 폐기물관리법에 따른 재활용 가능자원 매입업체 선정공고 | 낙찰 9,424,800
+   2026-11-30 양주시   | K-APT | 양주고읍휴먼시아8단지 | 2027년 재활용품 수거업체 선정 입찰 | 낙찰 26,031,840
+   2026-11-27 인천    | K-APT | 만수 효성 상아 아파트 | 재활용품 수거용역업체 선정 | 낙찰 20,044,800
+   2026-11-27 안산시   | K-APT | 그랑시티자이아파트 | 재활용품 수거용기 등 매각업체 선정 공고 | 낙찰 4,520,000
+   2026-11-27 화성시   | KG2B전자입찰 | 남양뉴타운lh20단지 | 폐기물관리법에 따른 재활용 가능자원 처리업체 선정공고 | 낙찰 10,668,000
+   2026-11-26 남양주시  | K-APT | 다산펜테리움 리버테라스1차 | 폐기물관리법에 따른 재활용품 매각업체선정 공고 | 낙찰 7,929,600
+   2026-11-26 인천    | K-APT | 청라웰카운티1차아파트 | 재활용품 수거업체 선정 입찰공고(1차) | 낙찰 16,068,240
