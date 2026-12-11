@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 20:37",
+ "updated": "2026-12-12 08:45",
  "domestic": [
   {
    "title": "창원대 연구팀, 활성탄·영가철 바이오가스 영향 규명",
@@ -29,7 +29,7 @@
    "source": "화성인터넷신문",
    "link": "http://www.hsinews.com/55128",
    "pub": "2026-12-11 10:08",
-   "more": 4
+   "more": 5
   },
   {
    "title": "DNV, 2억 2,500만 유로 넘는 Heygaz 바이오메탄 포트폴리오 지원 - 뉴스 및 통계",
@@ -39,57 +39,55 @@
    "more": 0
   },
   {
-   "title": "폐자원의 재발견…세종시 바이오가스로 재정 수입 확보",
-   "source": "중도일보",
-   "link": "https://m.joongdo.co.kr/view.php?key=20261210010003785",
-   "pub": "2026-12-10 15:54",
-   "more": 1,
-   "summary": "세종시가 하수처리 과정에서 발생하는 폐자원의 에너지화를 통해 환경적 가치 창출은 물론, 새로운 재정 수입까지 확보하는 성과를 거뒀다. 시는 바이오가스 생산목표제 시행 첫해 목표량 대비 149.6%를 달성, 생산 실적 거래를 통해 약 1억 1800만 원의 수입을 창출했다고 10일 밝혔다. 이는 2025년도 생산목표량인 약 148만Nm³ 대비 149.6%에 달하는 수준이다."
-  },
-  {
-   "title": "독일 엔비텍 바이오가스, 프랑스 최초 바이오가스 플랜트 '바이오메탄' 설비로 전환 성공",
-   "source": "https://www.2news.co.kr/",
-   "link": "https://www.2news.co.kr/news/articleView.html?idxno=35316",
-   "pub": "2026-12-10 13:06",
+   "title": "세종시, 바이오가스 생산 ‘톡톡’ 1억 1800만원 세입 확보",
+   "source": "충청투데이",
+   "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241929",
+   "pub": "2026-12-10 21:00",
    "more": 0,
-   "summary": "16년 가동한 브르타뉴 '바이오와트' 시설 현대화 완료…시간당 250Nm³ 규모 가스망 첫 공급 개시 특히 기존 전력구매계약(PPA) 만료를 앞두고 공사 기간 중 설비 가동을 최대한 유지하는 데 주력해 전체 가동 중단 기간을 1주일 미만으로 최소화했다. 시운전을 마친 설비는 2026년 12월 4일부터 프랑스 가스망 운영사 나트란(NaTran)이 관리하는 천연가스 배관망에 바이오메탄을 본격 공급하기 시작했다."
-  },
-  {
-   "title": "바이오가스 생산목표 149.6% 초과 달성…1억1천800만 원 수익 창출",
-   "source": "뉴스홈(newshome)",
-   "link": "https://www.news-home.co.kr/news/articleView.html?idxno=81792",
-   "pub": "2026-12-10 08:59",
-   "more": 19,
-   "summary": "세종특별자치시가 바이오가스 생산목표제 시행 첫해 생산목표량을 크게 웃도는 실적을 거두고 , 초과 생산실적 판매를 통해 1 억 1 천 800 만 원의 재정수입을 확보했다 . 세종시는 2025 년 바이오가스 생산실적이 약 222 만 Nm³ 로 집계돼 연간 생산목표량인 약 148 만 Nm³ 의 149.6% 를 달성했다고 밝혔다 . 이후 생산목표량에 미달한 다른 지자체 등을 대상으로 초과 실적 판매를 추진했다 ."
+   "summary": "세종시가 바이오가스 생산목표제 시행 첫해 생산목표량의 149.6%를 달성하고, 초과 생산실적 판매를 통해 재정수입 1억 1800만원을 확보했다. 이어 인근 지자체 등과 자율거래 및 집중매매를 진행해 초과 생산실적의 98.8%인 약 72만6000㎥를 판매하고 1억 1800만원의 수익을 거뒀다. 충청 도시가스 3사, 36조원 장기공급계약…수요 감소에 사업 다각화"
   }
  ],
  "overseas": [
   {
-   "title": "Portable Biogas Digester",
-   "source": "Manila Standard",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNEF2ay1KQ0RHcEh2LTFJZmwtU0VYeExNQnJJZmtGYk1hd2lpM1VMRUNHOW8ycmRUVS1MRjNMc29HVm5qQlNJcWxNdWJCZENuLVZPVUhRZTRNMC05WUxLd3piWnA1WmdYRjVzMzQxX3lhQXAzdzBDcE9KNVZFS0VhUTNUUjlaMjJnVXFWdUUxT3g3UTA?oc=5",
-   "pub": "2026-12-10 23:41",
+   "title": "Polish biogas producer PGB upgrading to biomethane",
+   "source": "Renewables Now",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmdBU2JBbDFENUxsczlDUVExNHJ5LWRnRjhhYjcwZjdnNnpYdklWUDNMYXpmLUU2YlNJaTBhdnFGUTZucVJ4YWNvTEd5R1BqclpmdjdHR09qQmlXSWFoWFNoOTQ4dTJSaHdLOVdzbno1NmhDaVF3eDF3Q2s3djlkckJnOURwa0VZMU5LWHhaUlh4My1r?oc=5",
+   "pub": "2026-12-12 00:12",
    "more": 0
+  },
+  {
+   "title": "What’s Next for Renewable Natural Gas?",
+   "source": "RMI",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52aU1RZk9KSlVCRDZFVmw1TFp5SXMtTjlHUVg3cU0tS2NHMC1ZTzdNSmFOSWx3NTBsSkFsUGFPb3pMVUZoR3ZHRnYweHU0cll1U1IyckItNW1yazZ0MnNESTUySHNEUlJIY25aejg3OWY?oc=5",
+   "pub": "2026-12-11 03:47",
+   "more": 1
+  },
+  {
+   "title": "Miranda House sets up biogas plant to turn 60 kg daily kitchen waste into fuel",
+   "source": "The Pioneer",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV09oaC1MU053d2lQNEhjUkJHUVZUWEl0RXFyckpzU01aNTV5SkZmWWNkOU1ZVzRMMWhDTHF6d2QtQW1pWWxJZE9wc3l4TGxyTEZTNVB5cXZlS1dZLXhBTEZiWXRYcE1aWFpxcHRTdjN4bkE1T3BqX3Q3b1N1eEF0TWtZYWlKbTN3UFkwSXdpVWxDbTZuVVhwRDlZRS1pRExUbmxUUWQ1STVldi0wWkHSAbsBQVVfeXFMTkRTNDd0ZGl3NVdLdE1xaVRpY1JXc09vZmpMY0szMzEzTDdYS29CZTBoakl1bHpWaXJNRmxja0h1dWZYX2kzX1d0cXhfQk5fSzVMbmJ5YWFJYklLSV9idm5CeXY2cjl6QmYtVDdvb2VRcWd2RjhDRU1SRjZKd096NlFfZ2ZWSFRHSUhfRU5ULTFZb2NjR2dzQUxoM0dGYVRaYWVzUGdaVWEyZnFfcnBlV3ZsNlJyTEMwTnhXdw?oc=5",
+   "pub": "2026-12-10 13:07",
+   "more": 2
   },
   {
    "title": "Nel 16° Rapporto statistico dell’European Biogas Association una fotografia del mercato europeo dei gas rinnovabili",
    "source": "HydroNews",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORzNFT0dNWVY1Nm1JVjBYNWNTY0JZbzQtZzVLNGJFSWx2cUZ3a2pYWE90NDFEa01zcXlSTTY0UVJoQ0l1b043NzNoTU1FQzFzakZocmJKTjhCdjR2NDctaFBpTVVyaFdYd2tPdmJqWjB2aWs1Sm9FWVoyUjYxaUNSM1NIa09oSGdLYWgzT2diSmJINER4MjRieEJIb29VcS0zSGZPM2VRRkVualEyUjMzZEJUcDNUcWtqUUdweElNQWpFb1Jyd1dSaWtua0ROdGJjeXYzU240WFNPY0xGa00yeEhrVdIB4gFBVV95cUxObE92Wmw5aWd1MFBKVTBfMkdwR0t0RFY4TUFnejQtOUx3SmY1NVlRUUJzSUhtYTZ6T3Z6Nk9VMjRBbFhmRGhQUFZsMFp6cVBXOXp6RHR5VEtBaDl1T1p3Uk9jM3dZSk92NWVRVHJTbkotdnZtMDF0NUE5a21NcGpncWVmckdEc0NRa0Nkc0dLbFFFSHJ0c1dmNnRnRktIenJMYlAxdkZ6UTVSVmljTFpPa3U3WEN0cjM0MkYwSmhFZ1ZyMEljMldjM1JGbUYtWEk3c0pORnhsSmt3NkVhSnpoRzln?oc=5",
    "pub": "2026-12-10 00:32",
-   "more": 2
+   "more": 5
+  },
+  {
+   "title": "RegatecX – Renewable Gas Technology Conference",
+   "source": "European Biogas Association",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVBXTVhFaFJ5YU1KZXZMeHc2M2J2LTlDOUozNmcwYWxTajNZLThMcUp6eXpjUURHaTBwNHhqM1E4S1Z6TzYzQURDaWgwR1NoUjg3cl9JWHc3QzYzcEtPTE9fVEdFcl90VXROLUw2cHlaNks5b3EyWDJXYTNQckZFRUJWMmVKSUxh?oc=5",
+   "pub": "2026-12-10 00:08",
+   "more": 0
   },
   {
    "title": "ADBA: Why biogas and biomethane could transform the UK’s journey to net zero",
    "source": "Innovation News Network",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcExmUllrV241allOeXhpWDNhRzllY2lkdlY5d015RjhMQzI5eU53aW9fNmV2cnllSlVoQjhxSnExNXdhbkFJaWplUnFIQmZCZmdOYXBXMWw5dExTT3JfRG9FX0Jub2ZkVjg3YzJWc19sTkFtRXp4c1hZX0tpdDR1dklYZ1RfRXpTSE9FcEhOVDhFWGJpTi1lUHhIMnBHUkVWOWlXMjhpcThDSHV4cTlIX09zUFdEek5GalNJ?oc=5",
    "pub": "2026-12-09 20:36",
-   "more": 0
-  },
-  {
-   "title": "Gasum opens 14th Norwegian biogas station at Vestby",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEg0bzc1RWk4QkZtYnk4Z01wQlBNX1VLUGdMVVVLb2JqZGtVSVhaX3FoTll1a3pnR1k2MzJ1d3YtNXpGUnY5Z2o3VHRRVUp2dXo5Q202bDZObVVuMW5Ecm1DcW1yMm9GTF93ZUJlcnFXdi0ycEpRR1k2MGVlUzVBZzBqT0pRRm9aU0p5d1huUmEtdw?oc=5",
-   "pub": "2026-12-09 19:40",
    "more": 1
   },
   {
@@ -97,42 +95,28 @@
    "source": "Indonesia Business Post",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb3pkZHNKcEctLVhVTjFpY1k4QmFNOFdTY05DdzlhbDMtd0RFUmdPYTdpR3Q3eXV3d3NXbkpOUVpoWnBkbi1wa1NxREZzYUZteHlwOUNQV25WWFNXdWhvUlJvWk9fZF90cnpIdnZBdC1TekxyWTh4cW9ieHI4Q1p2WkNLV0hDM1p4LUh3UVBiTWJuaWxWMXVtVXQ5ZXVfR09YNV9ZenZscjI1RWt5Nkg0UnE2X1VYYV9HU3BFSWxLREVOX04tMGs5V0w0b1Iya3g4Z0tmd05FX3h3eVExRndmUno3T2xsZw?oc=5",
    "pub": "2026-12-09 18:43",
-   "more": 2
+   "more": 3
+  },
+  {
+   "title": "Gasum opens 14th Norwegian biogas station at Vestby",
+   "source": "Bioenergy Insight Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEg0bzc1RWk4QkZtYnk4Z01wQlBNX1VLUGdMVVVLb2JqZGtVSVhaX3FoTll1a3pnR1k2MzJ1d3YtNXpGUnY5Z2o3VHRRVUp2dXo5Q202bDZObVVuMW5Ecm1DcW1yMm9GTF93ZUJlcnFXdi0ycEpRR1k2MGVlUzVBZzBqT0pRRm9aU0p5d1huUmEtdw?oc=5",
+   "pub": "2026-12-09 17:56",
+   "more": 1
   },
   {
    "title": "Land shortage and funding delays hamper biogas waste treatment projects in Kochi suburbs",
    "source": "BioEnergy Times",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVnZBZ2laVDRFc05CZ2h6Q0NSWURfaGdZRVFxekFUb2syM1pGTm9jNEt2R1RKYUZkMTJWQWNpS1hPN25VUTJnUkpOOFpjSnRNMnVmUWZDcDlLRVM5RVRhU2NEa2tSTnZReHNWeklEeE9IcUhJeFVyX2dtWnZyQU5zQ3dkVzl6dmExRVFDTEJ1eGVrZzZSQzRCZUpyRlRKU0stcUZoWFVneVExMkxVRm5FOVRaRTktc2M?oc=5",
    "pub": "2026-12-09 16:53",
+   "more": 9
+  },
+  {
+   "title": "Reliance's ₹15,000 Crore Biogas Bet Is About More Than Renewable Energy. Ambani Wants A Piece Of India's Next Fuel Market, But There Is A Catch",
+   "source": "Inventiva",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdUdSUVRhVEdkNGdFbGl1ZlBUbzQ0Y0F3SWpKeFNlQ3hpRk1WczU2MzJlNXhsVU56bkNlWGNYWkswSUd0c2RWc0kzcTFCQkgyMDJlWUFyQm1NS1AyNVY1NW1xdmRiNDFKUUNfcXhPVGRMdTU3Y1ZwTWpWTHcwd3VYb1ZTS2h3aV9tTzBXcW1oSkx3LXFtTDhzRFhlOWFwRG5HSEVhRVpaSjZ1UnVMb2RFUVJ1QlQ0RXpRbUdxOHdoUEtVTEZWcE93NUtSalpfd1FacUNYSGtMS05fUmpXUkI4d3AyTjNTNzN3Q2V2OVRLdjcxZTlHVTRNalVLODhUMGtncHViSjhVWlVKN3JRNGpF?oc=5",
+   "pub": "2026-12-09 15:24",
    "more": 3
-  },
-  {
-   "title": "BAMUL commissions South India’s first dairy-based compressed biogas plant",
-   "source": "Dairynews.today",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYkVCdUk4TjBfZVBoZkV4N0U0azE3M1NYNE1UcGNDS3dWdW1KUDIxaVRtWXZsZ1lwZXpqa2NGcUFhWFM4bFlVeXVQZG0tSzl3ZzZIT3RTa1l1bGMtMjhheXRuUmlDbW8zRnYzVER6MzJmR201Sm9tNmRJMmRUZ1p2bW1ibXV0Z2xpZFdqSzQ0OUcySzhFMGc4b1lBdkJHWExBblF1a0Y2Y0RKSElYQkp2VlVoOGZwQQ?oc=5",
-   "pub": "2026-12-09 08:20",
-   "more": 4
-  },
-  {
-   "title": "Dutch senate approves renewable gas blending obligation",
-   "source": "Argus Media",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1g1NmhOZXdIck5keThKcERQaHpYTGV0QXBOUHZYdFFaRDcySFZFcExEQTZkb0ZtYlRSMHhSYmNxMkRaLVFJc000MWQ3ZEhkeEZtNko5djFFVmZaT1Y4R1VKYTEzNlkwajJrWjZVZmxka1ZOX19mR0tTQmJ3WnY2azBWSlMyeXhBNHdGTDFBZ3BrZVRndVVFQ0tIcTNROThUeEEtcmNYbXBYLUlLbFB3ajZPSkpySnBvdnpldmowQzdsNGgwNVE?oc=5",
-   "pub": "2026-12-09 01:18",
-   "more": 2
-  },
-  {
-   "title": "SFC Environmental Eyes ₹7,000 Cr Order Pipeline: Can Water Recycling and Biogas Drive 30% Annual Growth?",
-   "source": "Trade Brains",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM21WZV9WdllkNl9wdnNWNjJZdWtYSy0zamxvWHVmRlR4TVZfRzVpRjdXVlNZNWtwcFgzRFY1VVlCVEN4c0FKZ2ZwS0RxTmpQcW9vZ2RvTmlsQWpVeXhLel9hd0V0d3NLRWRWS1lvTFN4eEFsVW44QW5hM0c2aVc0bnlaWm9jODBWRHRYOW1RN1FmT0cxR1hJYkZCLUpwc3ZNQTliWFZFdGJReHNDRkxmenQ3a25zbTJoMXBKcUM3TTlfaENnbjRWcHpzaGIzcTNkbGFsbDNwREVkLXdDX2dz?oc=5",
-   "pub": "2026-12-09 00:30",
-   "more": 6
-  },
-  {
-   "title": "Vivakor Advances its Plans for Renewable Natural Gas and Clean Hydrogen Project at Major Texas Airport",
-   "source": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zNm52Q0tkMGI4NmJMckh2dzhzU3Y5SGhpVUxBRlZSd3c3UFBRTVh2b1Y0dnVxbi14dXh3?oc=5",
-   "pub": "2026-12-08 23:34",
-   "more": 4
   }
  ]
 }
