@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-11 08:11",
+ "updated": "2026-12-11 20:37",
  "domestic": [
+  {
+   "title": "창원대 연구팀, 활성탄·영가철 바이오가스 영향 규명",
+   "source": "메트로신문",
+   "link": "https://www.metroseoul.co.kr/article/20261211500352",
+   "pub": "2026-12-11 17:39",
+   "more": 0
+  },
+  {
+   "title": "남양주시, '왕숙지구에 바이오가스 수소도시' 추진",
+   "source": "국제뉴스",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779515",
+   "pub": "2026-12-11 16:16",
+   "more": 1,
+   "summary": "남양주시는 11일, KD운송그룹, 한국가스안전공사(가스안전연구원)와 함께 왕숙지구를 중심으로 한 바이오가스 기반 수소도시 조성과 수소모빌리티 생태계 구축을 위한 업무협약을 체결했다고 밝혔다. 이번 협약은 수소의 생산과 공급 인프라를 마련하고, 수소버스 등 친환경 모빌리티 확산과 더불어 기반시설의 안전 확보를 위해 추진됐다. 본인 135만 원 넣으면 정부가 315만 원 보탠다…내년 신설되는 '이 통장'"
+  },
+  {
+   "title": "국립창원대 이종근 교수팀 폐슬러지 바이오가스 생산 효율 향상 기작 규명.. 중국 연구진과 국제학술지 게재",
+   "source": "베리타스알파",
+   "link": "https://www.veritas-a.com/news/articleView.html?idxno=642492",
+   "pub": "2026-12-11 10:24",
+   "more": 4,
+   "summary": "국립창원대 환경공학과 이종근 교수팀(G-램프 사업단 소속)이 중국 연구진과의 국제 공동연구로 폐활성슬러지에서 바이오가스를 더 효율적으로 만들 수 있는 혐기성소화 공정 설계 전략을 제시했다. 국립창원대는 11일 이 같은 연구성과를 발표했다. 이 학술지의 피인용지수(IF)는 7.3이며 JIF 백분위는 89.7로 상위 10.3%에 해당한다."
+  },
+  {
+   "title": "경기도의회 이홍근 도시환경위원장, ‘폐자원을 에너지로’... 전국 광역지자체 최초 바이오가스 촉진 조례안 상임위 통과",
+   "source": "화성인터넷신문",
+   "link": "http://www.hsinews.com/55128",
+   "pub": "2026-12-11 10:08",
+   "more": 4
+  },
   {
    "title": "DNV, 2억 2,500만 유로 넘는 Heygaz 바이오메탄 포트폴리오 지원 - 뉴스 및 통계",
    "source": "IndexBox",
@@ -25,22 +55,15 @@
    "summary": "16년 가동한 브르타뉴 '바이오와트' 시설 현대화 완료…시간당 250Nm³ 규모 가스망 첫 공급 개시 특히 기존 전력구매계약(PPA) 만료를 앞두고 공사 기간 중 설비 가동을 최대한 유지하는 데 주력해 전체 가동 중단 기간을 1주일 미만으로 최소화했다. 시운전을 마친 설비는 2026년 12월 4일부터 프랑스 가스망 운영사 나트란(NaTran)이 관리하는 천연가스 배관망에 바이오메탄을 본격 공급하기 시작했다."
   },
   {
-   "title": "세종시, 바이오가스 목표량 149.6% 달성…1억1,800만원 수익",
-   "source": "내외일보",
-   "link": "https://www.naewoeilbo.com/news/articleView.html?idxno=2473824",
-   "pub": "2026-12-10 05:11",
-   "more": 22,
-   "summary": "세종시가 바이오가스 생산목표제를 시행한 첫해 목표량을 49.6% 초과 달성하고, 초과 생산실적 판매로 1억1,800만 원의 재정수입을 올렸다. 세종시는 2025년 바이오가스 생산량이 약 222만Nm³로, 생산목표량인 약 148만Nm³의 149.6%를 기록했다고 10일 밝혔다. 이는 전체 초과 생산실적의 98.8%로, 약 1억1,800만 원의 수입을 거뒀다."
+   "title": "바이오가스 생산목표 149.6% 초과 달성…1억1천800만 원 수익 창출",
+   "source": "뉴스홈(newshome)",
+   "link": "https://www.news-home.co.kr/news/articleView.html?idxno=81792",
+   "pub": "2026-12-10 08:59",
+   "more": 19,
+   "summary": "세종특별자치시가 바이오가스 생산목표제 시행 첫해 생산목표량을 크게 웃도는 실적을 거두고 , 초과 생산실적 판매를 통해 1 억 1 천 800 만 원의 재정수입을 확보했다 . 세종시는 2025 년 바이오가스 생산실적이 약 222 만 Nm³ 로 집계돼 연간 생산목표량인 약 148 만 Nm³ 의 149.6% 를 달성했다고 밝혔다 . 이후 생산목표량에 미달한 다른 지자체 등을 대상으로 초과 실적 판매를 추진했다 ."
   }
  ],
  "overseas": [
-  {
-   "title": "Osaka Gas makes Japan’s first ship-to-ship biomethane delivery to oceangoing vessel",
-   "source": "International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRWFBNmZaNmU4N1dnRnZvcURreDdQQlk4a3FJU2lnR29MTXE2SldBa2tKTWlhZjZlNU9BS2JqODdyMktpNmJvYm9lam1Md2NuMkNJSzlDYkxRdVI0dEFzT2MxbkxBTDlDaV9Xa2t4NWxLS1ZjZGRkMTA0bHpsS21Td0IyQ2U5MGRXMFJRNzE4dDRyS3ZqekJ1Z2k2UVpZUDM1cGxiYzlWVi1Ydw?oc=5",
-   "pub": "2026-12-11 01:27",
-   "more": 0
-  },
   {
    "title": "Portable Biogas Digester",
    "source": "Manila Standard",
@@ -49,18 +72,18 @@
    "more": 0
   },
   {
-   "title": "Hydron Energy Tests Single-Stage Biogas Upgrading Technology in Canada",
-   "source": "energynews.pro",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlV5bEpyTDFjazljNnFObFNsLWQwY2JFa3drczB0OFJRZHAzVWpSb0N2aXJNNTFiWHpWeDRuYjE5WlZ0bnczUlozR1Y3dWhxUFA5ckkyT0U4TUtVNkF2S0tJa3g2cWxhSk1mQlJuZkxEWUhMTjZ1T2RpOWwxNGxlX2JORXNWRTB1dHRfNVM4X3dRX04zQS12bmRFOXk?oc=5",
-   "pub": "2026-12-10 08:31",
-   "more": 0
+   "title": "Nel 16° Rapporto statistico dell’European Biogas Association una fotografia del mercato europeo dei gas rinnovabili",
+   "source": "HydroNews",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORzNFT0dNWVY1Nm1JVjBYNWNTY0JZbzQtZzVLNGJFSWx2cUZ3a2pYWE90NDFEa01zcXlSTTY0UVJoQ0l1b043NzNoTU1FQzFzakZocmJKTjhCdjR2NDctaFBpTVVyaFdYd2tPdmJqWjB2aWs1Sm9FWVoyUjYxaUNSM1NIa09oSGdLYWgzT2diSmJINER4MjRieEJIb29VcS0zSGZPM2VRRkVualEyUjMzZEJUcDNUcWtqUUdweElNQWpFb1Jyd1dSaWtua0ROdGJjeXYzU240WFNPY0xGa00yeEhrVdIB4gFBVV95cUxObE92Wmw5aWd1MFBKVTBfMkdwR0t0RFY4TUFnejQtOUx3SmY1NVlRUUJzSUhtYTZ6T3Z6Nk9VMjRBbFhmRGhQUFZsMFp6cVBXOXp6RHR5VEtBaDl1T1p3Uk9jM3dZSk92NWVRVHJTbkotdnZtMDF0NUE5a21NcGpncWVmckdEc0NRa0Nkc0dLbFFFSHJ0c1dmNnRnRktIenJMYlAxdkZ6UTVSVmljTFpPa3U3WEN0cjM0MkYwSmhFZ1ZyMEljMldjM1JGbUYtWEk3c0pORnhsSmt3NkVhSnpoRzln?oc=5",
+   "pub": "2026-12-10 00:32",
+   "more": 2
   },
   {
    "title": "ADBA: Why biogas and biomethane could transform the UK’s journey to net zero",
    "source": "Innovation News Network",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcExmUllrV241allOeXhpWDNhRzllY2lkdlY5d015RjhMQzI5eU53aW9fNmV2cnllSlVoQjhxSnExNXdhbkFJaWplUnFIQmZCZmdOYXBXMWw5dExTT3JfRG9FX0Jub2ZkVjg3YzJWc19sTkFtRXp4c1hZX0tpdDR1dklYZ1RfRXpTSE9FcEhOVDhFWGJpTi1lUHhIMnBHUkVWOWlXMjhpcThDSHV4cTlIX09zUFdEek5GalNJ?oc=5",
    "pub": "2026-12-09 20:36",
-   "more": 1
+   "more": 0
   },
   {
    "title": "Gasum opens 14th Norwegian biogas station at Vestby",
@@ -70,39 +93,46 @@
    "more": 1
   },
   {
-   "title": "Clean Energy to provide nationwide RNG fueling for Penske Truck Leasing’s new X15N fleet offering",
-   "source": "Biomass Magazine",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUEJMOUlaVm1hSkY3eEpWNjRjZy1uMGtPT1VlV1E1dkcxT0dNV1M4eFc1MU41NVJwNm5nRkhVMEttaEdETFppRndDNHBKSENqbVVyUWc0NEVCVGlLYnBJSjFTbkNMNVJTYk55cFBESGtlNTZpZXNxOG1fb1FoYjYtUW1DN0JVYVJjUU9NLTlmUFJ1OXJkNGVmRll3UWF2SGI3MXhMMnVFM3RHeGc1dzNXd0dFbTJINURLYW1VM0hVeHFEdWltRlYtUTlTQ2ZzUQ?oc=5",
-   "pub": "2026-12-09 08:09",
-   "more": 0
+   "title": "PGN and Unilever eyes POME-based biomethane to supply industry through 34,000KM gas network",
+   "source": "Indonesia Business Post",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb3pkZHNKcEctLVhVTjFpY1k4QmFNOFdTY05DdzlhbDMtd0RFUmdPYTdpR3Q3eXV3d3NXbkpOUVpoWnBkbi1wa1NxREZzYUZteHlwOUNQV25WWFNXdWhvUlJvWk9fZF90cnpIdnZBdC1TekxyWTh4cW9ieHI4Q1p2WkNLV0hDM1p4LUh3UVBiTWJuaWxWMXVtVXQ5ZXVfR09YNV9ZenZscjI1RWt5Nkg0UnE2X1VYYV9HU3BFSWxLREVOX04tMGs5V0w0b1Iya3g4Z0tmd05FX3h3eVExRndmUno3T2xsZw?oc=5",
+   "pub": "2026-12-09 18:43",
+   "more": 2
+  },
+  {
+   "title": "Land shortage and funding delays hamper biogas waste treatment projects in Kochi suburbs",
+   "source": "BioEnergy Times",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVnZBZ2laVDRFc05CZ2h6Q0NSWURfaGdZRVFxekFUb2syM1pGTm9jNEt2R1RKYUZkMTJWQWNpS1hPN25VUTJnUkpOOFpjSnRNMnVmUWZDcDlLRVM5RVRhU2NEa2tSTnZReHNWeklEeE9IcUhJeFVyX2dtWnZyQU5zQ3dkVzl6dmExRVFDTEJ1eGVrZzZSQzRCZUpyRlRKU0stcUZoWFVneVExMkxVRm5FOVRaRTktc2M?oc=5",
+   "pub": "2026-12-09 16:53",
+   "more": 3
+  },
+  {
+   "title": "BAMUL commissions South India’s first dairy-based compressed biogas plant",
+   "source": "Dairynews.today",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYkVCdUk4TjBfZVBoZkV4N0U0azE3M1NYNE1UcGNDS3dWdW1KUDIxaVRtWXZsZ1lwZXpqa2NGcUFhWFM4bFlVeXVQZG0tSzl3ZzZIT3RTa1l1bGMtMjhheXRuUmlDbW8zRnYzVER6MzJmR201Sm9tNmRJMmRUZ1p2bW1ibXV0Z2xpZFdqSzQ0OUcySzhFMGc4b1lBdkJHWExBblF1a0Y2Y0RKSElYQkp2VlVoOGZwQQ?oc=5",
+   "pub": "2026-12-09 08:20",
+   "more": 4
   },
   {
    "title": "Dutch senate approves renewable gas blending obligation",
    "source": "Argus Media",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1g1NmhOZXdIck5keThKcERQaHpYTGV0QXBOUHZYdFFaRDcySFZFcExEQTZkb0ZtYlRSMHhSYmNxMkRaLVFJc000MWQ3ZEhkeEZtNko5djFFVmZaT1Y4R1VKYTEzNlkwajJrWjZVZmxka1ZOX19mR0tTQmJ3WnY2azBWSlMyeXhBNHdGTDFBZ3BrZVRndVVFQ0tIcTNROThUeEEtcmNYbXBYLUlLbFB3ajZPSkpySnBvdnpldmowQzdsNGgwNVE?oc=5",
    "pub": "2026-12-09 01:18",
-   "more": 1
+   "more": 2
   },
   {
-   "title": "Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility",
-   "source": "Waste360",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXZ3cllXR2lpLUF4MEV6Z1JnQkMyNnJWMHktOVVuamZNbzNqMkwtWXdSTTN6dDdsRllVVzZRWC1oOGpCLWRlRFV2NGRzd0FtbXRpcm5PVS1zZERQak5WY2VCb1lfbUkwVTZmUEJvQ083Rk5PU1dCX0NOMjRTeC1kTGxqNF9ZdVVKVmFiNTZkSG1SMzk3VDRCcGFjblNzcXNYMlFaRlZzM2xYY2NHdEFEdUxWLXE1dw?oc=5",
-   "pub": "2026-12-08 20:06",
+   "title": "SFC Environmental Eyes ₹7,000 Cr Order Pipeline: Can Water Recycling and Biogas Drive 30% Annual Growth?",
+   "source": "Trade Brains",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM21WZV9WdllkNl9wdnNWNjJZdWtYSy0zamxvWHVmRlR4TVZfRzVpRjdXVlNZNWtwcFgzRFY1VVlCVEN4c0FKZ2ZwS0RxTmpQcW9vZ2RvTmlsQWpVeXhLel9hd0V0d3NLRWRWS1lvTFN4eEFsVW44QW5hM0c2aVc0bnlaWm9jODBWRHRYOW1RN1FmT0cxR1hJYkZCLUpwc3ZNQTliWFZFdGJReHNDRkxmenQ3a25zbTJoMXBKcUM3TTlfaENnbjRWcHpzaGIzcTNkbGFsbDNwREVkLXdDX2dz?oc=5",
+   "pub": "2026-12-09 00:30",
+   "more": 6
+  },
+  {
+   "title": "Vivakor Advances its Plans for Renewable Natural Gas and Clean Hydrogen Project at Major Texas Airport",
+   "source": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0zNm52Q0tkMGI4NmJMckh2dzhzU3Y5SGhpVUxBRlZSd3c3UFBRTVh2b1Y0dnVxbi14dXh3?oc=5",
+   "pub": "2026-12-08 23:34",
    "more": 4
-  },
-  {
-   "title": "IIT Gandhinagar Researchers Develop Catalyst to Turn Biogas into Valuable Industrial Fuel",
-   "source": "The Blunt Times",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGwxRl9SdzdxcGZDdW0ydmhVYTRneUUwQ1NlWFY1N0EtLW10QTBuU0ZxOEwtajlycW9VSkhrOVNQOWR1Vy1iMnN4UnVoWU12Snh5cUk5Y1djRzBvR3RMS00tX252UW9wWDRoNU16RGRLUjBnSHB1MnRSWVNfYnVHSGphWGpWTjhmUEpMeHJDTHlyX1BCUFVWLVZraUhsNjg2TE1JX3VrYm8xY1dVQTgyUzFrYUtnZDJkeDdUbktR?oc=5",
-   "pub": "2026-12-08 16:42",
-   "more": 4
-  },
-  {
-   "title": "Improving Pressure Monitoring and Compressor Protection in Biogas Plants",
-   "source": "EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODJ4U2w4cEFpNF9tNE50NWVTay1tSkV5OEp2aXNsdEVDZ3NGZG5kN08xYXlBY3RhSHI0MzBsRHhReF9URlJTc1dSaDdsUllHcFptODRYV2s3M3J1QWlBVkx2ZXF3amJ0cWVwVnVBQVdpMTVIaEExVGU1MVZHZi1kSGVHSWVRT29JUWJ1RVZ0VkhyM095WlQ3NDN4QmV5OEQ0dnBqcQ?oc=5",
-   "pub": "2026-12-08 09:42",
-   "more": 12
   }
  ]
 }
