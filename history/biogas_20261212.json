@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 00:39",
+ "updated": "2026-12-12 03:34",
  "items": {
   "rec": {
    "name": "REC 현물",
@@ -16,7 +16,7 @@
    "item": "근월물",
    "unit": "€/MWh",
    "date": "2026-12-11",
-   "value": 73.93,
+   "value": 73.68,
    "prev_date": "2026-12-10",
    "prev_value": 78.14,
    "src": "Yahoo Finance (ICE Endex)",
@@ -42,9 +42,9 @@
     79.4,
     76.0,
     78.1,
-    73.9
+    73.7
    ],
-   "krw_m3": 1253.2,
+   "krw_m3": 1249.0,
    "fx_used": 1434.19,
    "heat_used": 42.551
   },
@@ -186,7 +186,7 @@
    "item": "실물 EUA ETC",
    "unit": "€/톤",
    "date": "2026-12-11",
-   "value": 78.56,
+   "value": 78.32,
    "prev_date": "2026-12-10",
    "prev_value": 78.25,
    "src": "Yahoo Finance (SparkChange Physical Carbon EUA ETC, LSE)",
@@ -213,9 +213,9 @@
     77.73,
     78.94,
     78.25,
-    78.56
+    78.32
    ],
-   "krw_t": 112670
+   "krw_t": 112326
   }
  },
  "extra": {
