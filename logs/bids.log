@@ -7,7 +7,7 @@
    [재시도 3/3] URLError: <urlopen error timed out>
 >> [순환자원 API] 실패 → 웹페이지 목록으로 수집: URLError: <urlopen error timed out>
 >> [순환자원] 목록에서 매각 공고 555건
->> [순환자원] 플라스틱 매각 343건 (상세 새로 읽음 6건)
+>> [순환자원] 플라스틱 매각 343건 (상세 새로 읽음 5건)
    [재시도 1/2] URLError: <urlopen error timed out>
    [재시도 2/2] URLError: <urlopen error timed out>
 >> [나라장터] Servc 매각 2026-11-22 실패: URLError: <urlopen error timed out>
