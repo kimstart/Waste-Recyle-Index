@@ -1,48 +1,44 @@
 {
- "updated": "2026-12-13 07:30",
+ "updated": "2026-12-13 18:42",
  "domestic": [
   {
-   "title": "이홍근 경기도의원, 전국 광역지자체 최초 바이오가스 촉진 조례안 통과 > 뉴스",
-   "source": "더코리아",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BUm9fWndTSWIzczRJdjFKTnY3VXo0R0NNell1azVuVkljeEJsTVBZanhJUWtNOWR5UjVzaU56REFETTIzbTJTUWVpVQ?oc=5",
-   "pub": "2026-12-11 15:05",
-   "more": 1
+   "title": "창원대 연구팀, 활성탄·영가철 바이오가스 영향 규명",
+   "source": "메트로신문",
+   "link": "https://www.metroseoul.co.kr/article/20261211500352",
+   "pub": "2026-12-11 17:39",
+   "more": 0
+  },
+  {
+   "title": "남양주시, '왕숙지구에 바이오가스 수소도시' 추진",
+   "source": "국제뉴스",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779515",
+   "pub": "2026-12-11 16:16",
+   "more": 1,
+   "summary": "남양주시는 11일, KD운송그룹, 한국가스안전공사(가스안전연구원)와 함께 왕숙지구를 중심으로 한 바이오가스 기반 수소도시 조성과 수소모빌리티 생태계 구축을 위한 업무협약을 체결했다고 밝혔다. 이번 협약은 수소의 생산과 공급 인프라를 마련하고, 수소버스 등 친환경 모빌리티 확산과 더불어 기반시설의 안전 확보를 위해 추진됐다. 본인 135만 원 넣으면 정부가 315만 원 보탠다…내년 신설되는 '이 통장'"
   },
   {
    "title": "국립창원대 이종근 교수 연구팀, 바이오가스 생산 효율 향상 연구 국제학술지 게재",
    "source": "더쎈뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoOHB3dDJiekNJQVJqRDF3UTRoc1AzazF6YWtRT2NfSFlMWmlOWEpzdjU2dURUVk9qeS0xRnplRUV3NE5OcUFmbWhzTmxpR3ppU29LLUFLa09acl8wVmMtZlctUzFLd3c?oc=5",
+   "link": "http://www.mhns.co.kr/news/articleView.html?idxno=772411",
    "pub": "2026-12-11 13:36",
-   "more": 3
+   "more": 4,
+   "summary": "유기성 폐자원의 에너지 전환 효율을 높이기 위한 바이오가스 생산 공정의 최적화 방안이 국내외 연구진의 공동연구를 통해 제시됐다. 해당 학술지의 피인용지수(IF)는 7.3으로 JIF 백분위 기준 상위 10.3%에 해당한다. 연구 결과 전도성 물질을 과도하게 투입할 경우 유기물 흡착과 슬러지 표면 차폐 현상이 발생해 오히려 미생물의 기질 이용을 제한하고 메탄 생산량을 감소시킬 수 있다는 가능성을 제시했다."
+  },
+  {
+   "title": "이홍근 위원장, 광역지자체 최초 바이오가스 촉진 조례안 상임위 통과",
+   "source": "뉴스미터",
+   "link": "https://newsmeter.co.kr/article/1003534",
+   "pub": "2026-12-11 12:56",
+   "more": 3,
+   "summary": "경기도의회 이홍근 도시환경위원장(더불어민주당, 화성1)이 대표발의한 「경기도 유기성 폐자원을 활용한 바이오가스 생산 및 이용 촉진 조례안」이 12월 10일 열린 도시환경위원회 회의에서 원안가결됐다. 인천·강원 연수구립도서관, 2027년 교육프로그램 강사 22명 공개 모집 교육 연수구, ‘송도문화마루’ 송도 8공구 주민 문화 거점 개관 경기 화성특례시 만세구, 향남2지구서 크리스마스 트리 점등식 개최"
   }
  ],
  "overseas": [
-  {
-   "title": "MP CM Mohan Yadav Pushes for Cow Dung-Based Biogas Plants to Boost Natural Farming",
-   "source": "Indian Masterminds",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFIxaC1id2NEUXp0MGtPbzhKNFFHOTJLLXQ3YThEbThyaXk2UzhScjlnTXhkTFdYUjFoNzFpYXpWWjAxRjFiQnFId2htV1psUl9lck54bzNndzhIeFhfWWFEaWtaZk9EdGhPSVFXNzJCeGxqaW1QM1lKRUJJdEprUmhBeXJ0cHlQZDg5WVRBblFsWEtFaENoMzV4V3Y?oc=5",
-   "pub": "2026-12-12 23:57",
-   "more": 0
-  },
   {
    "title": "Mixing plant material with manure may be key to profitable biogas production",
    "source": "Biomass Magazine",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRGxVamwxWjMtZDcwbXVSZUxlbE0tTnNYcU1Gd2U5MlRDc09sSmhsV3N2SDl1ci1hZmdtZ0NsY29OUVFmY3Z0U3Nsa29NMWJsQlBqLVFjbHc1Q3FFWmdzRnB6MEdiRHhDYzNqNVZxQ2IxZVJ1VVFFUFBzV0s4TFQ4V2NkbmxPTElkbUUyeGhhNEpkb1ZxTlpJZDFieHhXbDdTYVhTX2Zxbjh1Y0diWVdUUVJrMA?oc=5",
    "pub": "2026-12-12 09:17",
-   "more": 0
-  },
-  {
-   "title": "Claudio Sanna is the new Chief Executive Officer of BTS Biogas (part of the Elevion Group)",
-   "source": "HydroNews",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUVJWXI1S2VQR1FwVXNobzM4MVJJREl2MDFpVmNqeEdScmFUU1RULTc2cVRtQjR3cnQ1TjZGSVk3bGZpb1ZfbjJtLTQ3a2doS3BIcjBFenNsckJiajQ4SGpZOW43WkdNeEV2Rlc0VThHenlPZG9ueUtxY25LeWtDd1NNSW96bWhWUm5oZGR1aVhDWS01NnFoLXFkM3l0Smg4cEt5RzdjRlEzaTN1WjVF?oc=5",
-   "pub": "2026-12-12 08:37",
-   "more": 0
-  },
-  {
-   "title": "Biogas plant should start up in 2027 – gets $38M from feds",
-   "source": "The Spec",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaVliSkotUEVmSTRlN1lUcE55SmpNaE5VVlJTaWllamk0TTVEQTl0ZDYyTjhVZXhVa2xBUWRzVDg4V2J5alIwemR6REdXaEdzTWg3NjRwazktb0x5TkJrcVVLTzFEQWpPeTFhcmx0a1l3TnhXLXZFQnJudWNoV0RGRi0zRklvQmREa1VoZHYxdDhkZWZjWGNKOVZPclQzM3I1Ykh0bGU1Sjk3RG5Ya25MZE1Fc084eWc5clFwa0R2UkppOFhySkprUmRsVVFZa0dDMVd1X09IRTg?oc=5",
-   "pub": "2026-12-12 04:05",
    "more": 0
   },
   {
@@ -53,39 +49,60 @@
    "more": 0
   },
   {
-   "title": "Praj Industries Signs MOU For 100 TPD Compressed Biogas Joint Venture",
-   "source": "Sahi",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOczUybmlab1M4RnEyS1I3alRsb3ZyOU1JWUdGRm9zT0hLZE56eVRuX2dta2t4UFlNM2gzNi1GQ1ZkRC1IbjZTdVRyVi1ELVZZc2F1VVpPS3VWLVpGYmRuNGdhYndySHowNzg4aldLLXRkNFpSN09xaXhDYi1ybllZb3NrM2VlYzVwem9zdGFpVW15bm1EbE1CVldoWQ?oc=5",
-   "pub": "2026-12-11 09:56",
-   "more": 1
+   "title": "Polish biogas producer PGB upgrading to biomethane",
+   "source": "Renewables Now",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmdBU2JBbDFENUxsczlDUVExNHJ5LWRnRjhhYjcwZjdnNnpYdklWUDNMYXpmLUU2YlNJaTBhdnFGUTZucVJ4YWNvTEd5R1BqclpmdjdHR09qQmlXSWFoWFNoOTQ4dTJSaHdLOVdzbno1NmhDaVF3eDF3Q2s3djlkckJnOURwa0VZMU5LWHhaUlh4My1r?oc=5",
+   "pub": "2026-12-12 00:12",
+   "more": 0
+  },
+  {
+   "title": "The EBA’s 2026 Statistical Report on Europe’s biogases sector",
+   "source": "Engineer Live",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25Ud0lLbmE5SERGenU2VlpNWkpGS09QX2RiWTBiM3I5SjJXTU9KbDBnNjd0aDhiQjlkQ3lvYzJOcUZabmRTSkFIRmNJa04wNmxwMnpkUVFNRTFHc01hX19mOGdDY2VfaS1Wa19QQjcwZGRjSzJrR1FDbGk3d09Kd1ZkT055WDhfcG0wZERB?oc=5",
+   "pub": "2026-12-11 20:30",
+   "more": 3
+  },
+  {
+   "title": "Praj Industries, JK India eAgriTech to set up 100 tonnes per day compressed biogas plants",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc3F2dzBqRktaXzVFYTE0TmJfUUFlc3lNWjBYV0hUdE85ME9GUGVWZzhHeGs3MHpGNHFTRjUwM1ZCcnprT01ZcWI4aTF6QWt0MTlHMkoxN20tUHdUQTgybnVwdzYxYVg5U0dFMTFPaHlJdTYxZ0szZXhZYkNfakZiaWJXTHRGQXFSVWZKa2dpSG0tVVphZXBHY0ZqWnNVdjBOU3Y1QVNYaHZHd0F2QmpNRUJIcXJSU0NVOGw0SUxvLTQ1dWxnd01Nbk1mUEFxM1JqRlVtS2p0Q0RiNF9FRlRfQ1RFNVZub2VwSnR5bnAyT1FFQ3Jj0gH6AUFVX3lxTE5LdDZWQ2hxNkNvbEMxVXdlYjhETFNEWmwxZmZXTWZCaF9LUXJjWVNyOE9jU1V0SXN3ckVFN0dXb3ZxQnJMRm9Pa09qelVmdFdnaDNVVTI1SDBiMTRTSGU2NmlrTjZzYkl3UWhpejRFNEd0bEpfMHFKVGI4U29aRWhnR0JKaFZtWUd4UWU5OEJUOXBkc3BCZmRXSVI3UTJGQ1BwX2JBR3BnWFp5UUNpWUJRbkhNbnh2MndXa1ZBOWk0Q0RqYU05eXZDbUJzanp2aUhMU0poN3NNRmt4ejFMWEpiY1ZScmZtVGtrX1k0RGZOR0lOSjJtQlJlRGc?oc=5",
+   "pub": "2026-12-11 18:43",
+   "more": 2
+  },
+  {
+   "title": "Vivakor Advances its Plans for Renewable Natural Gas and Clean Hydrogen Project at Major Texas Airport",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQUZ4OTl0RHJwRDdqd1hOTnlsaDVncmVHV3duNG1yNVB4cExKSnJHb2RXV3VnVDh2WWpyeEJDX3J0VEVpQlc3dzJlYWFWRXI3alphcm04Ni1vRk9SWXpBcTBjTW1fcnY4Y01ObUJJallPSjFIUTdKU25lenR6cHFTa21LcUpwMUNUTTBZakV3MVFnUnl2eWJYcXRWR3VOUlQ1YXdEUDg3VFBpLXpybG5uTTZiOFRHZHJZdDRN?oc=5",
+   "pub": "2026-12-11 12:18",
+   "more": 2
+  },
+  {
+   "title": "Illinois offers $20.66 million in funding for biomethane projects",
+   "source": "Biomass Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdDd0T25JRzRWZkNJT1h2LTBRODZKbG9sZThwYmdnTjJXUUNJc2Fsd1V6MmM0a3RiZWRYbFRWUnNtU09zNkgtZ0MzRWx3dG9mOVZ5Vk5IanRfQ3dGazI0c0VjMEpmY3cwdWVVdEQwcDBoZk8tbWtxMGNkYXVLc3FGbHc0M0VwMjVyYjhBYU4zejJoNjdRRjduWWo2VEVYdGxEakxn?oc=5",
+   "pub": "2026-12-11 08:47",
+   "more": 3
   },
   {
    "title": "Bengaluru startup develops compact biogas plant to turn kitchen waste into cooking fuel",
    "source": "The Times of India",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYkRWdHZmSWxUb05BaGpGaXZDcnhlWGIxQjZYMXk4bC0ycGFJSkNTdHRSOWE5WThaa1BGOFl0OE1pLWdpVkJmWnhKWk5KYnVPLTF3SHFQYjVvMmk0TXowaVptczlRVi1SRHUxRUQ0ZXVLQmlrb1d5UFhkc1dTbHJBcy1YNXFTZHRsNHNPcWlXcWpZMFRCak4yY2Zta2Ntb21oME1ESmVETDIzaGd1dWVGcm8zajM2dmozY0xVNTQxQjVwWEJnT2hRMThmelY0OTBWNzB2anZ5UEZRbEpPcENGS0h0TFZvTEZwcFFvcDVYY05pSVVJeTVZ0gH8AUFVX3lxTE5Ua3B2R0htUDV1dTNBNTByVUdKZTlPZVZtRG9ycnd2MWhoVHBFN1NhbTI3aTJmQWVLY1FNSEV0ODFQN1ZSZTE5cExFTHE0QmMyaDhIZEV4elZGdzcwcGt2dzZSMWNtUXdUMUdHeDBvTm1OV1B2T09WSDVXRG1BanIwTlBjeXFVZWwxd3ZjLVNfWDduWFY2Z0tBbF9FckMwdlBxV2xhSGNJZEltOUEtcWlud1NtWEZOaFFSb3lCNFFzNk9GVVB6TVViMmtuNFhEbEozT3RJYjZuVG9MRHYtS1NYVTNfVGpNQXN3aDBNc2VfODloQmVOY0ZjWGtyVA?oc=5",
    "pub": "2026-12-11 04:36",
-   "more": 6
+   "more": 5
   },
   {
-   "title": "Osaka Gas : Supplies U.S.-Produced Bio-LNG as Marine Fuel A First for Japan, Advancing a Cross-Border Biomethane Supply Chain",
-   "source": "www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdHNJVkVjTDBYQlJOY0YxUVJmWHVZQ1lseFFnV3BOeEczWktBelJwQngyaE93NlBlMnZFSjFRSzNuQTBTNFFiMzNpbkNReFFOR3loSjNNQm11QUdtbnZnSmhDYi04OTVBZXY4RDlMYTFRdHdmU1M0QXBGOHdobEctZ25pQk9KcVBmcVdBLWo4ckF5aENwUnVQb2JyMmk0N2xpcFpFTzNuNjdDcjlOQjh3QnFEYkVTb25zYjhuSWFiRUlWekNscGZTRlZBUTJlNkFZUS1QNndDZl9fTDJKLWpDb1Nndw?oc=5",
-   "pub": "2026-12-10 15:34",
-   "more": 9
+   "title": "Osaka Gas makes Japan’s first ship-to-ship biomethane delivery to oceangoing vessel",
+   "source": "International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRWFBNmZaNmU4N1dnRnZvcURreDdQQlk4a3FJU2lnR29MTXE2SldBa2tKTWlhZjZlNU9BS2JqODdyMktpNmJvYm9lam1Md2NuMkNJSzlDYkxRdVI0dEFzT2MxbkxBTDlDaV9Xa2t4NWxLS1ZjZGRkMTA0bHpsS21Td0IyQ2U5MGRXMFJRNzE4dDRyS3ZqekJ1Z2k2UVpZUDM1cGxiYzlWVi1Ydw?oc=5",
+   "pub": "2026-12-11 01:27",
+   "more": 3
   },
   {
-   "title": "American Biogas Council urges Congress to pass new Farm Bill with continuing resolution",
-   "source": "Biomass Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM2lYeDZzYkVNZndodFp0UmFEY01TOE1qUWFxanBjcHEzQTM4QzdTWmRkM3NYaVNURE9pMV94QmFTcU1NQmc5cFFjeU9adDZyRTlXZ1dUOTRSU0IyREJQR25xWnA2dmVzajQ3OFNtQVJkYUxRaVFxV2hNTnlpSzR3c05ReHowV0NWYzVuRndRWjNybFlybDdKWU9zNS14TzlZSXM1cURudFVjWjczb3ktYlZ4V1pWRHVXN0dkMTFKNEQ1UQ?oc=5",
-   "pub": "2026-12-10 11:19",
-   "more": 6
-  },
-  {
-   "title": "European Biogas and Biomethane Output Reaches 21.2 bcm in 2025 as Biomethane Grows 13%",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmFvQTEtZmtYdVVHR2o4YVJRRUpfUmhteEhVN0lNTGU1SllRWDRPMWJrWHhBdWFqNXh3V3RoTWc3UWVqUGpNZTRvMTM0MzYxVkJfa0I2RmI2N09pMm9fVnZ6ak40aUs1LU1lN3FZR2tiMnRXVmdEa2tvdG92TTFPSi1UVQ?oc=5",
-   "pub": "2026-12-10 09:55",
-   "more": 6
+   "title": "Gas Networks Ireland signs deal to expand biomethane expertise",
+   "source": "Agriland",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVmxjM0ZJcW56REwtN09TQWVQZGpHLUppSUJNUTd1YXZCbjcyc2N2X3F3eFpfMzVDcEV2dFdWOHBqeGlDa0pDQzRuMXJ3cER0TmpkVFZPMy1MQ2xiWm5vT09NQ09wSE5yTjZGVnpidTR5ZTVxdFozZEdnbkgySkVuc1IxbUp4YTFQd3FPcGR4VG5yTkNJQXA0UXE1YVgzZndsMWc?oc=5",
+   "pub": "2026-12-10 19:30",
+   "more": 2
   }
  ]
 }
