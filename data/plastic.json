@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 23:48",
+ "updated": "2026-12-15 02:54",
  "items": {
   "r_comp_pet": {
    "name": "압축 PET",
@@ -486,16 +486,16 @@
     512.5
    ],
    "src": "letsrecycle.com",
-   "krw_kg": 880.2,
-   "fx_used": 1717.49
+   "krw_kg": 874.4,
+   "fx_used": 1706.18
   },
   "fx_gbp": {
    "name": "원/파운드",
    "unit": "원",
-   "date": "2026-12-11",
-   "value": 1717.49,
-   "prev_date": "2026-12-10",
-   "prev_value": 1720.6,
+   "date": "2026-12-14",
+   "value": 1706.18,
+   "prev_date": "2026-12-11",
+   "prev_value": 1717.49,
    "src": "ECB 기준환율"
   },
   "ref_bvse": {
