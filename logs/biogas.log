@@ -9,9 +9,9 @@
 >> [도매요금] 2026-12-01 평균 23.5338 (원료비 21.5201 + 공급비 2.0137)
 >> [열량] 2026-12 육지권역 예상열량 42.551 MJ/N㎥
 >> [수집 성공] gas_whole: 2026-12 23.5338 (이전 2026-11 23.3246)
->> [GO 경매] 결과 파일: https://www.eex.com/fileadmin/EEX/Downloads/Registry_Services/French_Auctions_for_Biogas_Guarantees_of_Origin/Auction_results_all.xlsx
->> [GO 경매] 회차 9개, 최근 ('2026-11-04', 20.87, 289701.0), 직전 ('2026-08-05', 20.232294039692025, 245994.0)
->> [수집 성공] go_fr: 2026-11-04 20.87 (이전 2026-08-05 20.23)
+   [재시도 1/2] HTTPError: HTTP Error 503: Service Unavailable
+   [재시도 2/2] HTTPError: HTTP Error 503: Service Unavailable
+>> [수집 실패] 프랑스 GO 경매: HTTPError: HTTP Error 503: Service Unavailable → 이전 값 유지
 >> [환산] ttf: 69.93 €/MWh → 1178.1 원/㎥
 >> [환산] go_fr: 20.87 €/MWh → 351.6 원/㎥
 >> data/biogas.json, history/biogas_20261215.json 저장
