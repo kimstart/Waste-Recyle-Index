@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 09:05",
+ "updated": "2026-12-14 18:40",
  "items": {
   "rec": {
    "name": "REC 현물",
@@ -21,7 +21,6 @@
    "prev_value": 78.14,
    "src": "Yahoo Finance (ICE Endex)",
    "spark": [
-    91.0,
     84.7,
     85.4,
     80.8,
@@ -183,15 +182,12 @@
    "name": "EU 배출권(EUA)",
    "item": "실물 EUA ETC",
    "unit": "€/톤",
-   "date": "2026-12-11",
-   "value": 78.32,
-   "prev_date": "2026-12-10",
-   "prev_value": 78.25,
+   "date": "2026-12-14",
+   "value": 77.75,
+   "prev_date": "2026-12-11",
+   "prev_value": 78.32,
    "src": "Yahoo Finance (SparkChange Physical Carbon EUA ETC, LSE)",
    "spark": [
-    85.42,
-    86.12,
-    84.0,
     83.26,
     83.13,
     76.25,
@@ -211,9 +207,10 @@
     77.73,
     78.94,
     78.25,
-    78.32
+    78.32,
+    77.75
    ],
-   "krw_t": 112326
+   "krw_t": 111508
   }
  },
  "extra": {
