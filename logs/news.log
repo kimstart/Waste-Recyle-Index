@@ -1,103 +1,104 @@
->> [plastic] 수집 범위 국내 80시간 / 해외 80시간
-   [국내] '폐플라스틱' 6건
-   [국내] '재생원료 플라스틱' 실패: HTTPError
-   [국내] '재생플라스틱' 7건
-   [국내] '플라스틱 재활용' 21건
-   [국내] '페트 재활용' 7건
+>> [plastic] 수집 범위 국내 36시간 / 해외 72시간
+   [국내] '폐플라스틱' 1건
+   [국내] '재생원료 플라스틱' 1건
+   [국내] '재생플라스틱' 실패: HTTPError
+   [국내] '플라스틱 재활용' 3건
+   [국내] '페트 재활용' 4건
    [국내] '열분해유' 0건
    [국내] '화학적 재활용' 5건
-   [국내] '폐비닐' 실패: HTTPError
-   [국내] '재생원료 사용 의무' 실패: HTTPError
-   [국내] '플라스틱 협약' 3건
-   [국내] '순환경제 플라스틱' 11건
+   [국내] '폐비닐' 25건
+   [국내] '재생원료 사용 의무' 2건
+   [국내] '플라스틱 협약' 0건
+   [국내] '순환경제 플라스틱' 3건
    [국내] '재활용 선별장' 1건
-   [국내] 반복 소재어: ['자원']
-   [해외] 'rPET' 실패: HTTPError
-   [해외] '"recycled PET"' 9건
-   [해외] '"chemical recycling"' 실패: HTTPError
-   [해외] '"plastic pyrolysis"' 2건
+   [국내] 반복 소재어: ['속초']
+   [해외] 'rPET' 5건
+   [해외] '"recycled PET"' 8건
+   [해외] '"chemical recycling"' 10건
+   [해외] '"plastic pyrolysis"' 5건
    [해외] '"recycled content" plastic' 14건
-   [해외] '"plastics treaty"' 5건
-   [해외] '"recycled polypropylene"' 실패: HTTPError
-   [해외] '"plastic recycling"' 9건
+   [해외] '"plastics treaty"' 6건
+   [해외] '"recycled polypropylene"' 4건
+   [해외] '"plastic recycling"' 14건
    [해외] 'PPWR recycled' 10건
-   [해외] '"recycled plastic" prices' 10건
-   [해외 전문지] plasticsnews.com 25건
-   [해외 전문지] plasticstoday.com 실패: HTTPError
-   [해외 전문지] packaginginsights.com 10건
-   [해외 전문지] resource-recycling.com 8건
-   [해외 전문지] recyclingtoday.com 실패: HTTPError
-   [해외 전문지] recyclinginternational.com 4건
-   [해외 전문지] sustainableplastics.com 실패: HTTPError
-   [해외 전문지] euwid-recycling.com 5건
-   [해외 전문지] packagingeurope.com 실패: HTTPError
-   [해외 전문지] packaging-gateway.com 실패: HTTPError
+   [해외] '"recycled plastic" prices' 9건
+   [해외 전문지] plasticsnews.com 27건
+   [해외 전문지] plasticstoday.com 42건
+   [해외 전문지] packaginginsights.com 8건
+   [해외 전문지] resource-recycling.com 10건
+   [해외 전문지] recyclingtoday.com 16건
+   [해외 전문지] recyclinginternational.com 5건
+   [해외 전문지] sustainableplastics.com 0건
+   [해외 전문지] euwid-recycling.com 7건
+   [해외 전문지] packagingeurope.com 12건
+   [해외 전문지] packaging-gateway.com 15건
    [해외 전문지] letsrecycle.com 7건
-   [해외 전문지] icis.com 12건
+   [해외 전문지] icis.com 15건
    [해외 RSS] Recycling Today 4건
-   [해외] 전문지 외 제외: 3News, Agriland, Cision News, EventFAQs, Manufacturing Today India, Recyclingportal, TRIPURA STAR NEWS, The Economic Times, Vox Markets
->> [plastic] 국내 61건 → 12건, 해외 134건 → 3건
-   - [아시아투데이] 속초시, 전국 최초 폐비닐 골라내기 시설 ‘효과 톡톡’
+   [해외] 전문지 외 제외: ANI News, BigMint, Cision News, EventFAQs, FreshPlaza, Manufacturing Today India, Packaging News, Phys.org, TRIPURA STAR NEWS
+>> [plastic] 국내 45건 → 12건, 해외 253건 → 4건
+   - [베리타스알파] 한국공학대 김민준 팀 '2026 시흥실록지리지' 대상..'폐비닐 보도블록으로 은행천/신천 산책로 정비'
+   - [환경일보] 재활용만으론 한계··· 포장 설계부터 바꿔야
+   - [비건뉴스] 폐차 배터리 산으로 플라스틱서 수소 생산
+   - [임팩트온] EU 섬유 에코디자인 규제 구체화…의류 재활용성 점수 공개·재생원료 배치별 검증 제안
    - [뉴스핌] 마스턴운용, 페트병 뚜껑 1만개 모아 재활용…자원순환 실천
+   - [세정포커스] 양사면 새마을지도자협의회, 농촌 환경 지키는 폐비닐 수거 활동 펼쳐
+   - [지데일리] 버리긴 아깝고 태우긴 더 아깝다… 폐비닐의 화려한 변신 > 뉴스
+   - [웹이코노미] 쓰레기에서 자원으로… 속초시, 버려지던 폐비닐 850톤 되살렸다
+   - [연합뉴스] 속초시, 소각·매립하던 폐비닐 자원화…선별시설 도입 성과
+   - [한국인터넷뉴스] 청주시, ‘폐비닐 없는 농촌’ 시동…생분해성 피복 필름 지원 확대
    - [비건뉴스] 일본, 플라스틱 대체재·폐유 재활용 실증 4차 공모
-   - [아시아투데이] 재생원료 늘리는 탈플라스틱…쓰레기 총량 감소 대책 ‘물음표’
-   - [https://www.didimkorea.net/] 빈 페트병이 돈이 된다…독일의 판트 제도와 한국의 재활용
-   - [한국NGO신문] 환경운동연합 “재활용만으론 순환경제 못 만든다”…정부 10년 계획에 감량 대책 강화 촉구
-   - [뉴스핌] [AI그래픽뉴스] 알루미늄 뚜껑이 페트 재활용 막는다… 정부가 2028년 '캔시머' 퇴출 칼 빼든 이유
-   - [IndexBox] 플라스틱 경질 IBC 시장 2035년 전망: 화학·식품 공급망 수요가 성장 견인
-   - [IndexBox] 대한민국 플라스틱 또는 비귀금속 손목시계 시장: 규모, 동향 및 2035까지의 예측
-   - [IndexBox] 파나마 자동차 유통업체들, 2027년 지속가능성 프로그램 아래 재활용 협약 체결
-   - [:: 위즈경제 ::] 환경부, '무색페트병 재생원료 사용 업무협약' 체결
-   - [환경운동연합] [논평] 순환경제 기본계획, 재활용·처리 중심을 넘어 자원 소비와 폐기물 발생을 줄이는 전환이어야 한다
-   - [ENDS Europe] Roswall confirms delay to recycled plastic packaging targets
-   - [Packaging Europe] S&Z and REMONDIS create local partnership for closed-loop film recycling system
-   - [Plastics News] How to redesign flexible packaging for PPWR compliance
-   [요약] 실패 HTTPError: 대한민국 플라스틱 또는 비귀금속 손목시계 시장: 규모, 동향 및 2035
-   [요약] 8/12건
->> data/news_plastic.json, history/news_plastic_20261214.json 저장
->> [biogas] 수집 범위 국내 80시간 / 해외 80시간
-   [국내] '바이오가스' 11건
+   - [IndexBox] 플라스틱 레토르트 캔 시장 2035년 전망: 간편식과 반려동물 사료 포장이 수요 견인 - 뉴스 및 통계
+   - [Packaging Gateway] What happens to recycled plastic quality over time?
+   - [Packaging Europe] Researchers convert seaweed waste into bioplastic packaging films
+   - [Recycling Today] Covestro invests in Chinese plastics recycler Ausell
+   - [Packaging Insights] Sealpac targets PPWR compliance with flexible packaging machinery at Anuga FoodTec 2027
+   [요약] 실패 HTTPError: 청주시, ‘폐비닐 없는 농촌’ 시동…생분해성 피복 필름 지원 확대
+   [요약] 실패 HTTPError: 플라스틱 레토르트 캔 시장 2035년 전망: 간편식과 반려동물 사료 포장
+   [요약] 10/12건
+>> data/news_plastic.json, history/news_plastic_20261215.json 저장
+>> [biogas] 수집 범위 국내 36시간 / 해외 72시간
+   [국내] '바이오가스' 1건
    [국내] '바이오메탄' 1건
    [국내] '바이오가스 생산목표제' 0건
-   [국내] '유기성폐자원' 3건
+   [국내] '유기성폐자원' 1건
    [국내] '음식물류폐기물 바이오가스' 1건
-   [국내] '가축분뇨 바이오가스' 2건
-   [국내] '혐기성소화' 3건
-   [국내] '하수슬러지 바이오가스' 1건
-   [국내] '바이오가스화시설' 4건
+   [국내] '가축분뇨 바이오가스' 1건
+   [국내] '혐기성소화' 0건
+   [국내] '하수슬러지 바이오가스' 0건
+   [국내] '바이오가스화시설' 0건
    [국내] '음식물쓰레기 처리' 0건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 37건
-   [해외] 'biogas' 52건
-   [해외] '"renewable natural gas"' 10건
-   [해외] '"anaerobic digestion"' 8건
-   [해외] 'biomethane price' 8건
+   [해외] 'biomethane' 36건
+   [해외] 'biogas' 47건
+   [해외] '"renewable natural gas"' 15건
+   [해외] '"anaerobic digestion"' 9건
+   [해외] 'biomethane price' 12건
    [해외] '"guarantees of origin" biomethane' 0건
-   [해외] 'biomethane grid injection' 3건
-   [해외] 'RNG landfill gas' 5건
+   [해외] 'biomethane grid injection' 0건
+   [해외] 'RNG landfill gas' 6건
    [해외 전문지] bioenergy-news.com 4건
-   [해외 전문지] gasworld.com 17건
+   [해외 전문지] gasworld.com 19건
    [해외 전문지] endswasteandbioenergy.com 1건
    [해외 전문지] argusmedia.com 5건
-   [해외 전문지] qcintel.com 5건
-   [해외 전문지] biomassmagazine.com 23건
-   [해외 전문지] europeanbiogas.eu 0건
+   [해외 전문지] qcintel.com 27건
+   [해외 전문지] biomassmagazine.com 22건
+   [해외 전문지] europeanbiogas.eu 1건
    [해외 전문지] biogasworld.com 0건
-   [해외 전문지] montelnews.com 0건
+   [해외 전문지] montelnews.com 2건
    [해외 전문지] wastedive.com 5건
->> [biogas] 국내 26건 → 3건, 해외 183건 → 10건
-   - [국제뉴스] 남양주시, '왕숙지구에 바이오가스 수소도시' 추진
-   - [더쎈뉴스] 국립창원대 이종근 교수 연구팀, 바이오가스 생산 효율 향상 연구 국제학술지 게재
-   - [뉴스미터] 이홍근 위원장, 광역지자체 최초 바이오가스 촉진 조례안 상임위 통과
+>> [biogas] 국내 5건 → 2건, 해외 211건 → 10건
+   - [IndexBox] DNV, Heygaz 바이오메탄 금융 자문
+   - [전국매일신문] 이홍근 경기도의원, 바이오가스 활성화 조례 상임위 통과
+   - [ESG News] Bundestag Committee Keeps 20-Year Rooftop Solar Payments in EEG 2027 Reform, Lifts Biogas Tenders to 7 GW
+   - [ESG News] Waga Energy to Turn Georgia Landfill Gas Into 60 GWh of RNG a Year in First State Project
+   - [Biomass Magazine] Hydron Energy advances low-cost RNG production with ambient pressure single-stage nitrogen and CO2 separation
+   - [European Biogas Association] Industry calls for an EU-wide renewable gas quota in the post-2030 framework
+   - [Renewable Energy Magazine] Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility
    - [BioEnergy Times] Organic Recycling Systems begins execution of two BPCL biogas projects, targets 24.6 TPD capacity
-   - [Daily Observer] Govt promotes biogas to ease energy crisis
+   - [Argus Media] Dutch senate approves renewable gas blending obligation
+   - [LoveBelfast] Andriy Dorofeyev: How Gas Mixers Keep Calorific Value Stable for Biomethane and SNG
    - [Bioenergy Insight Magazine] CPM | Crown 2026 - Biogas Conference
-   - [ET EnergyWorld] Praj Industries, JK Group to set up 100 TPD compressed biogas plants
-   - [Renewables Now] Polish biogas producer PGB upgrading to biomethane
-   - [Engineer Live] The EBA’s 2026 Statistical Report on Europe’s biogases sector
-   - [Bioenergy Insight Magazine] France opens 640GWh biomethane tender with 15-year contracts
-   - [BioEnergy Times] Miranda House installs biogas plant to convert 60 kg of daily kitchen waste into fuel
-   - [Batam News Asia] Batam MBG Waste Challenge: Food Scraps Could Become Biogas but SPPGs Have Yet to Use Them
-   - [Nasdaq] Vivakor Advances its Plans for Renewable Natural Gas and Clean Hydrogen Project at Major Texas Airport
-   [요약] 3/3건
->> data/news_biogas.json, history/news_biogas_20261214.json 저장
+   - [Chemical Industry Digest] Praj Industries and UPHEMA Collaborate for Compressed Biogas Facilities Projects
+   [요약] 1/2건
+>> data/news_biogas.json, history/news_biogas_20261215.json 저장

@@ -1,45 +1,78 @@
 {
- "updated": "2026-12-14 19:02",
+ "updated": "2026-12-15 11:17",
  "domestic": [
   {
-   "title": "남양주시, '왕숙지구에 바이오가스 수소도시' 추진",
-   "source": "국제뉴스",
-   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779515",
-   "pub": "2026-12-11 16:16",
-   "more": 1,
-   "summary": "남양주시는 11일, KD운송그룹, 한국가스안전공사(가스안전연구원)와 함께 왕숙지구를 중심으로 한 바이오가스 기반 수소도시 조성과 수소모빌리티 생태계 구축을 위한 업무협약을 체결했다고 밝혔다. 이번 협약은 수소의 생산과 공급 인프라를 마련하고, 수소버스 등 친환경 모빌리티 확산과 더불어 기반시설의 안전 확보를 위해 추진됐다. 본인 135만 원 넣으면 정부가 315만 원 보탠다…내년 신설되는 '이 통장'"
+   "title": "DNV, Heygaz 바이오메탄 금융 자문",
+   "source": "IndexBox",
+   "link": "https://www.indexbox.io/ko/blog/dnv-advises-on-heygaz-biomethane-financing/",
+   "pub": "2026-12-14 22:00",
+   "more": 0
   },
   {
-   "title": "국립창원대 이종근 교수 연구팀, 바이오가스 생산 효율 향상 연구 국제학술지 게재",
-   "source": "더쎈뉴스",
-   "link": "http://www.mhns.co.kr/news/articleView.html?idxno=772411",
-   "pub": "2026-12-11 13:36",
-   "more": 3,
-   "summary": "유기성 폐자원의 에너지 전환 효율을 높이기 위한 바이오가스 생산 공정의 최적화 방안이 국내외 연구진의 공동연구를 통해 제시됐다. 해당 학술지의 피인용지수(IF)는 7.3으로 JIF 백분위 기준 상위 10.3%에 해당한다. 연구 결과 전도성 물질을 과도하게 투입할 경우 유기물 흡착과 슬러지 표면 차폐 현상이 발생해 오히려 미생물의 기질 이용을 제한하고 메탄 생산량을 감소시킬 수 있다는 가능성을 제시했다."
-  },
-  {
-   "title": "이홍근 위원장, 광역지자체 최초 바이오가스 촉진 조례안 상임위 통과",
-   "source": "뉴스미터",
-   "link": "https://newsmeter.co.kr/article/1003534",
-   "pub": "2026-12-11 12:56",
-   "more": 4,
-   "summary": "경기도의회 이홍근 도시환경위원장(더불어민주당, 화성1)이 대표발의한 「경기도 유기성 폐자원을 활용한 바이오가스 생산 및 이용 촉진 조례안」이 12월 10일 열린 도시환경위원회 회의에서 원안가결됐다. 인천·강원 연수구립도서관, 2027년 교육프로그램 강사 22명 공개 모집 교육 연수구, ‘송도문화마루’ 송도 8공구 주민 문화 거점 개관 경기 화성특례시 만세구, 향남2지구서 크리스마스 트리 점등식 개최"
+   "title": "이홍근 경기도의원, 바이오가스 활성화 조례 상임위 통과",
+   "source": "전국매일신문",
+   "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322055",
+   "pub": "2026-12-14 10:49",
+   "more": 0,
+   "summary": "광역단체 최초 제도화·폐자원 활용 및 재생에너지 확대 경기도의회 도시환경위원회는 이홍근 위원장(더불어민주당·화성1)이 대표발의한 ‘경기도 유기성 폐자원을 활용한 바이오가스 생산 및 이용 촉진 조례안’이 지난 10일 도시환경위원회 심사에서 원안 가결됐다고 14일 밝혔다. 바이오가스 활용을 확대하기 위해 도시가스사업자와 수소제조자, 집단에너지사업자, 발전사업자 등에게 바이오가스 이용을 권고할 수 있도록 했다."
   }
  ],
  "overseas": [
+  {
+   "title": "Bundestag Committee Keeps 20-Year Rooftop Solar Payments in EEG 2027 Reform, Lifts Biogas Tenders to 7 GW",
+   "source": "ESG News",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tYi1rWTVvYTNJX0h2bHJhXzFBQjl1NmJaemV4VGdvTVJlaWRjejlvN0NIUE9GQnhZVC1LcUFjdk5sM2VlaUlSRGZnNXJRV1RmYUtVdktiQWZyY3dOdm80UVZjT1dzczAz?oc=5",
+   "pub": "2026-12-15 07:52",
+   "more": 0
+  },
+  {
+   "title": "Waga Energy to Turn Georgia Landfill Gas Into 60 GWh of RNG a Year in First State Project",
+   "source": "ESG News",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mci1RTURUUW8zSktXOWNQWnltQ29vSlg4dXpjblk0dzdTQm9wcXAxOVVLRkZPcWRWSlMtQUNBekFYTkFZaTg0NlUxOGs4MVhWeWlfd0t4RkdnYUM3X2cyVDAta1p6NEF2c01YeDFDby0?oc=5",
+   "pub": "2026-12-15 04:39",
+   "more": 0
+  },
+  {
+   "title": "Hydron Energy advances low-cost RNG production with ambient pressure single-stage nitrogen and CO2 separation",
+   "source": "Biomass Magazine",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONHYyanEwTEFUY2RoaVpoOXcwcTlNbWpyVlVidHNldExNejdMTjk4MmN1U0pmVjVJMUNRUS1rYkdiQWMwX1VwaEtPa1poekNYSklvUDFWeDVtU1dHNUhPWm0xTUxTUTV4cGxyX2NsMG80MWNjMEl2SGZ0SlEzYldZcHNfdWRLbXlVbFFFcDI0emRuMnFxS3BucHZUZFJPdmVINU9sQzdWcWVRRkJjUEtIQW9EZ21URzZFVUNWODBQU3B2YTJJbUZ2bHBkb2ZmVDdzZDB5QlkwcWh6TElLSFhJ?oc=5",
+   "pub": "2026-12-15 03:34",
+   "more": 0
+  },
+  {
+   "title": "Industry calls for an EU-wide renewable gas quota in the post-2030 framework",
+   "source": "European Biogas Association",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWN6NjUzWHdvY05fbDJlZGRLU2lRYjBBNTVaakxBN0MxRzRVTTIyMDhtc3kzODJNXzk0RmQzajFfWnJfelpENlJLcF8yM3MwWlRqSi05a08tZmlndmlhek5Ed054LV9UZ28taEpUNVIyc0ZudmJ5MEFqaUVwQVo2QlNlVEpKVDNrWVlMM2p3UTdEVTl5UVlyY2h1OUhxZG9TckVEb3liTGU5ODZoa2lhUVdB?oc=5",
+   "pub": "2026-12-15 02:07",
+   "more": 0
+  },
+  {
+   "title": "Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility",
+   "source": "Renewable Energy Magazine",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnhiMUR3a1BNMGZuRUZaM2FRR2thRjMzRlMtdms5WkV3enk4S21LUVU5MEF3SFp6dG5xSHJuNFNwcTdxRkVBWkZEalk4dm4yZ3FpRDVsTFduUWxwc1ZtTEhTc3E2ZUN0dkk0d3V2UW5BMXM5YTZZc1hWU1hfVDN3b3AxVzQ4VVQ5Mk9BU1BOSmduMmx0TzlvRnJWTUdQSFhqU3dFUlpTWUNfZnJULV9mMVF3?oc=5",
+   "pub": "2026-12-15 00:08",
+   "more": 0
+  },
   {
    "title": "Organic Recycling Systems begins execution of two BPCL biogas projects, targets 24.6 TPD capacity",
    "source": "BioEnergy Times",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSTFaQ1E4eHZ6LXJDd1VBTDU0ZWluMFNiVFVFcXk3bG5tZFdGV1RFSjBCM0pScXBnMktEUnBranRJWnJVTGpkb3ZRRTJZZGxkc0d1ekZTekc0bGRxTXdVUHJoMllFLUFlOXlXM0I4Q2pOdVBUNlVhSWJackE2VjducHItVE1hQ0FZdWs4YlVSaUpSQ2x3clJ0SUpaWmpFc3VHcnVGTGFTQ3l3dFJqWld5cjBpanBiOXFUSkhUVGw4UFhkZw?oc=5",
    "pub": "2026-12-14 17:13",
+   "more": 1
+  },
+  {
+   "title": "Dutch senate approves renewable gas blending obligation",
+   "source": "Argus Media",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYnY3cFZFeWx0SnIyc3lMRmlOd2FoRnB6Vi03Y1V2U3BESWFoZ0s5eDh5ZkNPWTJVMGkzSFh3Qk9fczRxQXBDTm9kOTFUbFBVWmdnMHZ2ZUZNdkFDMnppU0t0LVZ1eTI3Rk5BSjVaeGxiREFtRFJmNGlQSzdfOWszal8wc1hJQzRBVEZ1MjBKSWlJSzMzNVZ0aXdGdUR3cEdtTUw0cXY0WTlGeXFBdDVKRlJyRmh4RVpYUEZUR01HeG9ZN25SZkVRNzlB?oc=5",
+   "pub": "2026-12-14 05:27",
    "more": 0
   },
   {
-   "title": "Govt promotes biogas to ease energy crisis",
-   "source": "Daily Observer",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xS2pTbVZ1d2JReFEwck9EcnRVOUpKa3NMNy0tY2xraUF5SHRHQ0E3SGM2N1dBZW1nN3dMT3dIczctaENtdUduVS1n?oc=5",
-   "pub": "2026-12-13 15:49",
-   "more": 1
+   "title": "Andriy Dorofeyev: How Gas Mixers Keep Calorific Value Stable for Biomethane and SNG",
+   "source": "LoveBelfast",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZFljaGhqTlBuMG1yazhSd2hmSkI2ZWkydFRQLVdrTExpT1h4cEcyTXZLYWsxR0t0THpSYkUwRGVrZXExZzJRM01vQ0thTE9zMjVLREFwUTBPbVpiNXY2cTR3VnhHRGNGM2FVQ2stU0toN0pfVVhwN1lwOTYzQVRGQTJRajJ4RTdBMUJxV3B3OWhVdUVRck1rWUdyTENUZGItbmZsWW1pYWtEVmRZWHc?oc=5",
+   "pub": "2026-12-13 19:59",
+   "more": 0
   },
   {
    "title": "CPM | Crown 2026 - Biogas Conference",
@@ -49,53 +82,11 @@
    "more": 0
   },
   {
-   "title": "Praj Industries, JK Group to set up 100 TPD compressed biogas plants",
-   "source": "ET EnergyWorld",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNam95a19CQy16VkFuUWg1UHQ2Tks5bjRQWWYxVDlHZURqZkJaeERwM2ktZ1VGX3RhZUlGcGZyZXJBSmFFcFlPalhCSEpTXzJ0Yl9VaWQzTWVBb1M1TTB6QklOLTVYQS1lMUItbzdSNlFaV3d4d3hVQ0hWV0RvaEphb2RkWEVRVFNDbE9vemJCZUF1OHk3VHhjTUZYa2Q0Ni1oMWlCeGJSTnJrSXluZFotMU9Obm9KZ1V4UlJIaTZobWNWUFhXNFMwM3FlOW5pRnA2clN6R9IB2gFBVV95cUxON2tqVFJoREUyZDl1ejFRN0dJdWNmOGdVei1tSUo3cEpSN0FnODMybHNGSWtqUnljSVNFNkFxTkFiRzdIWUpwWjcwRXFkMzN1ZGZ0bVVaYS1NVWpldldDRDdNZUZxaFZ6V09HcEQ5TVNUVGd5bEdCVlg2Q1lOOVdnNVpvN0R0UUlLbkZHRGNXVHZYN3lGYzdROGZ3aThiQW0wa19aQUNiYUx1NUExMGl5b1Q5Sjg3U0dTdXZ0UlF5Sk9qOFFDSUdZT2VGbTd0SUNMSGtibWJlbzZzZw?oc=5",
-   "pub": "2026-12-12 00:44",
-   "more": 2
-  },
-  {
-   "title": "Polish biogas producer PGB upgrading to biomethane",
-   "source": "Renewables Now",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmdBU2JBbDFENUxsczlDUVExNHJ5LWRnRjhhYjcwZjdnNnpYdklWUDNMYXpmLUU2YlNJaTBhdnFGUTZucVJ4YWNvTEd5R1BqclpmdjdHR09qQmlXSWFoWFNoOTQ4dTJSaHdLOVdzbno1NmhDaVF3eDF3Q2s3djlkckJnOURwa0VZMU5LWHhaUlh4My1r?oc=5",
-   "pub": "2026-12-12 00:12",
-   "more": 0
-  },
-  {
-   "title": "The EBA’s 2026 Statistical Report on Europe’s biogases sector",
-   "source": "Engineer Live",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25Ud0lLbmE5SERGenU2VlpNWkpGS09QX2RiWTBiM3I5SjJXTU9KbDBnNjd0aDhiQjlkQ3lvYzJOcUZabmRTSkFIRmNJa04wNmxwMnpkUVFNRTFHc01hX19mOGdDY2VfaS1Wa19QQjcwZGRjSzJrR1FDbGk3d09Kd1ZkT055WDhfcG0wZERB?oc=5",
-   "pub": "2026-12-11 20:30",
-   "more": 3
-  },
-  {
-   "title": "France opens 640GWh biomethane tender with 15-year contracts",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX3NZcjlvS0VPVVpFUkhrdTl6VWtidHVMZFF6b29haEljSHp3RUk4bFF4Zmp4c0FwSGgtdmEya00wa2w4b0tvWFFUQ3l5cmdNNWs2VGRXWXBRejRobGhla2xhWHI3YWFqMmI2QTlDM09ZYW1lTFFtVGVaTndFUWUySUN6Z096YlpWcEdTVUJraFgzNjJiWFZVX0x1THRQQQ?oc=5",
-   "pub": "2026-12-11 19:02",
-   "more": 0
-  },
-  {
-   "title": "Miranda House installs biogas plant to convert 60 kg of daily kitchen waste into fuel",
-   "source": "BioEnergy Times",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1hSVDV0bktzR3lRRkZYWEdJQng4cWF1bm5xdVE1YW9xQ0FhQ1hweDd1WWpIa2I2Mnk1YXlSODBUQlZTSTFsSHV6Y0lsbmk4LWplMlhFWUxSdzVjWDc1bGtTbko3WnNFUFhxczdoTE1ZakZlNmJpbmVJRlVScjFYcDdpbWpaUmtvMlZzNkt5bVpNSGl3WWUzaGJaLVpERzRWRTVTQ21iM2tGTndqdjN2NWhTOA?oc=5",
-   "pub": "2026-12-11 16:46",
-   "more": 2
-  },
-  {
-   "title": "Batam MBG Waste Challenge: Food Scraps Could Become Biogas but SPPGs Have Yet to Use Them",
-   "source": "Batam News Asia",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVXIxTmc2NjlqaGhGZTdSZlFLc1VHSWNadmtoOEJraVpGLVlzN1dVTTZWc0N2NmE3RkJzLV9vUG9UWERVSjBvSEg5T2NRY2NBazhKWWhiTklYMzRSaE5IcVhNQm1QTTRYclc5LXRaTkNVNFJOSkZ0SDEyLXRaazZvU0EtWjZ1MWlfLXhPLTJnQVBoUkU0T3I1cUdvY05QdnVnell5OHVaNTFQNlp2UEdmRlM2aFRpdXR2MUx3dVNuZjhacHFa?oc=5",
-   "pub": "2026-12-11 14:00",
-   "more": 1
-  },
-  {
-   "title": "Vivakor Advances its Plans for Renewable Natural Gas and Clean Hydrogen Project at Major Texas Airport",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQUZ4OTl0RHJwRDdqd1hOTnlsaDVncmVHV3duNG1yNVB4cExKSnJHb2RXV3VnVDh2WWpyeEJDX3J0VEVpQlc3dzJlYWFWRXI3alphcm04Ni1vRk9SWXpBcTBjTW1fcnY4Y01ObUJJallPSjFIUTdKU25lenR6cHFTa21LcUpwMUNUTTBZakV3MVFnUnl2eWJYcXRWR3VOUlQ1YXdEUDg3VFBpLXpybG5uTTZiOFRHZHJZdDRN?oc=5",
-   "pub": "2026-12-11 12:18",
-   "more": 1
+   "title": "Praj Industries and UPHEMA Collaborate for Compressed Biogas Facilities Projects",
+   "source": "Chemical Industry Digest",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdFlRSE0wMXpVamI1TTFlSXdYMzNTd0F5SXFzQXJ6OGRfTE5vVGZrTjVKMF9VZlNMRkFaNTgtSnkxcGNwRXlVNWdqTElzQmpqbmpqTF9vZm1uUGoyeTZtcW5ha3BTOE5jRHJoMzJ4aHZjUFFicEtQazVpa0FkU3dYZ2FfUGV6MWh6QVpySDNFVF9CWUE3bDZOMlhJM2MzQkhsbFl3T1pnQUQ3dw?oc=5",
+   "pub": "2026-12-12 14:52",
+   "more": 6
   }
  ]
 }
