@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 05:47",
+ "updated": "2026-12-15 15:48",
  "laws": {
   "자원의 절약과 재활용촉진에 관한 법률": {
    "name": "자원의 절약과 재활용촉진에 관한 법률",
@@ -169,6 +169,13 @@
  },
  "posts": [
   {
+   "key": "10557:1915810",
+   "board": "행정예고",
+   "title": "제1차 순환경제기본계획 전략환경영향평가서 행정예고",
+   "date": "2026-12-15",
+   "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10557&orgCd=&boardId=1915810&boardMasterId=827&boardCategoryId=&decorator="
+  },
+  {
    "key": "10598:1914810",
    "board": "보도자료",
    "title": "무채굴·순환으로 새로운 녹색문명 설계, 대한민국 ‘순환경제’ 10년 대계(大計) 가동",
@@ -226,6 +233,12 @@
   }
  ],
  "events": [
+  {
+   "date": "2026-12-15",
+   "type": "행정예고",
+   "title": "제1차 순환경제기본계획 전략환경영향평가서 행정예고",
+   "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10557&orgCd=&boardId=1915810&boardMasterId=827&boardCategoryId=&decorator="
+  },
   {
    "date": "2026-12-10",
    "type": "법령·고시",
@@ -291,6 +304,7 @@
   "10557:1906270",
   "10557:1910140",
   "10557:1910450",
+  "10557:1915810",
   "10598:1914810",
   "68:89024",
   "71:1941",

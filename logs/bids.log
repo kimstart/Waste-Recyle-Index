@@ -1,9 +1,8 @@
 >> [수의견적 API] 공고 1000건, 결과 954건 → 플라스틱 매각 272건
-   [재시도 1/3] RemoteDisconnected: Remote end closed connection without response
-   [재시도 1/3] RemoteDisconnected: Remote end closed connection without response
-   [재시도 1/3] URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>
+   [재시도 1/3] URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>
 >> [순환자원 API] 공고 4000건, 결과 3000건 → 매각 공고 3994건
 >> [순환자원] 목록에서 매각 공고 4000건
->> [순환자원] 플라스틱 매각 1903건 (상세 새로 읽음 13건)
+>> [순환자원] 플라스틱 매각 1909건 (상세 새로 읽음 6건)
+   [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
 >> [나라장터] 플라스틱 매각 공고 0건 (낙찰 0건)
->> 저장: 전체 2178건 (중점 17 · 수도권 492)
+>> 저장: 전체 2184건 (중점 17 · 수도권 494)
