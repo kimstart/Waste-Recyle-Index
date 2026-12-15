@@ -1,104 +1,107 @@
 >> [plastic] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '폐플라스틱' 1건
-   [국내] '재생원료 플라스틱' 1건
-   [국내] '재생플라스틱' 실패: HTTPError
-   [국내] '플라스틱 재활용' 3건
-   [국내] '페트 재활용' 4건
+   [국내] '폐플라스틱' 7건
+   [국내] '재생원료 플라스틱' 6건
+   [국내] '재생플라스틱' 9건
+   [국내] '플라스틱 재활용' 8건
+   [국내] '페트 재활용' 6건
    [국내] '열분해유' 0건
-   [국내] '화학적 재활용' 5건
-   [국내] '폐비닐' 25건
+   [국내] '화학적 재활용' 4건
+   [국내] '폐비닐' 18건
    [국내] '재생원료 사용 의무' 2건
-   [국내] '플라스틱 협약' 0건
-   [국내] '순환경제 플라스틱' 3건
-   [국내] '재활용 선별장' 1건
-   [국내] 반복 소재어: ['속초']
-   [해외] 'rPET' 5건
-   [해외] '"recycled PET"' 8건
-   [해외] '"chemical recycling"' 10건
-   [해외] '"plastic pyrolysis"' 5건
+   [국내] '플라스틱 협약' 1건
+   [국내] '순환경제 플라스틱' 8건
+   [국내] '재활용 선별장' 3건
+   [국내] 반복 소재어: ['자원']
+   [해외] 'rPET' 4건
+   [해외] '"recycled PET"' 9건
+   [해외] '"chemical recycling"' 실패: HTTPError
+   [해외] '"plastic pyrolysis"' 4건
    [해외] '"recycled content" plastic' 14건
-   [해외] '"plastics treaty"' 6건
-   [해외] '"recycled polypropylene"' 4건
-   [해외] '"plastic recycling"' 14건
+   [해외] '"plastics treaty"' 3건
+   [해외] '"recycled polypropylene"' 5건
+   [해외] '"plastic recycling"' 17건
    [해외] 'PPWR recycled' 10건
    [해외] '"recycled plastic" prices' 9건
-   [해외 전문지] plasticsnews.com 27건
-   [해외 전문지] plasticstoday.com 42건
-   [해외 전문지] packaginginsights.com 8건
-   [해외 전문지] resource-recycling.com 10건
-   [해외 전문지] recyclingtoday.com 16건
+   [해외 전문지] plasticsnews.com 23건
+   [해외 전문지] plasticstoday.com 20건
+   [해외 전문지] packaginginsights.com 7건
+   [해외 전문지] resource-recycling.com 12건
+   [해외 전문지] recyclingtoday.com 15건
    [해외 전문지] recyclinginternational.com 5건
    [해외 전문지] sustainableplastics.com 0건
-   [해외 전문지] euwid-recycling.com 7건
-   [해외 전문지] packagingeurope.com 12건
-   [해외 전문지] packaging-gateway.com 15건
-   [해외 전문지] letsrecycle.com 7건
-   [해외 전문지] icis.com 15건
-   [해외 RSS] Recycling Today 4건
-   [해외] 전문지 외 제외: ANI News, BigMint, Cision News, EventFAQs, FreshPlaza, Manufacturing Today India, Packaging News, Phys.org, TRIPURA STAR NEWS
->> [plastic] 국내 45건 → 12건, 해외 253건 → 4건
+   [해외 전문지] euwid-recycling.com 6건
+   [해외 전문지] packagingeurope.com 10건
+   [해외 전문지] packaging-gateway.com 17건
+   [해외 전문지] letsrecycle.com 8건
+   [해외 전문지] icis.com 14건
+   [해외 RSS] Recycling Today 3건
+   [해외] 전문지 외 제외: ANI News, Agence Europe, Cision News, EventFAQs, FreshPlaza, Manufacturing Today India, PULPAPERnews.com, Packaging News, Phys.org, TRIPURA STAR NEWS, environment.ec.europa.eu
+>> [plastic] 국내 72건 → 12건, 해외 215건 → 7건
+   - [뉴스후플러스] [기자수첩] 버리는 시대에서 다시 쓰는 시대로…순환경제가 바꾸는 일상
+   - [인천매거진] 버려진 페트병의 반전...새 플라스틱 원료에 ‘청정수소’까지 동시에 뽑아낸다
+   - [경북일보] 수확 끝난 경북 농촌, 폐비닐·농약 빈 용기 모아도 처리 막막
+   - [IndexBox] 브랜드 수요와 규제 강화에 힘입어 식품 접촉용 재생 플라스틱 오염 제거 시장, 2035년까지 성장 - 뉴스 및 통계
+   - [임팩트온] 獨 코베스트로, EU 폐차규제 대응…中 재활용기업 투자로 재생원료 공급망 확보
+   - [뉴스1] AI 기후지도부터 플라스틱 재활용까지…학생 주도 환경교육
+   - [환경미디어] [이슈]폐플라스틱이 다시 제조업 원료가 되는 조건
    - [베리타스알파] 한국공학대 김민준 팀 '2026 시흥실록지리지' 대상..'폐비닐 보도블록으로 은행천/신천 산책로 정비'
-   - [환경일보] 재활용만으론 한계··· 포장 설계부터 바꿔야
-   - [비건뉴스] 폐차 배터리 산으로 플라스틱서 수소 생산
-   - [임팩트온] EU 섬유 에코디자인 규제 구체화…의류 재활용성 점수 공개·재생원료 배치별 검증 제안
+   - [동아일보] 종량제봉투 속 폐비닐 850t 분리해 재활용
    - [뉴스핌] 마스턴운용, 페트병 뚜껑 1만개 모아 재활용…자원순환 실천
    - [세정포커스] 양사면 새마을지도자협의회, 농촌 환경 지키는 폐비닐 수거 활동 펼쳐
-   - [지데일리] 버리긴 아깝고 태우긴 더 아깝다… 폐비닐의 화려한 변신 > 뉴스
-   - [웹이코노미] 쓰레기에서 자원으로… 속초시, 버려지던 폐비닐 850톤 되살렸다
-   - [연합뉴스] 속초시, 소각·매립하던 폐비닐 자원화…선별시설 도입 성과
-   - [한국인터넷뉴스] 청주시, ‘폐비닐 없는 농촌’ 시동…생분해성 피복 필름 지원 확대
-   - [비건뉴스] 일본, 플라스틱 대체재·폐유 재활용 실증 4차 공모
-   - [IndexBox] 플라스틱 레토르트 캔 시장 2035년 전망: 간편식과 반려동물 사료 포장이 수요 견인 - 뉴스 및 통계
+   - [전국매일신문] 속초시, 생활폐기물 속 폐비닐 850톤 자원화
+   - [Plastics News] Circular Economy Act brings EPR reform to PPWR, ELVR
+   - [Resource Recycling] $26M Charlotte MRF retrofit expands PET recovery
+   - [Packaging Insights] Shipping air: rising costs and PPWR squeeze oversized e-commerce packaging
    - [Packaging Gateway] What happens to recycled plastic quality over time?
    - [Packaging Europe] Researchers convert seaweed waste into bioplastic packaging films
    - [Recycling Today] Covestro invests in Chinese plastics recycler Ausell
    - [Packaging Insights] Sealpac targets PPWR compliance with flexible packaging machinery at Anuga FoodTec 2027
-   [요약] 실패 HTTPError: 청주시, ‘폐비닐 없는 농촌’ 시동…생분해성 피복 필름 지원 확대
-   [요약] 실패 HTTPError: 플라스틱 레토르트 캔 시장 2035년 전망: 간편식과 반려동물 사료 포장
-   [요약] 10/12건
->> data/news_plastic.json, history/news_plastic_20261215.json 저장
+   [요약] 실패 HTTPError: AI 기후지도부터 플라스틱 재활용까지…학생 주도 환경교육
+   [요약] 9/12건
+>> data/news_plastic.json, history/news_plastic_20261216.json 저장
 >> [biogas] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '바이오가스' 1건
+   [국내] '바이오가스' 5건
    [국내] '바이오메탄' 1건
    [국내] '바이오가스 생산목표제' 0건
    [국내] '유기성폐자원' 1건
-   [국내] '음식물류폐기물 바이오가스' 1건
-   [국내] '가축분뇨 바이오가스' 1건
+   [국내] '음식물류폐기물 바이오가스' 0건
+   [국내] '가축분뇨 바이오가스' 0건
    [국내] '혐기성소화' 0건
    [국내] '하수슬러지 바이오가스' 0건
-   [국내] '바이오가스화시설' 0건
+   [국내] '바이오가스화시설' 3건
    [국내] '음식물쓰레기 처리' 0건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 36건
-   [해외] 'biogas' 47건
-   [해외] '"renewable natural gas"' 15건
-   [해외] '"anaerobic digestion"' 9건
-   [해외] 'biomethane price' 12건
-   [해외] '"guarantees of origin" biomethane' 0건
-   [해외] 'biomethane grid injection' 0건
-   [해외] 'RNG landfill gas' 6건
-   [해외 전문지] bioenergy-news.com 4건
-   [해외 전문지] gasworld.com 19건
+   [해외] 'biomethane' 31건
+   [해외] 'biogas' 53건
+   [해외] '"renewable natural gas"' 실패: HTTPError
+   [해외] '"anaerobic digestion"' 10건
+   [해외] 'biomethane price' 10건
+   [해외] '"guarantees of origin" biomethane' 실패: HTTPError
+   [해외] 'biomethane grid injection' 4건
+   [해외] 'RNG landfill gas' 9건
+   [해외 전문지] bioenergy-news.com 6건
+   [해외 전문지] gasworld.com 20건
    [해외 전문지] endswasteandbioenergy.com 1건
-   [해외 전문지] argusmedia.com 5건
-   [해외 전문지] qcintel.com 27건
-   [해외 전문지] biomassmagazine.com 22건
+   [해외 전문지] argusmedia.com 4건
+   [해외 전문지] qcintel.com 4건
+   [해외 전문지] biomassmagazine.com 실패: HTTPError
    [해외 전문지] europeanbiogas.eu 1건
    [해외 전문지] biogasworld.com 0건
-   [해외 전문지] montelnews.com 2건
+   [해외 전문지] montelnews.com 3건
    [해외 전문지] wastedive.com 5건
->> [biogas] 국내 5건 → 2건, 해외 211건 → 10건
+>> [biogas] 국내 10건 → 3건, 해외 161건 → 10건
+   - [에너지신문] 100kW급 건식 바이오가스 실증 플랜트 준공
+   - [전라일보] 완주 소양면 주민들 “통합바이오가스화시설 입지 선정 원천무효”
    - [IndexBox] DNV, Heygaz 바이오메탄 금융 자문
-   - [전국매일신문] 이홍근 경기도의원, 바이오가스 활성화 조례 상임위 통과
-   - [ESG News] Bundestag Committee Keeps 20-Year Rooftop Solar Payments in EEG 2027 Reform, Lifts Biogas Tenders to 7 GW
+   - [Bioenergy Insight Magazine] EnviTec converts Brittany biogas plant to biomethane grid injection
+   - [Bioenergy Insight Magazine] Canada awards C$89m to Ontario anaerobic digestion and RNG projects
    - [ESG News] Waga Energy to Turn Georgia Landfill Gas Into 60 GWh of RNG a Year in First State Project
-   - [Biomass Magazine] Hydron Energy advances low-cost RNG production with ambient pressure single-stage nitrogen and CO2 separation
    - [European Biogas Association] Industry calls for an EU-wide renewable gas quota in the post-2030 framework
    - [Renewable Energy Magazine] Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility
-   - [BioEnergy Times] Organic Recycling Systems begins execution of two BPCL biogas projects, targets 24.6 TPD capacity
+   - [All about feed] Europe's biofuel and biogas policies put pressure on animal feed supplies
+   - [Howl.Link] Organic Recycling Systems Advances BPCL Biogas Projects and Raises ₹27.74 Crore at Its Subsidiary | EquityBulls
    - [Argus Media] Dutch senate approves renewable gas blending obligation
-   - [LoveBelfast] Andriy Dorofeyev: How Gas Mixers Keep Calorific Value Stable for Biomethane and SNG
+   - [Daily Observer] Govt promotes biogas to ease energy crisis
    - [Bioenergy Insight Magazine] CPM | Crown 2026 - Biogas Conference
-   - [Chemical Industry Digest] Praj Industries and UPHEMA Collaborate for Compressed Biogas Facilities Projects
-   [요약] 1/2건
->> data/news_biogas.json, history/news_biogas_20261215.json 저장
+   [요약] 2/3건
+>> data/news_biogas.json, history/news_biogas_20261216.json 저장
