@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-16 00:40",
+ "updated": "2026-12-16 07:01",
  "items": {
   "rec": {
    "name": "REC 현물",
    "item": "육지 평균가",
    "unit": "원/REC",
-   "date": "2026-12-10",
-   "value": 69497.0,
-   "prev_date": "2026-12-08",
-   "prev_value": 69564.0,
+   "date": "2026-12-15",
+   "value": 69326.0,
+   "prev_date": "2026-12-10",
+   "prev_value": 69497.0,
    "src": "전력거래소"
   },
   "ttf": {
@@ -16,7 +16,7 @@
    "item": "근월물",
    "unit": "€/MWh",
    "date": "2026-12-15",
-   "value": 71.5,
+   "value": 71.03,
    "prev_date": "2026-12-14",
    "prev_value": 70.39,
    "src": "Yahoo Finance (ICE Endex)",
@@ -41,9 +41,9 @@
     78.1,
     74.7,
     70.4,
-    71.5
+    71.0
    ],
-   "krw_m3": 1216.9,
+   "krw_m3": 1208.9,
    "fx_used": 1439.89,
    "heat_used": 42.551
   },
@@ -185,7 +185,7 @@
    "item": "실물 EUA ETC",
    "unit": "€/톤",
    "date": "2026-12-15",
-   "value": 77.41,
+   "value": 77.07,
    "prev_date": "2026-12-14",
    "prev_value": 76.38,
    "src": "Yahoo Finance (SparkChange Physical Carbon EUA ETC, LSE)",
@@ -211,9 +211,9 @@
     78.25,
     78.32,
     76.38,
-    77.41
+    77.07
    ],
-   "krw_t": 111462
+   "krw_t": 110972
   }
  },
  "extra": {
