@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 18:53",
+ "updated": "2026-12-17 02:25",
  "domestic": [
   {
    "title": "[공사 Pick] 한국전력·도로공사·LH, 바이오가스 실증·청년창업 오디션·도심복합사업",
@@ -14,7 +14,7 @@
    "source": "포쓰저널",
    "link": "https://www.4th.kr/news/articleView.html?idxno=2124285",
    "pub": "2026-12-16 12:33",
-   "more": 0,
+   "more": 1,
    "summary": "이커머스 시장 성장으로 배송 물량이 늘면서 거점 현장에서 나오는 쓰레기를 데이터로 추적하는 움직임이 빨라지고 있다. 업계는 단순 위탁 처분에서 벗어나 처분 대상 먹거리까지 재생에너지 원료로 되살리고 있다. 16일 쿠팡풀필먼트서비스(CFS)에 따르면 회사는 서울 송파 오피스에서 폐기물 관리 기업 리코(RECO)와 친환경 자원순환 업무협약(MOU)을 맺었다."
   },
   {
@@ -22,7 +22,7 @@
    "source": "워크투데이",
    "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93868",
    "pub": "2026-12-16 09:05",
-   "more": 1,
+   "more": 0,
    "summary": "나주에 100kW급 플랜트 구축…농·임업 부산물로 바이오가스 생산 한국전력은 지난 15일 전남 나주 신사업기술연구소에서 기후테크 기업 그리네플, 롯데건설과 공동으로 조성한 100kW급 건식 혐기소화 바이오가스 실증 플랜트 준공식을 개최했다고 16일 밝혔다. 특히 기존 바이오가스 생산 방식과 비교해 가스 생산량을 3~4배 높일 수 있다는 점이 특징이다."
   },
   {
@@ -30,24 +30,32 @@
    "source": "전기신문",
    "link": "https://www.electimes.com/news/articleView.html?idxno=376121",
    "pub": "2026-12-16 08:53",
-   "more": 23,
+   "more": 27,
    "summary": "재생에너지 간헐성 보완 기대…분산에너지·해외사업 연계 추진키로 이날 행사에는 김동철 한전 사장을 비롯해 기후에너지환경부, 지방자치단체, 학계, 산업계 및 투자기관 관계자 50여명이 참석했다. 이번에 준공한 100kW급 실증 플랜트는 그동안 버려지거나 소각됐던 농·임업 부산물을 바이오가스로 전환해 에너지원으로 활용하는 설비다."
   },
   {
-   "title": "완주 소양면 주민들 “통합바이오가스화시설 입지 선정 원천무효”",
-   "source": "전라일보",
-   "link": "http://www.jeollailbo.com/news/articleView.html?idxno=819838",
-   "pub": "2026-12-15 13:39",
-   "more": 4,
-   "summary": "완주군 소양면 주민들이 황운리 일원에 추진 중인 통합바이오가스화시설 입지 선정에 반발하며 사업 입지 재선정을 촉구하고 나섰다. 소양바이오가스사업 입지선정 반대대책위원회는 15일 오전 10시 완주군청 브리핑룸에서 기자회견을 열고 입지 선정 과정의 절차적 문제를 지적하며 입지 선정 원천무효를 주장했다. 한편 이번 기자회견에서 제기된 주장에 대한 완주군과 군의회의 공식 입장은 확인되지 않았다."
+   "title": "소양면 바이오가스화시설 사회적 합의 관건",
+   "source": "전북중앙",
+   "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060167",
+   "pub": "2026-12-15 16:38",
+   "more": 0,
+   "summary": "완주군이 추진하는 소양면 통합바이오가스화시설 조성사업이 4개 마을의 공모신청을 통해 11월 13일 용연마을로 최종 선정 되었으나 입지선정의 적정성과 주민 수용성 문제를 둘러싸고 지역사회 갈등으로 확산되고 있다. 대책위는 선정된 용연마을의 주민동의율이 56세대 중 43세대인 76.8%로 산정됐으나 실제 전체 세대수인 72세대를 기준으로 하면 59.7%에 불과해 공모 신청 요건인 70%에 미달한다고 주장했다."
+  },
+  {
+   "title": "완주 소양 바이오가스화 사업 주민 반발 확산…“입지 선정 원천 무효”",
+   "source": "전주일보",
+   "link": "https://www.jjilbo.co.kr/news/articleView.html?idxno=404513",
+   "pub": "2026-12-15 16:13",
+   "more": 1,
+   "summary": "-반대대책위, 완주군청서 기자회견 열고 사업 전면 재검토 촉구 -“주민 동의 절차 정당성 없어…입지선정위원회 새롭게 구성해야” 특히 “2023년 사업 공모 당시 완주군과 완주군의회가 사업을 추진하면서 소양면 중심지역인 황운리 용연마을을 입지로 선정하고, 용현마을에만 170여억 원의 발전기금과 시설지원금 등을 지원하기로 한 것은 납득하기 어렵다”며 사업 추진 과정에 문제를 제기했다."
   }
  ],
  "overseas": [
   {
-   "title": "Honeywell Introduces Low-Carbon Biogas Upgrading Adsorbents",
-   "source": "TimesTech",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ0QyWVlnemRkbUtqWl80UFhMUG16S2w2TEttOWJ1enZVc1dCWVozbnJqZjNRbTFvUUoyMmpUMzlLbVFyRXhzV19VVlVxMWJSbmNkcWs1Y1FQVDFfZmFqbUFsUHNVRmIzUTdCSVoyczFGV0E0X0NPZG5TU3Q5RUI5aV90SGRQQWo1?oc=5",
-   "pub": "2026-12-16 15:55",
+   "title": "Govt Approves Rs 993 Crore Capital Assistance for 59 Biogas Projects",
+   "source": "Asianet Newsable",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR01aSEFsWGlZVl9pSlJIaElTQ2J1NUlRZmF5eWtPUTk0TEcwbXQwLWJSMm5sX1h6RmtHWVdIWGR6MDdCVGNSRW1ibUFScEhyV1ZLTDJ0T1ExakhMSDJIRFd3TzFoOXQxWVhqWGlDcGdtejNORVNTZFpNM0VWVHpRUEhOR1NkUHlRWVZYSkVVbXNaM0lfRVA1aHkza2U5cF95SHMzbklkc25CZnV5M1dBTkdOcXl6Q2RGNlk5b0l3VGoxOEpDandOdGdn0gHPAUFVX3lxTFBYbHFFSEs3M0VTQ25FbjZ6b0tLTDJlNHk2cGZzOVFjODJYeXBOZjVoRHhQald5ZnFuRmVtay0zMHJMOUZHalJYRjRGYmdyLVUxTDVvbkY5bnp6TGJiQ25oLXBOeUt4emJ1S0w3S1VXdWd6aDlVLVJmUWFDVTVqMWE5d3hNU3hsRmtCTWpKNVlNWExZRnE5RUJ2ZFhJTGVMc2pGMTBfS09OMW1ISzBaeDRLQ0tObG1RSTY0OVNoU2RzVFg3YlFKcW1oSUgxNUhGNA?oc=5",
+   "pub": "2026-12-16 19:00",
    "more": 2
   },
   {
@@ -58,11 +66,11 @@
    "more": 0
   },
   {
-   "title": "RNG producers see $24 million in annualized earning gains with LoCI Controls",
-   "source": "Biomass Magazine",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVzBnOFhsOEV4cDhNTEUwaVUxcERoMlRWWEdUTS1PdXNlaUJsMDNRZnZ6U245Wmk5ejJ3Y2VfQXdzTnhDVF9ib20wYVJVS2xWZ1ZCWjhEclQ3WWYzRjR6b05SV0xlRVUtbW5VQy1CVW5nZVBvSE1BbHNsbE0wTVRmVkViUlVFaWQ5YWxiTXE5T19PWmZtbklWekJPcXV2QVBqeHk2NG5fLVVzaXF4VTY1TnZR?oc=5",
-   "pub": "2026-12-16 03:17",
-   "more": 0
+   "title": "KEPCO Opens Korea's First Agricultural Waste-to-Biogas Plant",
+   "source": "CEO Insights Asia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY2p5WnNRZTJxZFVVUHI1VmRfdlllZVJZVVB5YjR6UlBwekRaS3pEcE5jbXEyS1VLTEplY2hoZUdsM2dKRFE4VXA3YjNCTTd0YzRQZXlqbHJONk1YSkw2dGllODZwTnB5ME83ZnFwdHdQdU9TRlJhbVVjQ0pvV0pwMU9OV0tEZXpYZWNGR1hvR2RncHBJZzBxQ0VmU3c0bUNHdjBWU2J4YjZnTVNEZmNjMA?oc=5",
+   "pub": "2026-12-16 07:47",
+   "more": 2
   },
   {
    "title": "Canada awards C$89m to Ontario anaerobic digestion and RNG projects",
@@ -76,7 +84,7 @@
    "source": "Mumbai Mirror",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTjZvMWMyd0RvaXdIZTdDMG5ROFVJY1VsYUZfbGhOWWVwS3ZLTlc1aDBqT25uOXlESnhyQTRRdlQ2OW5ud2dVb19uZk9BUFFnc0h3SlRsMk5xdVJkblBZVlNRNnlteDVLOENQV28wYnZBTjIwR18wbVVrM0FVWmlodnA5ZmZldw?oc=5",
    "pub": "2026-12-15 07:35",
-   "more": 3
+   "more": 4
   },
   {
    "title": "Polish biogas firm starts building its first biomethane plant",
@@ -90,28 +98,28 @@
    "source": "European Biogas Association",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWN6NjUzWHdvY05fbDJlZGRLU2lRYjBBNTVaakxBN0MxRzRVTTIyMDhtc3kzODJNXzk0RmQzajFfWnJfelpENlJLcF8yM3MwWlRqSi05a08tZmlndmlhek5Ed054LV9UZ28taEpUNVIyc0ZudmJ5MEFqaUVwQVo2QlNlVEpKVDNrWVlMM2p3UTdEVTl5UVlyY2h1OUhxZG9TckVEb3liTGU5ODZoa2lhUVdB?oc=5",
    "pub": "2026-12-15 02:07",
-   "more": 1
+   "more": 2
   },
   {
    "title": "EREF report evaluates PFAS concentrations from landfill gas",
    "source": "Waste Today -",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGtFQV82MG9JMFpLbG9zdEMyT205X0c1TDF3Uk5zbW1kVGhKamR5MURfLWlSc3F3SnJCc1FYZXhvcDdkWkxIbnRBMHZpbGFPNUhrdnIzWk9JLUdRdXFCbUFwZjBubVVyNFU2d2pNS19qVjN1T2g1ZXBUOXd6cFlRMEVRS0xVSzR1NXpOLUJxMm1qLURQdF80X204X2U4Q3lTNlE?oc=5",
    "pub": "2026-12-15 01:08",
-   "more": 3
+   "more": 5
   },
   {
    "title": "Dutch senate approves renewable gas blending obligation",
    "source": "Argus Media",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYnY3cFZFeWx0SnIyc3lMRmlOd2FoRnB6Vi03Y1V2U3BESWFoZ0s5eDh5ZkNPWTJVMGkzSFh3Qk9fczRxQXBDTm9kOTFUbFBVWmdnMHZ2ZUZNdkFDMnppU0t0LVZ1eTI3Rk5BSjVaeGxiREFtRFJmNGlQSzdfOWszal8wc1hJQzRBVEZ1MjBKSWlJSzMzNVZ0aXdGdUR3cEdtTUw0cXY0WTlGeXFBdDVKRlJyRmh4RVpYUEZUR01HeG9ZN25SZkVRNzlB?oc=5",
    "pub": "2026-12-14 05:27",
-   "more": 4
+   "more": 5
   },
   {
    "title": "$30 million biogas project planned to boost clean energy in five Sindh cities",
    "source": "greenpost.com.pk",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGRwWUJoSlhFdXFMRExlWG1HSEdUN0hlenc0YWVicndCTG0wVzllYUUyNW85WWZ3RDNhYmptRVFpT00xRWNWMjJqbUVDOFJYV1JtVW9lbG9VUkNpTXFvTklCdHZteFd5R3ZacExGMkZUN3RBOFlNeHkzLUNLTFlpRmlBSlJLaVlaaHNpZnNGNGN5MDYydTFrRUhYcGJvcGkyT1U0bHNFeFFXZw?oc=5",
    "pub": "2026-12-14 04:26",
-   "more": 6
+   "more": 7
   }
  ]
 }
