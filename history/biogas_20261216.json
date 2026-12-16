@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 18:37",
+ "updated": "2026-12-16 20:55",
  "items": {
   "rec": {
    "name": "REC 현물",
@@ -15,10 +15,10 @@
    "name": "TTF 천연가스",
    "item": "근월물",
    "unit": "€/MWh",
-   "date": "2026-12-15",
-   "value": 71.68,
-   "prev_date": "2026-12-14",
-   "prev_value": 70.39,
+   "date": "2026-12-16",
+   "value": 67.85,
+   "prev_date": "2026-12-15",
+   "prev_value": 71.68,
    "src": "Yahoo Finance (ICE Endex)",
    "spark": [
     84.7,
@@ -41,9 +41,10 @@
     78.1,
     74.7,
     70.4,
-    71.7
+    71.7,
+    67.8
    ],
-   "krw_m3": 1219.9,
+   "krw_m3": 1154.7,
    "fx_used": 1439.89,
    "heat_used": 42.551
   },
