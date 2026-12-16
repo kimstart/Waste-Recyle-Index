@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 20:55",
+ "updated": "2026-12-16 22:42",
  "items": {
   "rec": {
    "name": "REC 현물",
@@ -16,7 +16,7 @@
    "item": "근월물",
    "unit": "€/MWh",
    "date": "2026-12-16",
-   "value": 67.85,
+   "value": 67.59,
    "prev_date": "2026-12-15",
    "prev_value": 71.68,
    "src": "Yahoo Finance (ICE Endex)",
@@ -42,9 +42,9 @@
     74.7,
     70.4,
     71.7,
-    67.8
+    67.6
    ],
-   "krw_m3": 1154.7,
+   "krw_m3": 1150.3,
    "fx_used": 1439.89,
    "heat_used": 42.551
   },
