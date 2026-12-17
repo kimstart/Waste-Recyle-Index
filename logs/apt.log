@@ -1,1 +1,24 @@
->> 오늘 이미 확인함(2026-12-16 13:21) → 하루 한 번만 조회
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT 결과공개] 2026-11-02~2026-12-17: 175건 확인
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT 입찰공고] 진행 공고 확인 38건
+>> [세대수] 응답 항목: ['bjdCode', 'codeAptNm', 'codeHallNm', 'codeHeatNm', 'codeMgrNm', 'codeSaleNm', 'doroJuso', 'hoCnt', 'kaptAcompany', 'kaptAddr', 'kaptBaseFloor', 'kaptBcompany', 'kaptCode', 'kaptDongCnt', 'kaptFax', 'kaptMarea', 'kaptMparea135', 'kaptMparea136', 'kaptMparea60', 'kaptMparea85', 'kaptName', 'kaptTarea', 'kaptTel', 'kaptTopFloor', 'kaptUrl', 'kaptUsedate', 'kaptdEcntp', 'kaptdaCnt', 'ktownFlrNo', 'privArea', 'zipcode']
+>> [세대수] 새로 조회 1건, 누적 776개 단지
+>> 저장: 1669건 · 상태 {'신규공고': 19, '재공고': 7, '취소': 406, '낙찰': 755, '유찰': 451, '입찰마감': 10, '낙찰무효': 21} · 시스템 {'K-APT': 1127, 'KG2B전자입찰': 485, '아파트장터 A2P': 46, '한국환경공단': 7, '아파트비드포유': 4} · 상세 1건 읽음 · 1년 채우기 완료
+   2026-12-09 부천시   | K-APT | 부천 옥길센트럴힐아파트 | 재활용분리수거업체 선정 | 낙찰 14,461,920
+   2026-12-09 화성시   | K-APT | 화성비봉 A-4BL | 재활용품 수거용역업체선정(재굥고) | 낙찰 2,791,680
+   2026-12-08 양주시   | KG2B전자입찰 | LH양주옥정3 | 재활용품 수거업체 사업자 선정 입찰재공고 | 낙찰 12,636,000
+   2026-12-08 시흥시   | K-APT | 네이처뷰아파트 | 재활용품 수거업체 선정 입찰공고 | 낙찰 11,085,600
+   2026-12-07 서울    | K-APT | 은평뉴타운상림마을7단지 | 재활용품 수거 용역업체 선정 | 낙찰 7,620,480
+   2026-12-04 화성시   | 아파트장터 A2 | 동탄2LH행복주택35단지 | [동탄2LH행복주택35단지]재활용품 수거업체 선정 입찰 | 낙찰 28,015,200
+   2026-12-04 부천시   | K-APT | 부천춘의(공단) | 부천춘의단지 재활용품(폐의류 제외) 수거사업자 선정 입 | 낙찰 3,045,120
+   2026-12-03 의정부시  | K-APT | 용암마을16단지 | 재활용 수거업체 입찰공고 | 낙찰 11,475,000
+   2026-12-01 고양시   | K-APT | 킨텍스아이파크 | 재활용업자 선정 입찰공고 | 낙찰 36,495,000
+   2026-12-01 서울    | K-APT | 송파더센트레아파트 | 재활용품 수거업체 선정공고 | 낙찰 19,135,200
