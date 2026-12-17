@@ -1,110 +1,114 @@
 >> [plastic] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '폐플라스틱' 12건
-   [국내] '재생원료 플라스틱' 5건
-   [국내] '재생플라스틱' 13건
-   [국내] '플라스틱 재활용' 18건
-   [국내] '페트 재활용' 9건
+   [국내] '폐플라스틱' 10건
+   [국내] '재생원료 플라스틱' 2건
+   [국내] '재생플라스틱' 10건
+   [국내] '플라스틱 재활용' 21건
+   [국내] '페트 재활용' 10건
    [국내] '열분해유' 3건
-   [국내] '화학적 재활용' 7건
-   [국내] '폐비닐' 2건
-   [국내] '재생원료 사용 의무' 1건
+   [국내] '화학적 재활용' 9건
+   [국내] '폐비닐' 3건
+   [국내] '재생원료 사용 의무' 실패: HTTPError
    [국내] '플라스틱 협약' 2건
-   [국내] '순환경제 플라스틱' 5건
+   [국내] '순환경제 플라스틱' 실패: HTTPError
    [국내] '재활용 선별장' 0건
-   [국내] 반복 소재어: ['EU', '소재']
+   [국내] 반복 소재어: []
    [해외] 'rPET' 3건
-   [해외] '"recycled PET"' 8건
-   [해외] '"chemical recycling"' 14건
-   [해외] '"plastic pyrolysis"' 4건
-   [해외] '"recycled content" plastic' 16건
-   [해외] '"plastics treaty"' 3건
-   [해외] '"recycled polypropylene"' 9건
-   [해외] '"plastic recycling"' 21건
-   [해외] 'PPWR recycled' 10건
-   [해외] '"recycled plastic" prices' 8건
-   [해외 전문지] plasticsnews.com 35건
-   [해외 전문지] plasticstoday.com 18건
-   [해외 전문지] packaginginsights.com 11건
-   [해외 전문지] resource-recycling.com 15건
-   [해외 전문지] recyclingtoday.com 24건
-   [해외 전문지] recyclinginternational.com 9건
-   [해외 전문지] sustainableplastics.com 0건
-   [해외 전문지] euwid-recycling.com 14건
-   [해외 전문지] packagingeurope.com 15건
-   [해외 전문지] packaging-gateway.com 29건
-   [해외 전문지] letsrecycle.com 10건
-   [해외 전문지] icis.com 12건
-   [해외 RSS] Recycling Today 5건
-   [해외] 전문지 외 제외: ANI News, AOL.com, Britannica, Circular Economy Hub, Cision News, Dassault Systèmes, EU Today, Earth.com, EventFAQs, FreshPlaza, Global News, Mongabay, Nation Thailand, Packaging News, Phys.org, Sustainable Brands, The River Reporter, environment.ec.europa.eu, www.plasticsiq.com
->> [plastic] 국내 77건 → 12건, 해외 293건 → 8건
-   - [씨원뉴스] 【C1 환경보고서】 2026.12.17 영농폐비닐 ① 농민도 걷고 싶다, 밭에 남겨진 비닐의 역설
-   - [헤드라인제주] 서귀포시, 폐현수막 재활용 첫 발...자원순환 체계 구축
-   - [임팩트온] 크록스 ‘재활용 소재 29%’ 인증에도 그린워싱 논란…'매스밸런스'의 함정
+   [해외] '"recycled PET"' 실패: HTTPError
+   [해외] '"chemical recycling"' 17건
+   [해외] '"plastic pyrolysis"' 실패: HTTPError
+   [해외] '"recycled content" plastic' 17건
+   [해외] '"plastics treaty"' 5건
+   [해외] '"recycled polypropylene"' 8건
+   [해외] '"plastic recycling"' 24건
+   [해외] 'PPWR recycled' 12건
+   [해외] '"recycled plastic" prices' 10건
+   [해외 전문지] plasticsnews.com 41건
+   [해외 전문지] plasticstoday.com 23건
+   [해외 전문지] packaginginsights.com 16건
+   [해외 전문지] resource-recycling.com 19건
+   [해외 전문지] recyclingtoday.com 28건
+   [해외 전문지] recyclinginternational.com 11건
+   [해외 전문지] sustainableplastics.com 실패: HTTPError
+   [해외 전문지] euwid-recycling.com 11건
+   [해외 전문지] packagingeurope.com 18건
+   [해외 전문지] packaging-gateway.com 32건
+   [해외 전문지] letsrecycle.com 실패: HTTPError
+   [해외 전문지] icis.com 15건
+   [해외 RSS] Recycling Today 4건
+   [해외] 전문지 외 제외: AOL.com, Dassault Systèmes, EU Today, Earth.com, Global News, Henkel, Materia Rinnovabile | Renewable Matter, Mongabay, Packaging News, Phys.org, Plasteurope.com, The River Reporter, environment.ec.europa.eu, njtoday.news, www.plasticsiq.com
+>> [plastic] 국내 70건 → 12건, 해외 314건 → 9건
+   - [씨원뉴스] 【C1 환경보고서】 영농폐비닐 ② 밭에 남겨진 비닐, 우리의 식탁으로 돌아오고 있다
+   - [MBC 뉴스] 방치 선박 5년 새 12배‥'플라스틱 어선' 6만 척 어쩌나
+   - [비건뉴스] 맨체스터, 플라스틱 초콜릿 통·파이 받침 갈색통에 배출
+   - [시사저널] [함양 24시] 함양군, 재활용 가능 자원 분리배출 모범시설 공모 ‘전국 최우수’
+   - [한라일보] 제주 자원순환재활용산업단지 조성사업 차질 우려
+   - [비건뉴스] EU, 폐플라스틱이 재생 원료가 되는 기준 통일
    - [헤드라인제주] 플라스틱 밀폐용기가 길 위의 쉼터로...제주올레 모작벤치 65개 설치
-   - [한라일보] 버려지는 야외 폐현수막 대량 재활용 첫 실증
+   - [라이브제주 LIVEJEJU] 서귀포시, 야외 폐현수막 1.3톤 재활용 첫 실증…자원순환 새 길 연다
    - [비건뉴스] 콩기름·재생 PET 수성페인트, 2011년 EPA 녹색화학상
    - [머니투데이] "종이 한 장이 만드는 순환경제의 미래...폐지 1톤 재활용하면 탄소 3톤 감축"
    - [에너지신문] 로우카본, 강진에 폐플라스틱 열분해유 생산시설 ‘첫 삽’
-   - [비건뉴스] EU 집행위, 생활폐기물 매립 전 플라스틱·금속 선별 의무화 제안
-   - [전국매일신문] 영등포구, 주민참여형 재활용 확대 생활폐기물 감량 성과
-   - [임팩트온] EU 순환경제법 공개…EPR 신고 간소화·재생원료 환경성과 따라 분담금 차등화
-   - [사이언스타임즈] 폐PET 재활용해 CO₂잡는다…"고효율 포집 소재 기술 개발"
+   - [연합뉴스] 영등포구, 주민 참여 재활용으로 생활폐기물 1천538t 감량
+   - [Plastics News] Recycled HDPE prices: Unwrapping November’s mixed results
+   - [Packaging Gateway] French watchdog says monopoly should not be default in packaging waste
    - [Packaging Insights] European Parliament approves PPWR exemption for small businesses
    - [Plastics News] Circular Economy Act brings EPR reform to PPWR, ELVR
    - [Resource Recycling] $26M Charlotte MRF retrofit expands PET recovery
    - [Packaging Insights] Shipping air: rising costs and PPWR squeeze oversized e-commerce packaging
    - [Packaging Gateway] What happens to recycled plastic quality over time?
-   - [Packaging Europe] Researchers convert seaweed waste into bioplastic packaging films
    - [Recycling Today] Covestro invests in Chinese plastics recycler Ausell
-   - [Packaging Insights] Sealpac targets PPWR compliance with flexible packaging machinery at Anuga FoodTec 2027
-   [요약] 11/12건
+   - [Packaging Europe] Researchers convert seaweed waste into bioplastic packaging films
+   [요약] 실패 HTTPError: 【C1 환경보고서】 영농폐비닐 ② 밭에 남겨진 비닐, 우리의 식탁으로 돌
+   [요약] 실패 HTTPError: 맨체스터, 플라스틱 초콜릿 통·파이 받침 갈색통에 배출
+   [요약] 실패 HTTPError: EU, 폐플라스틱이 재생 원료가 되는 기준 통일
+   [요약] 8/12건
 >> data/news_plastic.json, history/news_plastic_20261217.json 저장
 >> [biogas] 수집 범위 국내 36시간 / 해외 72시간
    [국내] '바이오가스' 25건
-   [국내] '바이오메탄' 3건
+   [국내] '바이오메탄' 실패: HTTPError
    [국내] '바이오가스 생산목표제' 1건
-   [국내] '유기성폐자원' 3건
+   [국내] '유기성폐자원' 1건
    [국내] '음식물류폐기물 바이오가스' 0건
    [국내] '가축분뇨 바이오가스' 0건
    [국내] '혐기성소화' 0건
    [국내] '하수슬러지 바이오가스' 1건
-   [국내] '바이오가스화시설' 3건
+   [국내] '바이오가스화시설' 1건
    [국내] '음식물쓰레기 처리' 0건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 39건
-   [해외] 'biogas' 63건
-   [해외] '"renewable natural gas"' 25건
-   [해외] '"anaerobic digestion"' 19건
-   [해외] 'biomethane price' 13건
-   [해외] '"guarantees of origin" biomethane' 4건
-   [해외] 'biomethane grid injection' 8건
-   [해외] 'RNG landfill gas' 7건
-   [해외 전문지] bioenergy-news.com 8건
-   [해외 전문지] gasworld.com 27건
+   [해외] 'biomethane' 44건
+   [해외] 'biogas' 79건
+   [해외] '"renewable natural gas"' 27건
+   [해외] '"anaerobic digestion"' 21건
+   [해외] 'biomethane price' 17건
+   [해외] '"guarantees of origin" biomethane' 6건
+   [해외] 'biomethane grid injection' 10건
+   [해외] 'RNG landfill gas' 9건
+   [해외 전문지] bioenergy-news.com 10건
+   [해외 전문지] gasworld.com 33건
    [해외 전문지] endswasteandbioenergy.com 2건
-   [해외 전문지] argusmedia.com 3건
-   [해외 전문지] qcintel.com 6건
-   [해외 전문지] biomassmagazine.com 15건
+   [해외 전문지] argusmedia.com 2건
+   [해외 전문지] qcintel.com 5건
+   [해외 전문지] biomassmagazine.com 17건
    [해외 전문지] europeanbiogas.eu 3건
    [해외 전문지] biogasworld.com 0건
-   [해외 전문지] montelnews.com 2건
+   [해외 전문지] montelnews.com 1건
    [해외 전문지] wastedive.com 7건
->> [biogas] 국내 36건 → 6건, 해외 251건 → 10건
-   - [https://www.2news.co.kr/] 에디슨·마이레·SGH2x, 이탈리아 최초 바이오매스 기반 재생 바이오메탄올 공장 추진
+>> [biogas] 국내 29건 → 6건, 해외 293건 → 10건
+   - [에너지경제신문] 한전, 바이오가스·태양광 인버터 등 재생에너지 산업 경쟁력 강화
    - [라이센스뉴스] [공사 Pick] 한국전력·도로공사·LH, 바이오가스 실증·청년창업 오디션·도심복합사업
    - [포쓰저널] 물류센터 폐기물 디지털 관리…버려진 식품, 바이오가스로
    - [완주신문] 바이오가스화시설 입지 선정 반발… 완주 소양면
-   - [워크투데이] 한전, 국내 첫 건식 바이오가스 실증설비 가동 기반 확보…폐자원의 에너지 전환
-   - [전기신문] 한전, 국내 최초 건식 혐기소화 바이오가스 실증 플랜트 준공
+   - [프레시안] 버려지는 농·임업 부산물을 전력으로…한전, 국내 최초 건식 바이오가스 실증
+   - [뉴스락] 한전, 나주에 건식 바이오가스 실증 플랜트 준공
+   - [Biomass Magazine] OPAL Fuels and Waste Pro announce strategic partnership to expand RNG and CNG fueling infrastructure
    - [Asianet Newsable] Govt Approves Rs 993 Crore Capital Assistance for 59 Biogas Projects
    - [Bioenergy Insight Magazine] Waga Energy to build landfill RNG plant in Dalton, Georgia
-   - [Honeywell] Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading
-   - [Biomass Magazine] RNG producers see $24 million in annualized earning gains with LoCI Controls
    - [Bioenergy Insight Magazine] Canada awards C$89m to Ontario anaerobic digestion and RNG projects
+   - [УкрАгроКонсалт] Expanding biogas production limits feed ingredient availability in the EU
    - [Mumbai Mirror] BMC to reboot Pali Hill biogas plant
    - [World Bio Market Insights] Polish biogas firm starts building its first biomethane plant
    - [European Biogas Association] Industry calls for an EU-wide renewable gas quota in the post-2030 framework
    - [Waste Today -] EREF report evaluates PFAS concentrations from landfill gas
-   - [Howl.Link] Organic Recycling Systems Advances BPCL Biogas Projects and Raises ₹27.74 Crore at Its Subsidiary | EquityBulls
+   - [Renewable Energy Magazine] Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility
    [요약] 6/6건
 >> data/news_biogas.json, history/news_biogas_20261217.json 저장
