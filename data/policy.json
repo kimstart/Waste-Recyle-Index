@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 11:24",
+ "updated": "2026-12-17 20:04",
  "laws": {
   "자원의 절약과 재활용촉진에 관한 법률": {
    "name": "자원의 절약과 재활용촉진에 관한 법률",
@@ -169,6 +169,20 @@
  },
  "posts": [
   {
+   "key": "10598:1916340",
+   "board": "보도자료",
+   "title": "탄소중립부터 자연회복·순환경제까지 한중일 환경산업 협력 모색",
+   "date": "2026-12-17",
+   "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1916340&boardMasterId=939&boardCategoryId=&decorator="
+  },
+  {
+   "key": "10598:1916330",
+   "board": "보도자료",
+   "title": "순환경제를 향한 한국 대표 청년의 목소리, 기후부 장관이 듣는다",
+   "date": "2026-12-17",
+   "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1916330&boardMasterId=939&boardCategoryId=&decorator="
+  },
+  {
    "key": "10557:1915810",
    "board": "행정예고",
    "title": "제1차 순환경제기본계획 전략환경영향평가서 행정예고",
@@ -233,6 +247,18 @@
   }
  ],
  "events": [
+  {
+   "date": "2026-12-17",
+   "type": "보도자료",
+   "title": "탄소중립부터 자연회복·순환경제까지 한중일 환경산업 협력 모색",
+   "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1916340&boardMasterId=939&boardCategoryId=&decorator="
+  },
+  {
+   "date": "2026-12-17",
+   "type": "보도자료",
+   "title": "순환경제를 향한 한국 대표 청년의 목소리, 기후부 장관이 듣는다",
+   "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1916330&boardMasterId=939&boardCategoryId=&decorator="
+  },
   {
    "date": "2026-12-15",
    "type": "행정예고",
@@ -306,6 +332,8 @@
   "10557:1910450",
   "10557:1915810",
   "10598:1914810",
+  "10598:1916330",
+  "10598:1916340",
   "68:89024",
   "71:1941",
   "71:1946",
