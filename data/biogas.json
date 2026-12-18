@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 00:21",
+ "updated": "2026-12-18 09:57",
  "items": {
   "rec": {
    "name": "REC 현물",
    "item": "육지 평균가",
    "unit": "원/REC",
-   "date": "2026-12-15",
-   "value": 69326.0,
-   "prev_date": "2026-12-10",
-   "prev_value": 69497.0,
+   "date": "2026-12-17",
+   "value": 69066.0,
+   "prev_date": "2026-12-15",
+   "prev_value": 69326.0,
    "src": "전력거래소"
   },
   "ttf": {
@@ -44,8 +44,8 @@
     67.0,
     69.3
    ],
-   "krw_m3": 1185.0,
-   "fx_used": 1446.65,
+   "krw_m3": 1179.7,
+   "fx_used": 1440.18,
    "heat_used": 42.551
   },
   "gas_whole": {
@@ -111,8 +111,8 @@
      20.87
     ]
    ],
-   "krw_m3": 356.9,
-   "fx_used": 1446.65,
+   "krw_m3": 355.3,
+   "fx_used": 1440.18,
    "heat_used": 42.551
   },
   "kcu": {
@@ -131,10 +131,10 @@
   "fx_eur": {
    "name": "원/유로",
    "unit": "원",
-   "date": "2026-12-16",
-   "value": 1446.65,
-   "prev_date": "2026-12-15",
-   "prev_value": 1439.89,
+   "date": "2026-12-17",
+   "value": 1440.18,
+   "prev_date": "2026-12-16",
+   "prev_value": 1446.65,
    "src": "ECB 기준환율"
   },
   "kau": {
@@ -185,10 +185,10 @@
    "name": "EU 배출권(EUA)",
    "item": "실물 EUA ETC",
    "unit": "€/톤",
-   "date": "2026-12-17",
-   "value": 79.22,
-   "prev_date": "2026-12-16",
-   "prev_value": 77.7,
+   "date": "2026-12-16",
+   "value": 77.7,
+   "prev_date": "2026-12-15",
+   "prev_value": 77.07,
    "src": "Yahoo Finance (SparkChange Physical Carbon EUA ETC, LSE)",
    "spark": [
     83.13,
@@ -212,10 +212,9 @@
     78.32,
     76.38,
     77.07,
-    77.7,
-    79.22
+    77.7
    ],
-   "krw_t": 114604
+   "krw_t": 111902
   }
  },
  "extra": {
