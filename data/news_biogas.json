@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18 10:34",
+ "updated": "2026-12-18 22:04",
  "domestic": [
+  {
+   "title": "환경부·인제군·현대건설, 가축분뇨 통합 바이오가스화 추진 협약 체결",
+   "source": "서울Pn",
+   "link": "https://go.seoul.co.kr/news/prnewsView.php?id=308097&section=b_sec_1&page=3316",
+   "pub": "2026-12-18 06:29",
+   "more": 0,
+   "summary": "환경부(장관 한화진)는 인제군(군수 최상기), 현대건설(주)(대표이사 윤영준)과 가축분뇨의 효율적인 처리 시스템 구축을 위해 5월 3일 오후 강원도 인제군 청사에서 업무협약을 체결한다. 환경부는 현대건설(주)과 지난해부터 관련 기술개발 연구를 추진 중이며, 해당 기술의 실증을 위한 통합 바이오가스화* 에너지 시설을 이번 업무협약을 통해 2026년 하반기 완공을 목표로 인제군에 설치할 예정이다."
+  },
   {
    "title": "수소 정제·바이오가스 수요에 글로벌 PSA 장치 시장, 2035년까지 성장 전망 - 뉴스 및 통계",
    "source": "IndexBox",
@@ -28,40 +36,38 @@
    "source": "인사이트N파워",
    "link": "https://www.inpnews.kr/news/articleView.html?idxno=8584",
    "pub": "2026-12-17 13:40",
-   "more": 0,
+   "more": 2,
    "summary": "버려지거나 소각되던 농·임업 부산물을 전력 생산에 활용하는 건식 바이오가스 기술의 국내 실증이 본격화된다. 이번에 준공한 100kW급 실증 플랜트는 농·임업 부산물을 고부가가치 에너지 자원으로 전환하는 설비다. 한전에 따르면 건식 바이오가스 기술은 기존 방식보다 가스 생산량이 3~4배 많고 악취와 폐수 발생 부담이 적어 주민 수용성 확보에 유리한 데다 설비 용량 확장도 용이하다."
-  },
-  {
-   "title": "에디슨·마이레·SGH2x, 이탈리아 최초 바이오매스 기반 재생 바이오메탄올 공장 추진",
-   "source": "https://www.2news.co.kr/",
-   "link": "https://www.2news.co.kr/news/articleView.html?idxno=35699",
-   "pub": "2026-12-17 07:27",
-   "more": 0,
-   "summary": "플라즈마 가스화·메탄올 합성 기술 결합… 해운 탈탄소화 및 순환경제 모델 구축 이탈리아 에너지 기업 에디슨(Edison)과 엔지니어링 그룹 마이레(MAIRE), SGH2x 유로파(SGH2x Europa)가 16일(현지시간) 이탈리아 최초의 바이오매스 기반 재생 바이오메탄올 생산 설비 개발을 위한 공동개발협약(JDA)을 체결했다. 이탈리아 최초 바이오메탄올 공장에는 어떤 핵심 기술이 적용되는가?"
-  },
-  {
-   "title": "한전, 국내 최초 건식 바이오가스 실증 플랜트 준공... 폐자원 활용 재생에너지 신사업 기반 마련",
-   "source": "한국전력신문",
-   "link": "https://www.epnews.co.kr/news/articleView.html?idxno=66689",
-   "pub": "2026-12-16 23:06",
-   "more": 1,
-   "summary": "한국전력(사장 김동철, 이하 한전)이 지난 15일 나주 신사업기술연구소에서 기후테크 기업 그리네플, 롯데건설과 공동 구축한 국내 최초‘건식 혐기소화 바이오가스 실증 플랜트’준공식을 개최했다. 이날 행사에서는 김동철 사장과 기후에너지환경부, 지자체, 학계, 산업계 및 투자기관 관계자 약 50명이 참석했으며, 준공식에 이어 플랜트 현장 투어가 진행됐다."
   }
  ],
  "overseas": [
   {
-   "title": "EnviTec starts Belgian biomethane production alongside CO2 recovery",
-   "source": "gasworld",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHhldFNycDRVM19TY3lfS2hKOEFzU2h6akNUem1XdWNnalotMWFrWGhVcjR3b2hPLWVoUUNrRTVEM0ZnUl9WUWFpZV9QbkM4S2dZOWN6OW9GLUZTQ0Y3OFo3QXpCRTY5NTZZQmg2WE82RGoyRkF6WTM4VFlwTU01MDk3VFd4Nnd0VC1vTXdsYlVpdHAwdTJlRElNaFJ0ZWd4aEJnY0ZJUEZuLUNWc2owSzV3eWxmdw?oc=5",
-   "pub": "2026-12-17 01:14",
-   "more": 1
+   "title": "Mixing plant material with manure may be key to profitable biogas production",
+   "source": "Biomass Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRGxVamwxWjMtZDcwbXVSZUxlbE0tTnNYcU1Gd2U5MlRDc09sSmhsV3N2SDl1ci1hZmdtZ0NsY29OUVFmY3Z0U3Nsa29NMWJsQlBqLVFjbHc1Q3FFWmdzRnB6MEdiRHhDYzNqNVZxQ2IxZVJ1VVFFUFBzV0s4TFQ4V2NkbmxPTElkbUUyeGhhNEpkb1ZxTlpJZDFieHhXbDdTYVhTX2Zxbjh1Y0diWVdUUVJrMA?oc=5",
+   "pub": "2026-12-18 07:01",
+   "more": 0
+  },
+  {
+   "title": "Honeywell launches biogas-upgrading adsorbent, eyes India's CBG market",
+   "source": "ET Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbjBtYU00WVZ5X1NianVndzBaRWpwb002QTdHX0JKMnZCZnFJZ1dXTXA0UV8yUFItNDQyeVQ3WUJ0OGc5S3lDRGxwRjA4SlRmUWVUV29QZFZ6SjZ2QzI5YzRDY013ZWZvR2l5Q3FYeHQyakY5eVRoT1A5RmZjMW9JbmpURG40NlpGcmZNcGU4VW1KQTV6dWp6NzFFdDJkaFJsUUpHQXkxbGZPOHZtYjJjcGJoYlNzdXpieUx4UTI3dEd6LW9vNkd4V1FiYVBtMEF4b0hIeGNuZGLSAd4BQVVfeXFMTUJSNzVJbGNGSDBkWVR4SVNsaDNwbC1VdzBpX0VINWwtVy03MlRwTVdFOXBDWXRSYy1HenZLNTZuNzlWOVZwWnNJcS1xTDFJaTRHbE5nU3cxeVNRM1JfMExxeEVFVEswWVpzeEZyeUVaMmx5MDkwNWRMaGNqbnVHYzhLcXlfejJnODdCNVMwa0ZtejY1RWtZNnNSVkFDQ0pzVm1KRzVTQmNva1NKLXNUdDdHb2wtUnpJbjhmaDg5S1ZZeHVhOGhYcFd4eU9xZFVLVGlFdFllNnRNTUxoVmd3?oc=5",
+   "pub": "2026-12-17 00:41",
+   "more": 3
+  },
+  {
+   "title": "GOBARdhan Turns Waste Into Wealth, ₹5,000 Crore Biogas Investment Set To Generate 32,000 Jobs",
+   "source": "Free Press Journal",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZWNpMlNPT2oyYUpyZWJtSEF6N1JHMVBvVFc0c0lLTEctX0NYMjZpNWVmS0JaZjRGMmdmT1J3VThFd1NTdjE2VVFXZ3Vjb2tjRnZNZXpIMFBkU1lETHpiLXZDR2Z3YUdLWW14VnlWVjRDYWpMNmtzeVRBcE9CV3NVdXZSQWRqdTNWRDhjY2MxcnZRS2RzS0RHQ3RKZVV3UWtGU3lTWE9uTnNPeXh3b0w3Z2tpTEp5N1otRFlTazR1ZWdNQ3FWZm5PLWd30gHPAUFVX3lxTFBOVzFwWDBMWElFSW5MeWFNWW9LUmI0LWlySlJyN3Qyc3ZndGF0d193ODhySUUyNG8wNmdrbmRjQ1JRcHpkUlRYZ1lmQmZxbUpLYVFWclROaE9GbkhBejBiNkxFamQtVlJyMlJ1QlpsTE9lejZHME9hZlJXX05QWGxzZWowWW1tdHU2SjVETG9jNy05a0tlZ2JqaXBza2duRDlrODdPUkM1b3o3X0VKNUZYZ3lsajJsa0Q5cGlEcmRiTTNhUG5XTmtWbXVIUjA4SQ?oc=5",
+   "pub": "2026-12-16 19:32",
+   "more": 3
   },
   {
    "title": "Govt Approves Rs 993 Crore Capital Assistance for 59 Biogas Projects",
    "source": "Asianet Newsable",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR01aSEFsWGlZVl9pSlJIaElTQ2J1NUlRZmF5eWtPUTk0TEcwbXQwLWJSMm5sX1h6RmtHWVdIWGR6MDdCVGNSRW1ibUFScEhyV1ZLTDJ0T1ExakhMSDJIRFd3TzFoOXQxWVhqWGlDcGdtejNORVNTZFpNM0VWVHpRUEhOR1NkUHlRWVZYSkVVbXNaM0lfRVA1aHkza2U5cF95SHMzbklkc25CZnV5M1dBTkdOcXl6Q2RGNlk5b0l3VGoxOEpDandOdGdn0gHPAUFVX3lxTFBYbHFFSEs3M0VTQ25FbjZ6b0tLTDJlNHk2cGZzOVFjODJYeXBOZjVoRHhQald5ZnFuRmVtay0zMHJMOUZHalJYRjRGYmdyLVUxTDVvbkY5bnp6TGJiQ25oLXBOeUt4emJ1S0w3S1VXdWd6aDlVLVJmUWFDVTVqMWE5d3hNU3hsRmtCTWpKNVlNWExZRnE5RUJ2ZFhJTGVMc2pGMTBfS09OMW1ISzBaeDRLQ0tObG1RSTY0OVNoU2RzVFg3YlFKcW1oSUgxNUhGNA?oc=5",
    "pub": "2026-12-16 19:00",
-   "more": 5
+   "more": 9
   },
   {
    "title": "Danish biomethane plant earns EU’s first Bio-CCS carbon removal certificates",
@@ -71,18 +77,11 @@
    "more": 3
   },
   {
-   "title": "KEPCO Opens Korea's First Agricultural Waste-to-Biogas Plant",
-   "source": "CEO Insights Asia",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY2p5WnNRZTJxZFVVUHI1VmRfdlllZVJZVVB5YjR6UlBwekRaS3pEcE5jbXEyS1VLTEplY2hoZUdsM2dKRFE4VXA3YjNCTTd0YzRQZXlqbHJONk1YSkw2dGllODZwTnB5ME83ZnFwdHdQdU9TRlJhbVVjQ0pvV0pwMU9OV0tEZXpYZWNGR1hvR2RncHBJZzBxQ0VmU3c0bUNHdjBWU2J4YjZnTVNEZmNjMA?oc=5",
-   "pub": "2026-12-16 07:47",
-   "more": 4
-  },
-  {
-   "title": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-   "source": "Honeywell",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnVwWnRxRElTQUhWSFMteXYyMVppbzV4d1ltRWlLMEQ2U2pDY1NnZHk5aVV5bmZpNEkzWllLVXlfTkZqRGJTQnl4cWlqUlZFMm5iMFdWNWx2TS1NLWJRYzJ6WDdHUDdRdzA1d0tIT2t1MVBtMUJIY0d1ZlB4cWFTSnduSV9oLU9jRUh6NHAzMFVWalZjcTZhckxMV2lDUkVtRkVReGlJX2Y0c2dNalJyMHpuaEQ1MmV1bm1tdzJEUTBiVUZxcUViYW1ja2ljZFhkNy1iTWh3N0xUWWZLcDBaeGdfWmlEUnRoaFRoNWZDQklueGlnSXM0YXpQVV9yYUZhYU9OR3JzLU4?oc=5",
-   "pub": "2026-12-16 07:00",
-   "more": 4
+   "title": "Waga Energy to build landfill RNG plant in Dalton, Georgia",
+   "source": "Bioenergy Insight Magazine",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQjY3cl9CV0RQdy1GREpITmNJdXVDaWdpekQ4Qi1jWVFMNGY2TkhDMG44dkR5a1ZwWGprN0NhbnNfMnA0cGU1bjlyWXZUM0JrR19hTGpnTWxpOTlDVnlZVDFsTDZmb0V4dWVieHoxQ3JnOWkyMVhiZDFTeGVvMGJYWUg4eDVtaWJESjMxRmtJYzQwR2h1M0ZBNDFR?oc=5",
+   "pub": "2026-12-16 15:32",
+   "more": 0
   },
   {
    "title": "International Biogas CONGRESS & EXPO",
@@ -92,32 +91,25 @@
    "more": 1
   },
   {
-   "title": "Canada awards C$89m to Ontario anaerobic digestion and RNG projects",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRDFucm9HaUg4SVJYLS1ncUxJQ1AzVmI0cl9nZTd0bXJaeGJNRnNMaGpWZUxMWEFkU0NzdjFIdUE5dHk4eklyLXJkbW0yYnFCYW5aTDZDOXk3SWR3bXBYa01LNVlCOVhjZVY5WVlvbVdpU3UzNWZpZkdXSVVhdExieE9IMHhyRnNjQVVEdlZvUDdNSnRNUnRxMEJObk9peS1rWEs0Zk93?oc=5",
-   "pub": "2026-12-15 19:42",
-   "more": 4
-  },
-  {
-   "title": "Peaks Renewables acquires Kentucky landfill RNG facility",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTzRON3Y3Z0NRQ2VXQkQtRXdiY001OF9heDY5c0lfOGpBMGQxejd5Z2VMdi1WOVNfSTduNG56MHh6Rm5WUktob2MwVjZUWWJLU0J3bGxSYkxfUzdLMGFsakVDVlF5b0pzYWhHZWNiX053SkpaNmtTNS1idW1oTXNleHFYRmNvRm5EVTZmZ2h0TzdXbUt2amZDZQ?oc=5",
-   "pub": "2026-12-15 19:42",
+   "title": "Canada commits C$89m to clean hydrogen and renewable gas projects",
+   "source": "gasworld",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUTBDZEJWOWVXUnl2S3B6U3daeDFFMkVrZER3WDlTUFFsSXRpN1lCSDJLbVZkeVp6eWV0dUx0VkFOME9DWmQxbGJGeFZxei03N0JPeWx3RGY0RjdDeURTQzVDWlZqcUQ5bXo4eENCVmV0eHpaTDE5bkdUbWNVN05JdEliU25QaFNXUFFVSXFxUjB6aHdBMUwxWFpUSGdhNXYyMmtxRURiaTRjRS1YX0loMG13?oc=5",
+   "pub": "2026-12-16 00:31",
    "more": 1
   },
   {
-   "title": "Expanding biogas production limits feed ingredient availability in the EU",
-   "source": "УкрАгроКонсалт",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbnFqdThtRVNMLWhzOTdIWmZENFpkekJfNlJDTFZHdFZQd2FPSnJjcE9IMmZQMGY0MlhBa2JxWG0teWF6UkhXRXZTRW42OFVWTTRsN2J1ZzNpXy1LaEhWdmFudzdUOHc0ZVlmVEl5a2ZpZEZEWFI1MC1UOGVkRzBFZmtHdTZVYXZEMGgxeWh0S2VBSmtqTm12aFN1V1MzWTI2bEdpekw2UUJaOVRJR1E?oc=5",
-   "pub": "2026-12-15 18:59",
-   "more": 4
+   "title": "Italgas connects its twenty-second biomethane plant to its network in Porto Tolle",
+   "source": "www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcWhnVi1vVXZMVDBBSUpNdmFYWFpzZjRGVWJBYWVXcmZHUjV0R2x0c3NnRnd3VGY1ZU1wOW1aRnJheEl4eEFMTnpmQkZxSndxMmNMRkVWWnh3SXRHY3pITXFRcEw3YmxPdEdvZG9BUGVjT0dwS0ZaX3hHZVh4UkpxZF9LUjd2bjhCRzE5ZkFFazhLNUx4Qmh5SkdSdlNaRW9VS2xqRm5MRGlwbnlxc3NRUmVTeTZNTE16VU4tQ2U1UEF2ZGtieElQbGxZbUdjUmc?oc=5",
+   "pub": "2026-12-16 00:03",
+   "more": 8
   },
   {
-   "title": "Praj, JK Plan 100-Tonne Daily Compressed Biogas Network",
-   "source": "Urban Acres",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5ck1pSDV0eUQyQnd1cVVKSjFtdUJsSU9mcVRJeUN5am9PSjJwSGd3enZ2SzlwandBRzZQSFpuS1dFWFJ6c3BWWXk3d1c0S0xLTElteHZqcWg3dDBfWmhTQ0htT2d0TDlOSFFSaFJZTFB3Q1VOSmdrczdn?oc=5",
-   "pub": "2026-12-15 15:07",
-   "more": 5
+   "title": "Divert-Produced Renewable Natural Gas Reaches Japan Through Mitsubishi Corporation Partnership",
+   "source": "Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaFJ0aTgyYnF3QUdIMlJ0XzZBSGg4WklvN2lWNllRMFFHNnpEaGhUalNGMktidmxSRTRCT1lNQkkwQXNQWDRqVV9ITFBENVIzcE0tQno4QkV0SmZodVVYcURaREdpeGRma0RmUXp3ODZwODljcjNhY3VXc2U2Um1BbHZOSmxuUzVKWUZBbXM0Q2RRVGwzWnR5My16NkF0d3cxYzQweUtBME1lQXhYamd4dm52NUVtQ0o2VHF0Rm5ha0pNWUw2TV9qZmRWZnFkN2lJN0FKenhOYmNOX2dKNk1PdF9TdG9idw?oc=5",
+   "pub": "2026-12-15 23:22",
+   "more": 4
   }
  ]
 }
