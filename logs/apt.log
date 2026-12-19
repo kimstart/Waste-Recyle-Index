@@ -1,1 +1,26 @@
->> 오늘 이미 확인함(2026-12-18 10:25) → 하루 한 번만 조회
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT 결과공개] 2026-11-04~2026-12-19: 161건 확인
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT] /bid/bidList.do 응답 없음(RemoteDisconnected) → 잠시 후 한 번 더
+>> [K-APT 입찰공고] 진행 공고 확인 36건
+>> [세대수] 응답 항목: ['bjdCode', 'codeAptNm', 'codeHallNm', 'codeHeatNm', 'codeMgrNm', 'codeSaleNm', 'doroJuso', 'hoCnt', 'kaptAcompany', 'kaptAddr', 'kaptBaseFloor', 'kaptBcompany', 'kaptCode', 'kaptDongCnt', 'kaptFax', 'kaptMarea', 'kaptMparea135', 'kaptMparea136', 'kaptMparea60', 'kaptMparea85', 'kaptName', 'kaptTarea', 'kaptTel', 'kaptTopFloor', 'kaptUrl', 'kaptUsedate', 'kaptdEcntp', 'kaptdaCnt', 'ktownFlrNo', 'privArea', 'zipcode']
+>> [세대수] 새로 조회 2건, 누적 779개 단지
+>> 저장: 1676건 · 상태 {'신규공고': 17, '취소': 407, '재공고': 6, '입찰마감': 12, '유찰': 454, '낙찰': 759, '낙찰무효': 21} · 시스템 {'K-APT': 1131, 'KG2B전자입찰': 488, '아파트장터 A2P': 46, '한국환경공단': 7, '아파트비드포유': 4} · 상세 1건 읽음 · 1년 채우기 완료
+   2026-12-09 부천시   | K-APT | 부천 옥길센트럴힐아파트 | 재활용분리수거업체 선정 | 낙찰 14,461,920
+   2026-12-09 화성시   | K-APT | 화성비봉 A-4BL | 재활용품 수거용역업체선정(재굥고) | 낙찰 2,791,680
+   2026-12-08 양주시   | KG2B전자입찰 | LH양주옥정3 | 재활용품 수거업체 사업자 선정 입찰재공고 | 낙찰 12,636,000
+   2026-12-08 시흥시   | K-APT | 네이처뷰아파트 | 재활용품 수거업체 선정 입찰공고 | 낙찰 11,085,600
+   2026-12-07 서울    | K-APT | 은평뉴타운상림마을7단지 | 재활용품 수거 용역업체 선정 | 낙찰 7,620,480
+   2026-12-04 군포시   | KG2B전자입찰 | 당동주공4단지 | 재활용품 수거업체 선정 공고 | 낙찰 17,760,000
+   2026-12-04 화성시   | 아파트장터 A2 | 동탄2LH행복주택35단지 | [동탄2LH행복주택35단지]재활용품 수거업체 선정 입찰 | 낙찰 28,015,200
+   2026-12-04 안양시   | K-APT | 힐스테이트 인덕원역 베르텍 | 재활용품 수거업체 선정 입찰 공고 | 낙찰 9,385,248
+   2026-12-04 부천시   | K-APT | 부천춘의(공단) | 부천춘의단지 재활용품(폐의류 제외) 수거사업자 선정 입 | 낙찰 3,045,120
+   2026-12-04 화성시   | K-APT | 화성봉담2LH3단지 | 재활용품 수거업체 선정 입찰 공고 | 낙찰 9,976,944
