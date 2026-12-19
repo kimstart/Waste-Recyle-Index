@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18 22:04",
+ "updated": "2026-12-19 10:26",
  "domestic": [
+  {
+   "title": "한전, 국내 최초 건식 바이오가스 실증 플랜트 준공",
+   "source": "가스신문",
+   "link": "https://www.gasnews.com/news/articleView.html?idxno=128265",
+   "pub": "2026-12-18 10:45",
+   "more": 0,
+   "summary": "한국전력(사장 김동철, 이하 한전)이 지난 12월 15일 나주 신사업기술연구소에서 기후테크 기업 그리네플, 롯데건설과 공동 구축한 국내 최초‘건식 혐기소화 바이오가스 실증 플랜트’ 준공식을 개최했다. 생산 직후의 바이오가스는 주로 메탄(50~70%)과 CO2(30~50%)로 구성되며, 소량의 황화수소와 수분이 포함되어 있다."
+  },
   {
    "title": "환경부·인제군·현대건설, 가축분뇨 통합 바이오가스화 추진 협약 체결",
    "source": "서울Pn",
@@ -8,73 +16,57 @@
    "pub": "2026-12-18 06:29",
    "more": 0,
    "summary": "환경부(장관 한화진)는 인제군(군수 최상기), 현대건설(주)(대표이사 윤영준)과 가축분뇨의 효율적인 처리 시스템 구축을 위해 5월 3일 오후 강원도 인제군 청사에서 업무협약을 체결한다. 환경부는 현대건설(주)과 지난해부터 관련 기술개발 연구를 추진 중이며, 해당 기술의 실증을 위한 통합 바이오가스화* 에너지 시설을 이번 업무협약을 통해 2026년 하반기 완공을 목표로 인제군에 설치할 예정이다."
-  },
-  {
-   "title": "수소 정제·바이오가스 수요에 글로벌 PSA 장치 시장, 2035년까지 성장 전망 - 뉴스 및 통계",
-   "source": "IndexBox",
-   "link": "https://www.indexbox.io/ko/blog/pressure-swing-adsorption-units-market-demand-rises-toward-2035-as-hydrogen-purification-expands/",
-   "pub": "2026-12-17 14:31",
-   "more": 0
-  },
-  {
-   "title": "산업 확대와 고농도 폐수 처리 수요에 힘입어 2035년까지 성장하는 혐기성 필터 시장 - 뉴스 및 통계",
-   "source": "IndexBox",
-   "link": "https://www.indexbox.io/ko/blog/anaerobic-filters-market-expands-as-industrial-growth-raises-organic-wastewater-treatment-demand-through-2035/",
-   "pub": "2026-12-17 14:11",
-   "more": 0
-  },
-  {
-   "title": "한전, 바이오가스·태양광 인버터 등 재생에너지 산업 경쟁력 강화",
-   "source": "에너지경제신문",
-   "link": "https://m.ekn.kr/view.php?key=20261217026114764",
-   "pub": "2026-12-17 13:49",
-   "more": 0,
-   "summary": "국내 최초 건식 혐기소화 바이오가스 실증 플랜트 준공 이번에 준공한 100킬로와트(kW)급 실증 플랜트는 버려지거나 소각되던 농·임업 부산물을 에너지 자원으로 전환하는 설비다. 기존 방식보다 가스 생산량이 3~4배 많고 악취와 폐수 발생 부담이 적은 것이 특징이다."
-  },
-  {
-   "title": "한전, 농·임업 부산물 활용 ‘건식 바이오가스’ 실증 착수",
-   "source": "인사이트N파워",
-   "link": "https://www.inpnews.kr/news/articleView.html?idxno=8584",
-   "pub": "2026-12-17 13:40",
-   "more": 2,
-   "summary": "버려지거나 소각되던 농·임업 부산물을 전력 생산에 활용하는 건식 바이오가스 기술의 국내 실증이 본격화된다. 이번에 준공한 100kW급 실증 플랜트는 농·임업 부산물을 고부가가치 에너지 자원으로 전환하는 설비다. 한전에 따르면 건식 바이오가스 기술은 기존 방식보다 가스 생산량이 3~4배 많고 악취와 폐수 발생 부담이 적어 주민 수용성 확보에 유리한 데다 설비 용량 확장도 용이하다."
   }
  ],
  "overseas": [
   {
-   "title": "Mixing plant material with manure may be key to profitable biogas production",
-   "source": "Biomass Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRGxVamwxWjMtZDcwbXVSZUxlbE0tTnNYcU1Gd2U5MlRDc09sSmhsV3N2SDl1ci1hZmdtZ0NsY29OUVFmY3Z0U3Nsa29NMWJsQlBqLVFjbHc1Q3FFWmdzRnB6MEdiRHhDYzNqNVZxQ2IxZVJ1VVFFUFBzV0s4TFQ4V2NkbmxPTElkbUUyeGhhNEpkb1ZxTlpJZDFieHhXbDdTYVhTX2Zxbjh1Y0diWVdUUVJrMA?oc=5",
-   "pub": "2026-12-18 07:01",
+   "title": "Oman landfill biogas: Veolia and be’ah start two plants generating 8.76GWh a year",
+   "source": "Utilities Middle East",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSaXVpVTJQRUg5TzRXU3FEMlU3cDQ3NElWSS0tT1psdEV0aXFQYTZDWW5rUlhxYXZjelREQm1LRW5PZ19vVkhBNDZUUng1LWJEekgyOTJKc0R0VUFEWDVIQWpBb1BBTDBUOUxVeA?oc=5",
+   "pub": "2026-12-18 14:15",
    "more": 0
   },
   {
-   "title": "Honeywell launches biogas-upgrading adsorbent, eyes India's CBG market",
-   "source": "ET Manufacturing",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbjBtYU00WVZ5X1NianVndzBaRWpwb002QTdHX0JKMnZCZnFJZ1dXTXA0UV8yUFItNDQyeVQ3WUJ0OGc5S3lDRGxwRjA4SlRmUWVUV29QZFZ6SjZ2QzI5YzRDY013ZWZvR2l5Q3FYeHQyakY5eVRoT1A5RmZjMW9JbmpURG40NlpGcmZNcGU4VW1KQTV6dWp6NzFFdDJkaFJsUUpHQXkxbGZPOHZtYjJjcGJoYlNzdXpieUx4UTI3dEd6LW9vNkd4V1FiYVBtMEF4b0hIeGNuZGLSAd4BQVVfeXFMTUJSNzVJbGNGSDBkWVR4SVNsaDNwbC1VdzBpX0VINWwtVy03MlRwTVdFOXBDWXRSYy1HenZLNTZuNzlWOVZwWnNJcS1xTDFJaTRHbE5nU3cxeVNRM1JfMExxeEVFVEswWVpzeEZyeUVaMmx5MDkwNWRMaGNqbnVHYzhLcXlfejJnODdCNVMwa0ZtejY1RWtZNnNSVkFDQ0pzVm1KRzVTQmNva1NKLXNUdDdHb2wtUnpJbjhmaDg5S1ZZeHVhOGhYcFd4eU9xZFVLVGlFdFllNnRNTUxoVmd3?oc=5",
-   "pub": "2026-12-17 00:41",
-   "more": 3
+   "title": "OPAL Fuels and Waste Pro announce strategic partnership to expand RNG and CNG fueling infrastructure",
+   "source": "Biomass Magazine",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaG0xMWpLQnI0ZFRpMDNFS1c1YVQ3N1VrNjV6d2NhOVl3Ul83SThSY2hlRjNsRFB6eUpJb0NaVm1ONTZ1bWt0eW5Da0tNbjRLY3BuN21hZFRlR2dGNmtEc3MyVzJYNVdGM2Y4OEMyZk1TeF8xZ3JaVVBTX3F2emtCRkdpSkFlOGQwVWpJQ1IyUlpVX0RnV3oydTZFOFZGTm02aF9oUVhjeVc3YWhpYVNZeWJxeFdWRHZlRmZpMi1FUEVSaVF3SXYxM2NwQ3JhRzNKYjlv?oc=5",
+   "pub": "2026-12-17 03:45",
+   "more": 1
   },
   {
-   "title": "GOBARdhan Turns Waste Into Wealth, ₹5,000 Crore Biogas Investment Set To Generate 32,000 Jobs",
-   "source": "Free Press Journal",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZWNpMlNPT2oyYUpyZWJtSEF6N1JHMVBvVFc0c0lLTEctX0NYMjZpNWVmS0JaZjRGMmdmT1J3VThFd1NTdjE2VVFXZ3Vjb2tjRnZNZXpIMFBkU1lETHpiLXZDR2Z3YUdLWW14VnlWVjRDYWpMNmtzeVRBcE9CV3NVdXZSQWRqdTNWRDhjY2MxcnZRS2RzS0RHQ3RKZVV3UWtGU3lTWE9uTnNPeXh3b0w3Z2tpTEp5N1otRFlTazR1ZWdNQ3FWZm5PLWd30gHPAUFVX3lxTFBOVzFwWDBMWElFSW5MeWFNWW9LUmI0LWlySlJyN3Qyc3ZndGF0d193ODhySUUyNG8wNmdrbmRjQ1JRcHpkUlRYZ1lmQmZxbUpLYVFWclROaE9GbkhBejBiNkxFamQtVlJyMlJ1QlpsTE9lejZHME9hZlJXX05QWGxzZWowWW1tdHU2SjVETG9jNy05a0tlZ2JqaXBza2duRDlrODdPUkM1b3o3X0VKNUZYZ3lsajJsa0Q5cGlEcmRiTTNhUG5XTmtWbXVIUjA4SQ?oc=5",
-   "pub": "2026-12-16 19:32",
-   "more": 3
+   "title": "GOBARdhan Biogas Scheme Attracts Over Rs 5,000 Crore Investment",
+   "source": "Sarkaritel.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN0QxVWFreENibmJGSmFMaTQ4bGVJejJ0VFMxR0Q5RlFpUGpRc3lMMWotT0psNzdPM0pEUWxPY3FsVVV4WnA5bkZaOGRvQlBXMzhVZmxsUUU1VnhJejNOWWd6ZVNSTmRIb25uTWRJanlfNmRqX0pWREpjX0xpTFU5YnNNU3ZYWERoeG1NNA?oc=5",
+   "pub": "2026-12-16 20:10",
+   "more": 4
+  },
+  {
+   "title": "Honeywell Launches BIOSIV CG-100 Adsorbent for Biogas Upgrading",
+   "source": "Energetica India Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0pVT2phVmcwU1d4Z202ek1UNmhQX19pTG13LWc2MFlwRHVtVHZRWkJsWGJzMUUzV2lMSHJ5bXBUUFZTWm9ocE9CZjI0MmJNMVk3OWZJRkF6Y3Y4TEN1YjFrRkgxdzZGQ3FWeDYzSl9oT0xWMFlYeVd5NzFyZmN3cmVCcHRScWhkUDdSazlfUFZyVjZmR0t5TmFvWHVuU1ZONzA0?oc=5",
+   "pub": "2026-12-16 19:49",
+   "more": 7
   },
   {
    "title": "Govt Approves Rs 993 Crore Capital Assistance for 59 Biogas Projects",
    "source": "Asianet Newsable",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR01aSEFsWGlZVl9pSlJIaElTQ2J1NUlRZmF5eWtPUTk0TEcwbXQwLWJSMm5sX1h6RmtHWVdIWGR6MDdCVGNSRW1ibUFScEhyV1ZLTDJ0T1ExakhMSDJIRFd3TzFoOXQxWVhqWGlDcGdtejNORVNTZFpNM0VWVHpRUEhOR1NkUHlRWVZYSkVVbXNaM0lfRVA1aHkza2U5cF95SHMzbklkc25CZnV5M1dBTkdOcXl6Q2RGNlk5b0l3VGoxOEpDandOdGdn0gHPAUFVX3lxTFBYbHFFSEs3M0VTQ25FbjZ6b0tLTDJlNHk2cGZzOVFjODJYeXBOZjVoRHhQald5ZnFuRmVtay0zMHJMOUZHalJYRjRGYmdyLVUxTDVvbkY5bnp6TGJiQ25oLXBOeUt4emJ1S0w3S1VXdWd6aDlVLVJmUWFDVTVqMWE5d3hNU3hsRmtCTWpKNVlNWExZRnE5RUJ2ZFhJTGVMc2pGMTBfS09OMW1ISzBaeDRLQ0tObG1RSTY0OVNoU2RzVFg3YlFKcW1oSUgxNUhGNA?oc=5",
    "pub": "2026-12-16 19:00",
-   "more": 9
+   "more": 10
+  },
+  {
+   "title": "EnviTec Biogas AG (ETG.MU) Analyst Insights, Price Targets & Recommendations - Yahoo Finance",
+   "source": "Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16NnRubkVHZnJGeElVb0JmT1RkSVhWS3JLWHBrSXJTczl0d2dQZGk5d21KdW91bWEzRGhpQzZpSmlYd1hIZ3d1T0xMb0VBUEVUTEJ2dDhtc2VHSV9mY2dsd3ltemxtWVBtbUlV?oc=5",
+   "pub": "2026-12-16 17:17",
+   "more": 2
   },
   {
    "title": "Danish biomethane plant earns EU’s first Bio-CCS carbon removal certificates",
    "source": "Bioenergy Insight Magazine",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZnRMa0RTb2RDT0wxNjNKTGFuZE00OHR1cHVsNVRLZXd0b0toOUtZZWV5YUduYUpDczUwX3NHTHgwdVBGNmlhQ2s1WTE4LU5xT3ZiZkY0VWdQU3dDdWZlSDZ4eV84TDJGWkFhd1ZaRV9GSUtIUUxMVFljTDl4TGRTa3U2M21RSzEwU21IMmQzTi1UQm1LU1ROSTd1aERGd09qUGJjazZqTFg2UE80cTFaMkRR?oc=5",
    "pub": "2026-12-16 15:57",
-   "more": 3
+   "more": 4
   },
   {
    "title": "Waga Energy to build landfill RNG plant in Dalton, Georgia",
@@ -84,32 +76,18 @@
    "more": 0
   },
   {
-   "title": "International Biogas CONGRESS & EXPO",
-   "source": "European Biogas Association",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcW5DQWxDVjF6ZXFjTWROb19OVldSLUw5QzBsYnFDMjFUX3ltMU8xUmF5ajRxTlBnWXRET0NUZmZHb1ZOODdJVG1CUTJ6V2xieDJjaUQ4aDAwYVlFb18wUjNtV05raHJYT3ljT041QW1pNU94RWhxaDYzQU9SRWlLRWFB?oc=5",
-   "pub": "2026-12-16 00:32",
+   "title": "KEPCO opens Korea's first plant to turn agricultural waste into biogas",
+   "source": "The Korea Times",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGdMOUo5YUNpVDdBd1dvTkpnYTJKbDREMXdiaUFQd1h4d2ZaUEdmQjJVODQwakhSYWdobDQ1QllNZHRRRS1iRG8wTVV2T195QWJudXIwR2RQU1dIWUJPMllGRDhjMVhLTkxsQnlibVFTbjYzMWJKaWNBVHpoZzYxbXFHMWtFdks1aDcwZy1qT0ExRmF2N1dJbDR5b19DeFA5X25saW1vQWo5WW04SXNLZ0hRYkFGR0tWclB2OVZKbk5TTnNN0gHKAUFVX3lxTE81eW5DT2dEaEtqWFA2dDhCVWY1SHBpbE1kbUFwaVlMUzItRldTeV90Vm54cnNGME4xSFFqbEhtY0ROa2lMSjdrSGxHc3NWQm9ZQUtsUVhJRWNLeHBXM19QampwaEZfTXhtd25EM3VxZXQxQ3ljamFxN3lOMGEtZGxoTmU1Q284SVViVW1haTFmMjN0R1lnVldnc1hGbVdRMTVPQTVXaHpYeEVIa3RxZ0FlT3ZreXI4TWVKS2RuQXdWaWlQcVBicmhBckE?oc=5",
+   "pub": "2026-12-16 12:24",
+   "more": 7
+  },
+  {
+   "title": "Peaks Renewables acquires Laurel Ridge renewable natural gas plant in Kentucky",
+   "source": "energynews.pro",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkQ1Yy1HTzFsUGc2d1JDN3JyN05QZmpYenhqZjRDR1BFWTUtb3gydDlWc1R1YlZOdm5fdmF4aTdSWUZMeU1aa1FDQmd4bDBSLTRPaTlxN3VCQjRUY3hlVWxVWVE4SDEwMmwzdWdEYW5pSkxtVTZvSFE2djhBLTRYeXZJanNmQWJ6ODNGSmZjTTFSQ2hFSkR5emNyamU5ZjJRSmRjR0lOcw?oc=5",
+   "pub": "2026-12-16 11:17",
    "more": 1
-  },
-  {
-   "title": "Canada commits C$89m to clean hydrogen and renewable gas projects",
-   "source": "gasworld",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUTBDZEJWOWVXUnl2S3B6U3daeDFFMkVrZER3WDlTUFFsSXRpN1lCSDJLbVZkeVp6eWV0dUx0VkFOME9DWmQxbGJGeFZxei03N0JPeWx3RGY0RjdDeURTQzVDWlZqcUQ5bXo4eENCVmV0eHpaTDE5bkdUbWNVN05JdEliU25QaFNXUFFVSXFxUjB6aHdBMUwxWFpUSGdhNXYyMmtxRURiaTRjRS1YX0loMG13?oc=5",
-   "pub": "2026-12-16 00:31",
-   "more": 1
-  },
-  {
-   "title": "Italgas connects its twenty-second biomethane plant to its network in Porto Tolle",
-   "source": "www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcWhnVi1vVXZMVDBBSUpNdmFYWFpzZjRGVWJBYWVXcmZHUjV0R2x0c3NnRnd3VGY1ZU1wOW1aRnJheEl4eEFMTnpmQkZxSndxMmNMRkVWWnh3SXRHY3pITXFRcEw3YmxPdEdvZG9BUGVjT0dwS0ZaX3hHZVh4UkpxZF9LUjd2bjhCRzE5ZkFFazhLNUx4Qmh5SkdSdlNaRW9VS2xqRm5MRGlwbnlxc3NRUmVTeTZNTE16VU4tQ2U1UEF2ZGtieElQbGxZbUdjUmc?oc=5",
-   "pub": "2026-12-16 00:03",
-   "more": 8
-  },
-  {
-   "title": "Divert-Produced Renewable Natural Gas Reaches Japan Through Mitsubishi Corporation Partnership",
-   "source": "Business Wire",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaFJ0aTgyYnF3QUdIMlJ0XzZBSGg4WklvN2lWNllRMFFHNnpEaGhUalNGMktidmxSRTRCT1lNQkkwQXNQWDRqVV9ITFBENVIzcE0tQno4QkV0SmZodVVYcURaREdpeGRma0RmUXp3ODZwODljcjNhY3VXc2U2Um1BbHZOSmxuUzVKWUZBbXM0Q2RRVGwzWnR5My16NkF0d3cxYzQweUtBME1lQXhYamd4dm52NUVtQ0o2VHF0Rm5ha0pNWUw2TV9qZmRWZnFkN2lJN0FKenhOYmNOX2dKNk1PdF9TdG9idw?oc=5",
-   "pub": "2026-12-15 23:22",
-   "more": 4
   }
  ]
 }
