@@ -3,23 +3,10 @@
 >> [나라장터] 용역 '바이오가스' 2026-11-28 실패: RemoteDisconnected: Remote end closed connection without response
    [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
    [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
-   [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
-   [재시도 2/2] RemoteDisconnected: Remote end closed connection without response
->> [나라장터] 용역 '하수찌꺼기' 2026-11-28 실패: RemoteDisconnected: Remote end closed connection without response
-   [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
-   [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
-   [재시도 2/2] RemoteDisconnected: Remote end closed connection without response
->> [나라장터] 용역 '분뇨' 2026-11-28 실패: RemoteDisconnected: Remote end closed connection without response
-   [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
-   [재시도 2/2] RemoteDisconnected: Remote end closed connection without response
->> [나라장터] 용역 '유기성' 2026-11-28 실패: RemoteDisconnected: Remote end closed connection without response
-   [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
 >> [나라장터] 수도권 유기성 용역·공사 0건, 낙찰 후보 0건 (처음 모으기 420/21일)
    [재시도 1/3] RemoteDisconnected: Remote end closed connection without response
+   [재시도 2/3] RemoteDisconnected: Remote end closed connection without response
 >> [순환자원 API] 전자입찰 4000건·수의견적 1000건 중 수도권 유기성 0건 + 1건
-   [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
-   [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
-   [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
    [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
    [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
 >> [첨부 확인] 대상 32건 → 예상물량 확인 0건, 취소공고 26건
