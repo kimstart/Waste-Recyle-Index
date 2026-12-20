@@ -1,54 +1,54 @@
->> [plastic] 수집 범위 국내 47시간 / 해외 72시간
+>> [plastic] 수집 범위 국내 58시간 / 해외 72시간
    [국내] '폐플라스틱' 11건
-   [국내] '재생원료 플라스틱' 2건
-   [국내] '재생플라스틱' 7건
-   [국내] '플라스틱 재활용' 15건
+   [국내] '재생원료 플라스틱' 4건
+   [국내] '재생플라스틱' 8건
+   [국내] '플라스틱 재활용' 18건
    [국내] '페트 재활용' 3건
    [국내] '열분해유' 3건
    [국내] '화학적 재활용' 0건
    [국내] '폐비닐' 2건
    [국내] '재생원료 사용 의무' 1건
-   [국내] '플라스틱 협약' 2건
+   [국내] '플라스틱 협약' 3건
    [국내] '순환경제 플라스틱' 9건
-   [국내] '재활용 선별장' 0건
+   [국내] '재활용 선별장' 실패: HTTPError
    [국내] 반복 소재어: ['환경']
    [해외] 'rPET' 3건
-   [해외] '"recycled PET"' 10건
-   [해외] '"chemical recycling"' 19건
+   [해외] '"recycled PET"' 7건
+   [해외] '"chemical recycling"' 14건
    [해외] '"plastic pyrolysis"' 3건
-   [해외] '"recycled content" plastic' 18건
+   [해외] '"recycled content" plastic' 16건
    [해외] '"plastics treaty"' 6건
-   [해외] '"recycled polypropylene"' 8건
-   [해외] '"plastic recycling"' 15건
-   [해외] 'PPWR recycled' 10건
-   [해외] '"recycled plastic" prices' 11건
-   [해외 전문지] plasticsnews.com 34건
-   [해외 전문지] plasticstoday.com 55건
-   [해외 전문지] packaginginsights.com 13건
-   [해외 전문지] resource-recycling.com 14건
-   [해외 전문지] recyclingtoday.com 28건
-   [해외 전문지] recyclinginternational.com 9건
+   [해외] '"recycled polypropylene"' 6건
+   [해외] '"plastic recycling"' 14건
+   [해외] 'PPWR recycled' 8건
+   [해외] '"recycled plastic" prices' 6건
+   [해외 전문지] plasticsnews.com 28건
+   [해외 전문지] plasticstoday.com 65건
+   [해외 전문지] packaginginsights.com 8건
+   [해외 전문지] resource-recycling.com 12건
+   [해외 전문지] recyclingtoday.com 27건
+   [해외 전문지] recyclinginternational.com 8건
    [해외 전문지] sustainableplastics.com 0건
-   [해외 전문지] euwid-recycling.com 6건
-   [해외 전문지] packagingeurope.com 19건
-   [해외 전문지] packaging-gateway.com 16건
-   [해외 전문지] letsrecycle.com 15건
-   [해외 전문지] icis.com 10건
+   [해외 전문지] euwid-recycling.com 5건
+   [해외 전문지] packagingeurope.com 18건
+   [해외 전문지] packaging-gateway.com 12건
+   [해외 전문지] letsrecycle.com 14건
+   [해외 전문지] icis.com 8건
    [해외 RSS] Recycling Today 5건
-   [해외] 전문지 외 제외: Asia Food Journal, Business Insider, ChemEngOnline, EurekAlert!, Hortidaily, Materia Rinnovabile | Renewable Matter, Mena FN, New Age BD, Packaging News, PrintIndustry.news, Vietnam.vn, Vox Markets, Yahoo, ZME Science, 아시아경제
->> [plastic] 국내 55건 → 12건, 해외 327건 → 8건
+   [해외] 전문지 외 제외: Asia Food Journal, Business Insider, ChemEngOnline, EurekAlert!, Herald.Wales, Hortidaily, Mena FN, New Age BD, Packaging News, PrintIndustry.news, Vietnam.vn, Vox Markets, Yahoo, ZME Science, edhat, 아시아경제
+>> [plastic] 국내 62건 → 12건, 해외 293건 → 7건
+   - [비건뉴스] 바젤협약 작업반, 다회용 포장용기 도입 지원 제안
+   - [위키트리] 플라스틱처럼 재활용품인 줄 알았는데…다 쓴 고무장갑, 이렇게 버려야 합니다 [위키꿀팁]
+   - [비건뉴스] 폐납축전지 플라스틱, 세척·용융 거쳐 새 케이스로
    - [비건뉴스] 유리섬유 폐플라스틱의 광물 성분, 시멘트 클링커로
    - [경기남부저널] [시리즈 238·특집] 용인시, 폐비닐 처리용역 8억7천만 원…6개 업체만 입찰 허용, 반복되는 특정 업체 수주 구조는 적정한가
    - [뉴스컬처] [NC전시관] 버려진 플라스틱이 미래의 지층이 된다면
-   - [비건뉴스] EU, 재생 플라스틱을 제품 원료로 인정할 공통 기준 마련
-   - [비건뉴스] 유럽 일회용 플라스틱 컵 1인당 96개, 용기 소비 감소세 뚜렷하지 않아
    - [서울Pn] 페트병 재생원료 품질, 국가표준(KS) 시험방법으로 확인한다
    - [서울Pn] 식품용 투명 폐페트병을 재활용한 식품용기 제1호 탄생 임박
    - [서울Pn] 순환경제 실현을 위해 환경부-공군 협력 강화
-   - [서울Pn] 플라스틱 오염 종식, 전 세계 협력 선도… 국제사회에 순환경제 실천 행동구상 제시
+   - [인천매거진] 50년 난제 풀었다...대기 중 CO₂ 빨아들여 ‘충격 흡수 플라스틱’ 제조
    - [서울Pn] (설명자료)정부는 해외 플라스틱 수입을 검토한 바 없음(3.15일 한국경제TV 「정부, 폐플라스틱 거래 플랫폼 만든다」 보도에 대한 설명)
    - [워크투데이] [Editor Pick] 공기 중 CO₂로 만든 신소재 플라스틱
-   - [CNB뉴스] 한샘, 폐플라스틱 활용 ‘업사이클링 안심키링’ SNS 이벤트 진행
    - [Plastics News] LyondellBasell fire clouds PE, PP price outlook
    - [ChemAnalyst] US R-PET Prices Stabilize in December After November Decline Despite Weakening Virgin PET Market
    - [ChemAnalyst] Rotterdam, Antwerp and Chemelot Launch Europe’s First Circular Plastics Hub
@@ -56,50 +56,49 @@
    - [Plastics News] Litter study shows impact of Canada’s ban on single-use plastics
    - [Packaging Europe] Henkel hosts first Flexible Packaging Experience Day focused on PPWR
    - [Plastics News] Recycled HDPE prices: Unwrapping November’s mixed results
-   - [Packaging Europe] How will the Circular Economy Act affect the PPWR?
-   [요약] 11/12건
+   [요약] 12/12건
 >> data/news_plastic.json, history/news_plastic_20261220.json 저장
->> [biogas] 수집 범위 국내 47시간 / 해외 72시간
+>> [biogas] 수집 범위 국내 58시간 / 해외 72시간
    [국내] '바이오가스' 1건
-   [국내] '바이오메탄' 0건
+   [국내] '바이오메탄' 1건
    [국내] '바이오가스 생산목표제' 0건
-   [국내] '유기성폐자원' 1건
-   [국내] '음식물류폐기물 바이오가스' 1건
-   [국내] '가축분뇨 바이오가스' 1건
-   [국내] '혐기성소화' 0건
+   [국내] '유기성폐자원' 0건
+   [국내] '음식물류폐기물 바이오가스' 0건
+   [국내] '가축분뇨 바이오가스' 0건
+   [국내] '혐기성소화' 1건
    [국내] '하수슬러지 바이오가스' 0건
-   [국내] '바이오가스화시설' 0건
-   [국내] '음식물쓰레기 처리' 1건
+   [국내] '바이오가스화시설' 1건
+   [국내] '음식물쓰레기 처리' 0건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 30건
-   [해외] 'biogas' 70건
-   [해외] '"renewable natural gas"' 16건
-   [해외] '"anaerobic digestion"' 실패: HTTPError
-   [해외] 'biomethane price' 8건
+   [해외] 'biomethane' 23건
+   [해외] 'biogas' 60건
+   [해외] '"renewable natural gas"' 14건
+   [해외] '"anaerobic digestion"' 13건
+   [해외] 'biomethane price' 7건
    [해외] '"guarantees of origin" biomethane' 0건
-   [해외] 'biomethane grid injection' 5건
-   [해외] 'RNG landfill gas' 4건
-   [해외 전문지] bioenergy-news.com 13건
-   [해외 전문지] gasworld.com 16건
+   [해외] 'biomethane grid injection' 2건
+   [해외] 'RNG landfill gas' 1건
+   [해외 전문지] bioenergy-news.com 9건
+   [해외 전문지] gasworld.com 12건
    [해외 전문지] endswasteandbioenergy.com 1건
    [해외 전문지] argusmedia.com 0건
-   [해외 전문지] qcintel.com 23건
-   [해외 전문지] biomassmagazine.com 11건
+   [해외 전문지] qcintel.com 2건
+   [해외 전문지] biomassmagazine.com 8건
    [해외 전문지] europeanbiogas.eu 0건
    [해외 전문지] biogasworld.com 0건
    [해외 전문지] montelnews.com 1건
    [해외 전문지] wastedive.com 4건
->> [biogas] 국내 5건 → 1건, 해외 202건 → 10건
-   - [서울Pn] (참고) 환경부 장관, 재생에너지 활성화 위해 국내 최대 규모 바이오가스 생산시설 방문
+>> [biogas] 국내 4건 → 1건, 해외 157건 → 10건
+   - [비건뉴스] 바이오가스 발전기 열로 소화조 데우는 이유
    - [Daily Express Malaysia] IEM Sabah backs DBKK’s biogas, WTE initiatives
+   - [Bioenergy Insight Magazine] Future of RNG North America 2027
    - [Food Business Middle East & Africa] Malawi dairy sector goes green with Swiss-backed biogas program
    - [Biomass Magazine] Mobius Renewables completes RNG project at JBS Hyrum facility, recovering energy from industrial wastewater
    - [Haberler.com] A worker who fell into a 5-meter-deep biogas pit in Çorlu, Tekirdağ died.
    - [Bioenergy Insight Magazine] EU HarvRESt project shows biogas and solar can share farmland
    - [Utilities Middle East] Oman landfill biogas: Veolia and be’ah start two plants generating 8.76GWh a year
    - [Container News] Port of Amsterdam’s transition fund awards for biogas facility improvement
-   - [Bioenergy Insight Magazine] India backs 59 biogas projects with €101 million in capital support
-   - [Bioenergy Insight Magazine] KEPCO opens South Korea’s first dry AD biogas plant
-   - [Indian Chemical News] Honeywell launches new adsorbent to boost India’s compressed biogas production
+   - [Biomass Magazine] Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading
+   - [Petromindo] PGN opens its gas network to biomethane
    [요약] 1/1건
 >> data/news_biogas.json, history/news_biogas_20261220.json 저장
