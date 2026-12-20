@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 23:58",
+ "updated": "2026-12-20 09:35",
  "backfilled": true,
  "focus": [
   "화성",
@@ -32,6 +32,121 @@
    "pre_unit": "",
    "url": "https://www.re.or.kr/bid/viewBidAdPage.do?bidAdNum=20261217013&bidTimeNum=0",
    "detail_ok": 2
+  },
+  {
+   "id": "esti:20261219005",
+   "src": "순환자원정보센터(수의)",
+   "no": "20261219005",
+   "ord": "0",
+   "title": "2027년 당진시 재활용선별품 백색병 매각 수의계약 견적 제출공고( 단가계약)",
+   "org": "당진시청",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "open": "2026-12-24",
+   "status": "입찰중",
+   "kind": "수의견적 (매각/최고가)",
+   "cat": "재활용품 일괄",
+   "region": "기타",
+   "city": "",
+   "qty_kg": 50000.0,
+   "price_type": "단가입찰",
+   "pre_raw": "예정가격 미설정원",
+   "win_raw": "",
+   "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20261219005",
+   "detail_ok": 2,
+   "pre_unit_price": null
+  },
+  {
+   "id": "esti:20261219004",
+   "src": "순환자원정보센터(수의)",
+   "no": "20261219004",
+   "ord": "0",
+   "title": "2027년 당진시 재활용선별품 녹색병 매각 수의계약 견적 제출공고(단가계약)",
+   "org": "당진시청",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "open": "2026-12-24",
+   "status": "입찰중",
+   "kind": "수의견적 (매각/최고가)",
+   "cat": "재활용품 일괄",
+   "region": "기타",
+   "city": "",
+   "qty_kg": 17000.0,
+   "price_type": "단가입찰",
+   "pre_raw": "예정가격 미설정원",
+   "win_raw": "",
+   "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20261219004",
+   "detail_ok": 2,
+   "pre_unit_price": null
+  },
+  {
+   "id": "esti:20261219003",
+   "src": "순환자원정보센터(수의)",
+   "no": "20261219003",
+   "ord": "0",
+   "title": "2027년 당진시 재활용선별품 갈색병 매각 수의계약 견적 제출공고(단가계약)",
+   "org": "당진시청",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "open": "2026-12-24",
+   "status": "입찰중",
+   "kind": "수의견적 (매각/최고가)",
+   "cat": "재활용품 일괄",
+   "region": "기타",
+   "city": "",
+   "qty_kg": 111000.0,
+   "price_type": "단가입찰",
+   "pre_raw": "예정가격 미설정원",
+   "win_raw": "",
+   "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20261219003",
+   "detail_ok": 2,
+   "pre_unit_price": null
+  },
+  {
+   "id": "esti:20261219002",
+   "src": "순환자원정보센터(수의)",
+   "no": "20261219002",
+   "ord": "0",
+   "title": "2027년 당진시 재활용선별품 요구르트병 매각 수의계약 견적 제출공고(단가계약)",
+   "org": "당진시청",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "open": "2026-12-24",
+   "status": "입찰중",
+   "kind": "수의견적 (매각/최고가)",
+   "cat": "재활용품 일괄",
+   "region": "기타",
+   "city": "",
+   "qty_kg": 5000.0,
+   "price_type": "단가입찰",
+   "pre_raw": "예정가격 미설정원",
+   "win_raw": "",
+   "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20261219002",
+   "detail_ok": 2,
+   "pre_unit_price": null
+  },
+  {
+   "id": "esti:20261219001",
+   "src": "순환자원정보센터(수의)",
+   "no": "20261219001",
+   "ord": "0",
+   "title": "2027년 당진시 재활용선별품 PE 매각 수의계약 견적 제출공고(단가계약)",
+   "org": "당진시청",
+   "start": "2026-12-22",
+   "end": "2026-12-24",
+   "open": "2026-12-24",
+   "status": "입찰중",
+   "kind": "수의견적 (매각/최고가)",
+   "cat": "PP·PE",
+   "region": "기타",
+   "city": "",
+   "qty_kg": 40000.0,
+   "price_type": "단가입찰",
+   "pre_raw": "예정가격 미설정원",
+   "win_raw": "",
+   "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20261219001",
+   "detail_ok": 2,
+   "pre_unit_price": null
   },
   {
    "id": "re:20261218009:0",
@@ -20996,11 +21111,11 @@
    "qty_kg": 190000.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "380원/kg",
+   "win_raw": "100원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20251212002",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 380.0
+   "win_unit_price": 100.0
   },
   {
    "id": "esti:20251212001",
@@ -21089,11 +21204,11 @@
    "qty_kg": 120000.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "185원/kg",
+   "win_raw": "30원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20251211004",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 185.0
+   "win_unit_price": 30.0
   },
   {
    "id": "esti:20251211003",
@@ -29015,11 +29130,11 @@
    "qty_kg": 95160.0,
    "price_type": "총액입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "35018880원",
+   "win_raw": "28548000원",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20250902001",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 368.0
+   "win_unit_price": 300.0
   },
   {
    "id": "re:20250902011:0",
@@ -29398,11 +29513,11 @@
    "qty_kg": 93730.0,
    "price_type": "총액입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "23151310원",
+   "win_raw": "16599583원",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20250829004",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 247.0
+   "win_unit_price": 177.1
   },
   {
    "id": "esti:20250829001",
@@ -42234,11 +42349,11 @@
    "qty_kg": 150380.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "120원/kg",
+   "win_raw": "180.1원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20241216004",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 120.0
+   "win_unit_price": 180.1
   },
   {
    "id": "esti:20241216003",
@@ -48832,11 +48947,11 @@
    "qty_kg": 35810.0,
    "price_type": "총액입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "14324000원",
+   "win_raw": "500원",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20240820001",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 400.0
+   "win_unit_price": 500.0
   },
   {
    "id": "re:20240819004:0",
@@ -56131,11 +56246,11 @@
    "qty_kg": 49100.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "233원/kg",
+   "win_raw": "316원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20231214005",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 233.0
+   "win_unit_price": 316.0
   },
   {
    "id": "esti:20231214004",
@@ -56179,11 +56294,11 @@
    "qty_kg": 69700.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "315원/kg",
+   "win_raw": "510원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20231214003",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 315.0
+   "win_unit_price": 510.0
   },
   {
    "id": "esti:20231214001",
@@ -57232,11 +57347,11 @@
    "qty_kg": 50000.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "220원/kg",
+   "win_raw": "250원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20201118006",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 220.0
+   "win_unit_price": 250.0
   },
   {
    "id": "esti:20201118005",
@@ -57256,11 +57371,11 @@
    "qty_kg": 183000.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "263원/kg",
+   "win_raw": "160원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20201118005",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 263.0
+   "win_unit_price": 160.0
   },
   {
    "id": "esti:20201028007",
@@ -57854,10 +57969,10 @@
    "qty_kg": 50000.0,
    "price_type": "단가입찰",
    "pre_raw": "비공개 진행원",
-   "win_raw": "30원/kg",
+   "win_raw": "40원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20200320002",
    "detail_ok": 2,
-   "win_unit_price": 30.0
+   "win_unit_price": 40.0
   },
   {
    "id": "esti:20200320001",
