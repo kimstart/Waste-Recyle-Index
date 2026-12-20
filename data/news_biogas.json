@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 21:34",
+ "updated": "2026-12-20 10:09",
  "domestic": [
   {
    "title": "(참고) 환경부 장관, 재생에너지 활성화 위해 국내 최대 규모 바이오가스 생산시설 방문",
@@ -8,23 +8,36 @@
    "pub": "2026-12-18 11:18",
    "more": 0,
    "summary": "▷ 가축분뇨, 음식물 쓰레기의 에너지화를 통한 자원순환·탄소중립 정책 실현 해당 시설은 가축분뇨를 투입하는 바이오가스 생산 시설 중 국내 최대 규모(일일 처리용량 950톤)의 시설로, 아산시에서 발생하는 가축분뇨(420톤/일)와 음식물류 폐기물(530톤/일)을 통합 처리하고 있다. 2015년부터 가동 중이며, 생산된 바이오가스는 도시가스와 발전용 연료 등으로 활용되어 지역사회에 공급되고 있다."
-  },
-  {
-   "title": "한전, 국내 최초 건식 바이오가스 실증 플랜트 준공",
-   "source": "가스신문",
-   "link": "https://www.gasnews.com/news/articleView.html?idxno=128265",
-   "pub": "2026-12-18 10:45",
-   "more": 0,
-   "summary": "한국전력(사장 김동철, 이하 한전)이 지난 12월 15일 나주 신사업기술연구소에서 기후테크 기업 그리네플, 롯데건설과 공동 구축한 국내 최초‘건식 혐기소화 바이오가스 실증 플랜트’ 준공식을 개최했다. 생산 직후의 바이오가스는 주로 메탄(50~70%)과 CO2(30~50%)로 구성되며, 소량의 황화수소와 수분이 포함되어 있다."
   }
  ],
  "overseas": [
+  {
+   "title": "IEM Sabah backs DBKK’s biogas, WTE initiatives",
+   "source": "Daily Express Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWRWWjNkMTFTZm5oZ3BpR2NiNGtTUUw0SFJZX0o2cW5iMGpjQ0Y4Z1JNcWltaU1sUkFiYTNaQlBnTE5DQU5YM3E5NTN1MEdVMElFTmFyMTJuWnh0RllrU2wzY1RKbVR6N3BNZWVqaWJUOEdhdGdPZk5fU0dqZ3F3M1Jma2pFQWYtck1TbGhoZFpvU2Jk?oc=5",
+   "pub": "2026-12-19 14:30",
+   "more": 0
+  },
+  {
+   "title": "Malawi dairy sector goes green with Swiss-backed biogas program",
+   "source": "Food Business Middle East & Africa",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjZsMlVjMlE2dzRTODZJV1RzMmFnTmg2SGZYTHRQbFVSTVp3c21CblFYYmNXYXU4N2prN2F4dWFyMFVvMkRWNHhsZ25UYXc1YTJQWGE1SkFMZlJWZWlndlc2aV9MU0ZCVS15dkVFLUlUZUdIaW1Qb0ZMd18xRTZ2VHdSYl9vM1JhczcwQlpEd3pydkVjX0s2RjA3THA?oc=5",
+   "pub": "2026-12-19 03:47",
+   "more": 0
+  },
   {
    "title": "Mobius Renewables completes RNG project at JBS Hyrum facility, recovering energy from industrial wastewater",
    "source": "Biomass Magazine",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTmYwTFREaXZzRW1iY0lWcGlyTEZxX1RySVAza1dYNkluWWRPUUxaWVRwS25OaTRra2pxWkxEOGRtVFc4MGRMb1BRVXktVUVaSjViaEhTelBKeEVHM1lsUW9LWFZRUkUxX1ptSktPMzBaWVZWY2dGRnQtWGltMnplRzZuUjBrVTl0OHlVcVhwd1U4dENtaURQWmR2ZVp3Yll2bzNXZVB1UWFDS0RFU3U1ODV0WDN1cEJvQUxUQXZYWldWRWIzbGNzM1g1d25kX1hNa1ByNFZFN1RUd2M?oc=5",
    "pub": "2026-12-19 02:49",
    "more": 1
+  },
+  {
+   "title": "A worker who fell into a 5-meter-deep biogas pit in Çorlu, Tekirdağ died.",
+   "source": "Haberler.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS2pSYTlWTEo3bnNFcHo5aTBiQjhmVTE0bHZpUExGVjBJV1gxNm9hUWp2MzJLOHlQLXhjeW1WWXNQY0pFMW9KRmx1UU0xOGNBVTZWMkt4bTM5alJhMHktamdXSGhhQXRKdTVwT0VubDRTbF9BbmxFTjc0ZFhaaENVM2hKR3RUU0lu?oc=5",
+   "pub": "2026-12-18 22:17",
+   "more": 0
   },
   {
    "title": "EU HarvRESt project shows biogas and solar can share farmland",
@@ -41,6 +54,13 @@
    "more": 0
   },
   {
+   "title": "Port of Amsterdam’s transition fund awards for biogas facility improvement",
+   "source": "Container News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUZXZUI1cjR4dkl2VW9QRDJuUTBRWVFzQ1E3dXFERjk5eTQycWFsd2cyd1Q5MXpQRURMM0FKcUhKQlBPVkVsY25XM05Oa2N4QzVUSlh5cWcxY2hUaFVzT284VlVndDhsRloyMjlVV0paY3lwZ3JYc01MVl9nMVh5cXc2VEE0ZmczaGZPaVlkZU1jTlVRcWRIbkhVX2RSV216R0FN?oc=5",
+   "pub": "2026-12-18 09:23",
+   "more": 2
+  },
+  {
    "title": "India backs 59 biogas projects with €101 million in capital support",
    "source": "Bioenergy Insight Magazine",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRERzNW13TlIzZjR3OTVGNnhVMmhqN0c3YmdPdV9OdmcyellRLVNFd1pWc2hNVjVqUXFMUGxmeE5YUnBnMGRRdVR5cmJ4cGR2NkUzR3B0dnA4U1p1elJiM0liX1ptNnlyV3NTQ2NSdnVWTmpEVzF0Slp4UVBMVXQ2U1JMQkl2MWVXN0U0Q1BXejhsbTFmMlVUTFhCZ1hfWi1kRUhpTTd0OA?oc=5",
@@ -52,42 +72,14 @@
    "source": "Bioenergy Insight Magazine",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGc2emhKa2NtLWUwa1I0Ylg5MHhVSThHMUxDeUMtakRwX0daVVdLUGRoSndYcXlJekN5TDV3YzFwOHFGNU13NFk0dFZ6bmFySWtNOG0zMTduX18taTBEQmNCLVMyWGVLLWtzR1c0TWhLemRUd0FIQmJzYTJseGdudTZiNjJNMWl3eDg5dlRMZ1A?oc=5",
    "pub": "2026-12-17 18:07",
-   "more": 1
+   "more": 0
   },
   {
-   "title": "OPAL Fuels and Waste Pro announce strategic partnership to expand RNG and CNG fueling infrastructure",
-   "source": "Biomass Magazine",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaG0xMWpLQnI0ZFRpMDNFS1c1YVQ3N1VrNjV6d2NhOVl3Ul83SThSY2hlRjNsRFB6eUpJb0NaVm1ONTZ1bWt0eW5Da0tNbjRLY3BuN21hZFRlR2dGNmtEc3MyVzJYNVdGM2Y4OEMyZk1TeF8xZ3JaVVBTX3F2emtCRkdpSkFlOGQwVWpJQ1IyUlpVX0RnV3oydTZFOFZGTm02aF9oUVhjeVc3YWhpYVNZeWJxeFdWRHZlRmZpMi1FUEVSaVF3SXYxM2NwQ3JhRzNKYjlv?oc=5",
-   "pub": "2026-12-17 03:45",
-   "more": 1
-  },
-  {
-   "title": "EnviTec starts Belgian biomethane production alongside CO2 recovery",
-   "source": "gasworld",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHhldFNycDRVM19TY3lfS2hKOEFzU2h6akNUem1XdWNnalotMWFrWGhVcjR3b2hPLWVoUUNrRTVEM0ZnUl9WUWFpZV9QbkM4S2dZOWN6OW9GLUZTQ0Y3OFo3QXpCRTY5NTZZQmg2WE82RGoyRkF6WTM4VFlwTU01MDk3VFd4Nnd0VC1vTXdsYlVpdHAwdTJlRElNaFJ0ZWd4aEJnY0ZJUEZuLUNWc2owSzV3eWxmdw?oc=5",
-   "pub": "2026-12-17 01:14",
-   "more": 2
-  },
-  {
-   "title": "Honeywell launches biogas-upgrading adsorbent, eyes India's CBG market",
-   "source": "ET Manufacturing",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbjBtYU00WVZ5X1NianVndzBaRWpwb002QTdHX0JKMnZCZnFJZ1dXTXA0UV8yUFItNDQyeVQ3WUJ0OGc5S3lDRGxwRjA4SlRmUWVUV29QZFZ6SjZ2QzI5YzRDY013ZWZvR2l5Q3FYeHQyakY5eVRoT1A5RmZjMW9JbmpURG40NlpGcmZNcGU4VW1KQTV6dWp6NzFFdDJkaFJsUUpHQXkxbGZPOHZtYjJjcGJoYlNzdXpieUx4UTI3dEd6LW9vNkd4V1FiYVBtMEF4b0hIeGNuZGLSAd4BQVVfeXFMTUJSNzVJbGNGSDBkWVR4SVNsaDNwbC1VdzBpX0VINWwtVy03MlRwTVdFOXBDWXRSYy1HenZLNTZuNzlWOVZwWnNJcS1xTDFJaTRHbE5nU3cxeVNRM1JfMExxeEVFVEswWVpzeEZyeUVaMmx5MDkwNWRMaGNqbnVHYzhLcXlfejJnODdCNVMwa0ZtejY1RWtZNnNSVkFDQ0pzVm1KRzVTQmNva1NKLXNUdDdHb2wtUnpJbjhmaDg5S1ZZeHVhOGhYcFd4eU9xZFVLVGlFdFllNnRNTUxoVmd3?oc=5",
-   "pub": "2026-12-17 00:41",
-   "more": 7
-  },
-  {
-   "title": "Brazil Issues Its First Biomethane Origin Certificate",
-   "source": "ESG News",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtaGJpanY2N3VLWEItYW54d1ZkZU1uc1lCM09kajM1bk83cUF5RmtNZy1KeTVEZ19jVklxcnk3V2pMcXd1dHJWdXB6ZENiQjUyRDhGZmJPQ0ZBNE05ZFdJcjZ3aXZRUQ?oc=5",
-   "pub": "2026-12-16 23:30",
-   "more": 3
-  },
-  {
-   "title": "What is India's GOBARdhan scheme? Govt clears Rs. 993 crore for 59 biogas projects, 32,000 jobs expected across 13 states",
-   "source": "Indiablooms",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUmNnUy0zclJCUFF5aHpEWUk1TUVRaHJIa2dGdF9aaUswd1JqTWwyNHdpeFpHbnJxb3IxdG1ZNjJlWFBGVDFCSXJtUGFlTXpVMTJ0aUU0dC1XRnFQMC1VN2dGTHNLd3h4bmd1R25oRE83eHRFZEZON3JBWHBNclNJZF9vQ1VmSnlJWE8zTHpQU2Fxa1NqWkRUTFg4Q1Y4alhBRV9HSnJkeHdMQjhlTVlCVE15bWdqTEFlQUNvRUtXQlFqSDh1WmVzWlBlWTB5SzNIV1R2MFZFX2EtQ19CVGZsSHR5OWFQZlJkeVZKZ3MyR2xSZw?oc=5",
-   "pub": "2026-12-16 21:37",
-   "more": 9
+   "title": "Honeywell launches new adsorbent to boost India’s compressed biogas production",
+   "source": "Indian Chemical News",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd0l6QTJkS0ZTX1dKaHdwdVZwZVlFUUZCcWx0eDhyb0NxRF9PN2pVSHVCUVhOaFp3LXZvSFpET1RWck9zOTB4QkxZMDFhVjhJTklpTE9kOGJNdW5icm5tRHJJQmMwUlRkOVZna3F5TlRoV3FWMEpoeER6VnpSSUFMQnpXZ0RLV1pta3hhN2JtNEowYUhLSGdQT0VYREpHRks3aVlnUmhQN3VlX3FpRnlzTFFvamNTQ253TURWWEw1Y2szdU5HY005WdIBzwFBVV95cUxNam5uZVZjWUR2WVUzUDJUZEF6VklIeGYwdjdIazgwbldlMkxuaE90QzRrNlZac0JSd1lxNnFOaEkzZ0swVGJTSTFXMWw3YmV4TWZaTkJEZy15Mm9NS2ViX1BWeldqOUZoeEFwUHlITVhIcW1vY3d3UGhwMll4SXJ4b1J6NkhnUFAwNzJqaFlpUUhyc01kOGk5UU92VlpPcUFNT2dSYjRPbGUtQzRlMng2UE9BMWVlNHRpZnJCX0NMQVFXcnhjdDdnZDBfRTZ5ZU0?oc=5",
+   "pub": "2026-12-17 14:04",
+   "more": 10
   }
  ]
 }
