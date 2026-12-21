@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-20 21:40",
+ "updated": "2026-12-21 10:22",
  "domestic": [
+  {
+   "title": "농·임업 부산물…한전, 바이오가스 실증 플랜트 준공",
+   "source": "에너지타임즈",
+   "link": "https://www.energytimes.kr/news/articleView.html?idxno=71857",
+   "pub": "2026-12-20 21:55",
+   "more": 0,
+   "summary": "기존 방식보다 가스 생산량 3~4배 많고 악취·폐수 저감 가능 그동안 버려지거나 소각됐던 농·임업 부산물을 에너지원으로 활용할 수 있는 길이 열린다. 한국전력공사(사장 김동철)는 그리네플·롯데건설 등과 공동으로 국내 최초로 100kW급 건식 혐기소화 바이오가스 실증 플랜트 구축을 완료하고 지난 15일 신사업기술연구소(광주 나주시 소재)에서 준공식을 개최했다."
+  },
   {
    "title": "바이오가스 발전기 열로 소화조 데우는 이유",
    "source": "비건뉴스",
@@ -11,6 +19,13 @@
   }
  ],
  "overseas": [
+  {
+   "title": "Panchayati Raj Minister unveils ₹84L biogas plant",
+   "source": "The Tribune",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcGhRbGYtd1lIR1ZFX2ttdzlFTGNqUU9nWTRZclpVOVM2Y2hqenh3U0pfbEdxVlVJQ21hNGNhY1hFdEVDb0FMUXdya1ZNaUFfQVNZQmh1RS1aaHBGU0IxTEcydEY2SlNEVGZaeGtYd19HbktjYXMxaHFDUDRQcEtFQ0FheGpwZ2J6QTd0eURGamxXTWprd3FqRUM1VHQ4NDFwVEHSAaYBQVVfeXFMT1FreWtndGRxd1JWYnVQWWlqdWN6OURxMDFSSWNFQzR2TnBBVW9CcG1aclZMenVmOURIYnJQWmNON0E4Rkh3QnRIVElQem5KSzlDRWJBdS1uNDFFOVQzR09QX2hHWFRsZGFDeHZTV0lHN0NoQmw1bzZzRjdmQnl1Z01oMjZhVTlHcTZnejBMaURpVUZKRFYzcTVIZHptWkZkYzJ2RDJGdw?oc=5",
+   "pub": "2026-12-20 10:17",
+   "more": 0
+  },
   {
    "title": "IEM Sabah backs DBKK’s biogas, WTE initiatives",
    "source": "Daily Express Malaysia",
@@ -40,11 +55,25 @@
    "more": 1
   },
   {
-   "title": "A worker who fell into a 5-meter-deep biogas pit in Çorlu, Tekirdağ died.",
-   "source": "Haberler.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS2pSYTlWTEo3bnNFcHo5aTBiQjhmVTE0bHZpUExGVjBJV1gxNm9hUWp2MzJLOHlQLXhjeW1WWXNQY0pFMW9KRmx1UU0xOGNBVTZWMkt4bTM5alJhMHktamdXSGhhQXRKdTVwT0VubDRTbF9BbmxFTjc0ZFhaaENVM2hKR3RUU0lu?oc=5",
-   "pub": "2026-12-18 22:17",
+   "title": "Eurowind Energy gets green light for biogas plant near Hobro",
+   "source": "EnergyWatch",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6Y3JTamRBV1NFa2w5NThOX0prWUNXOW8wYkxteURQUmRNWUlEc1QyX2FlZ1hYMl81eHYyeTFsNEVkaV9CeUVLODlRM0NrcTYxOE1kREZvdjJqbWU1RmRWSzNJOGhLYnFYdk1hYjJqcThSQQ?oc=5",
+   "pub": "2026-12-19 00:00",
    "more": 0
+  },
+  {
+   "title": "Biogas waste turned into protein",
+   "source": "SLU",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOWTlDNkZmbS1qUTNfTWtpMzI3UHgzZXJjZmh5TnNROHhWa0M0Y2FuNkFNMzJEWmZzVzFPZ1VFMEhrSzNHYlIwOThIR1RvaUkzVF96S2FVOTBZSXFGMWZtM0tTdUVNZlp3UGRPUDRTb3VuUQ?oc=5",
+   "pub": "2026-12-18 20:42",
+   "more": 1
+  },
+  {
+   "title": "Honeywell launches BIOSIV adsorbent for biogas upgrading",
+   "source": "Engineering.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSzBqSkNCVmdDY1FjZUswSEh5V05IbUVqRE1neUd4VHY4eHlvZkZsQlRMUGxPcFJsMlROaFFoT2hiOEs4RVVUNG1fdXFRR2M0b04xWW9HdnVPZTJ0enB2dWFTaXhXa0paTXlEdVpsVUR6OGEtMWdlZXQxSy1LekR5MDdfNGxKNmM1VW9LalFn?oc=5",
+   "pub": "2026-12-18 18:29",
+   "more": 2
   },
   {
    "title": "EU HarvRESt project shows biogas and solar can share farmland",
@@ -54,31 +83,10 @@
    "more": 0
   },
   {
-   "title": "Oman landfill biogas: Veolia and be’ah start two plants generating 8.76GWh a year",
-   "source": "Utilities Middle East",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSaXVpVTJQRUg5TzRXU3FEMlU3cDQ3NElWSS0tT1psdEV0aXFQYTZDWW5rUlhxYXZjelREQm1LRW5PZ19vVkhBNDZUUng1LWJEekgyOTJKc0R0VUFEWDVIQWpBb1BBTDBUOUxVeA?oc=5",
-   "pub": "2026-12-18 14:15",
-   "more": 2
-  },
-  {
-   "title": "Port of Amsterdam’s transition fund awards for biogas facility improvement",
-   "source": "Container News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUZXZUI1cjR4dkl2VW9QRDJuUTBRWVFzQ1E3dXFERjk5eTQycWFsd2cyd1Q5MXpQRURMM0FKcUhKQlBPVkVsY25XM05Oa2N4QzVUSlh5cWcxY2hUaFVzT284VlVndDhsRloyMjlVV0paY3lwZ3JYc01MVl9nMVh5cXc2VEE0ZmczaGZPaVlkZU1jTlVRcWRIbkhVX2RSV216R0FN?oc=5",
-   "pub": "2026-12-18 09:23",
-   "more": 2
-  },
-  {
-   "title": "Honeywell Technologies introduces a new generation of adsorbents built specifically for lower-carbon biogas upgrading",
-   "source": "Biomass Magazine",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYjBGa1pBRzAycVp3NWRtQ2tzNkdJekpxLV82YXk1ZWJqYm5kbVJ3MVQ2VVBTYlBBTmJjaDhLWmV5Ym80SEFsTm1hOHF1ZXVmYzd1aE1RRGxPeU5ONmttaGRaYkFYcVcyRmFDNHdvUUxRaVBmZnJFeHcwOF9VSmlmclpybjdnakJRQmV6aEJaQUpYdVd3TVRYV0NUOUhDX3BoNUdSdm9PUGhaMjdLMGtIektqazhZSHRoaHZoQkpyaTdtYWhOc2NKVV9nbXJsUk5saUFrNVFYZmFtUTVYOUwxYkVkQUdPbXlDaVE?oc=5",
-   "pub": "2026-12-18 03:16",
-   "more": 4
-  },
-  {
-   "title": "PGN opens its gas network to biomethane",
-   "source": "Petromindo",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2FqTFRCbi1HNW9VcWNoeDFvdG1tTnBiWVFKeWdWdGxDalRTeUprVmYxMFQ2N2ozWlpwTEFGbmFjUEQ1dm9OTWozWEttZXItTndGcHhaZXBDTjV5YzlTbXo2R2Q2Zk9OT1pjZE5wbUM1dU8tRkRTM0NVVnN1em9WcWJUT2ttZw?oc=5",
-   "pub": "2026-12-17 22:39",
+   "title": "GOBARdhan Draws ₹50 Billion in Biogas Investments in Two Months",
+   "source": "Mercomindia.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZjBuTG0wSXdnbXB0TE9RZjcxbEYwRFJlbUpUakdSU0xMRUpmRGRRal9NSWMyb0ZOU3VxZWtuSU55bFdscHhrWDF1WUlDUFV4MDc3bGY5VzBBQ3oxWkdaUmtQTC1FRGFkVVdRWjNoT0RfVmtuV1dxcVRBaTBWekwwcXFfRkR5WlVyc3JWZWZLTDJnelFkWGNTaHZ1NA?oc=5",
+   "pub": "2026-12-18 12:55",
    "more": 1
   }
  ]
