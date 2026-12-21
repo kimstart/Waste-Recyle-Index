@@ -44,10 +44,10 @@
 >> [PRN] 2025년 표 실패: ValueError: 2025 PRN 표 없음
 >> [PRN] 2026년 표 실패: ValueError: 2026 PRN 표 없음
 >> [수집 실패] 영국 PRN: ValueError: PRN 자료 없음 → 이전 값 유지
->> [수집 성공] fx_gbp: 2026-12-18 1721.19 (이전 2026-12-17 1717.61)
+>> [수집 성공] fx_gbp: 2026-12-21 1704.64 (이전 2026-12-18 1721.19)
 >> [수집 성공] ref_bvse: 2026-10 None (이전 None None)
 >> [rPET] 국내 rPET 기사 가격 없음
 >> [수집 성공] rpet_eu_fgp: 2026-07-06 1723.0 (이전 2026-06-01 1748.0)
 >> [수집 성공] rpet_eu_prem: 2026-03-10 340 (이전 2026-02-06 500.0)
 >> [수집 성공] rpet_asia_fgp: 2026-09-21 1196.0 (이전 2026-07-17 1158.0)
->> data/plastic.json, history/plastic_20261221.json 저장
+>> data/plastic.json, history/plastic_20261222.json 저장
