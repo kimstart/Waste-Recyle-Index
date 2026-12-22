@@ -1,12 +1,20 @@
 {
- "updated": "2026-12-22 12:22",
+ "updated": "2026-12-22 23:24",
  "domestic": [
+  {
+   "title": "[기고] 생분해성 플라스틱 폐기물, 바이오가스화에서 길을 찾다",
+   "source": "울산매일 - 울산최초, 최고의 조간신문",
+   "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071931",
+   "pub": "2026-12-22 17:46",
+   "more": 0,
+   "summary": "가볍고 튼튼하며 가공이 쉬운 플라스틱은 지난 한 세기 동안 인류의 생활과 산업 발전에 크게 기여해 왔다. 그러나 사용 중에는 장점이던 내구성이 쓰임을 다한 뒤에는 환경적 부담으로 돌아왔다. 환경부 통계에 따르면 국내 생활폐기물 중 폐합성수지류 발생량 역시 2019년 약 256만 톤에서 코로나19 팬데믹 이후인 2024년 약 345만 톤으로 연평균 6.1%의 가파른 증가세를 보였다."
+  },
   {
    "title": "바이오가스 생산목표제 ‘총량 합격’…개별 이행 낙제점",
    "source": "에너지신문",
    "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230817",
    "pub": "2026-12-22 10:41",
-   "more": 1,
+   "more": 0,
    "summary": "바이오가스 생산목표제 시행 첫해인 2025년 전국 공공의무생산자의 생산량이 목표치를 초과 달성한 것으로 나타났다. 이는 생산목표량 3억5973만9259Nm³보다 1928만9221Nm³ 많은 규모로 목표 달성률은 105.36%를 나타냈다. 전국 총량 기준으로 목표를 넘어섰지만 개별 지방자치단체의 이행실적은 전체 공공의무생산자 236곳 가운데 생산목표를 달성한 곳은 93곳으로 39.4%에 그쳤다."
   },
   {
@@ -15,21 +23,42 @@
    "link": "https://www.indexbox.io/ko/store/south-korea-biogas-amine-scrubbing-systems-market-analysis-forecast-size-trends-and-insights/",
    "pub": "2026-12-22 03:25",
    "more": 0
-  },
-  {
-   "title": "한전, 국내 첫 건식 바이오가스 실증 플랜트 준공…폐자원 재생에너지사업 본격화",
-   "source": "에너지프로슈머",
-   "link": "https://www.energyprosumer.info/7018",
-   "pub": "2026-12-21 07:24",
-   "more": 0
   }
  ],
  "overseas": [
   {
+   "title": "Port of Amsterdam awards €275,000 to Renewi for biogas storage improvements",
+   "source": "Bioenergy Insight Magazine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM2FwYVNxX21BY2pIbXZkVTZlWWlaU1gtN2JCdzdlSENEMkIweXd0UFl4eHhDdkhxV3l0WnExaFYtTWFGTzhDWWY0dU1KMko3dlJfdEVXSURrblcwWGNmdFZaSnluNHJob0lMZ3Azb0JSdkhVc0FzRThQVjdXcER5NTFKcUFMVG1MbmItUC1BSmFxZDdpWjRuMGpsUVhaNW5IOEhNR18tU2FhZTI0OWFuXw?oc=5",
+   "pub": "2026-12-22 19:29",
+   "more": 0
+  },
+  {
+   "title": "Reliance's ₹15,000 Crore Biogas Bet Is About More Than Renewable Energy. Ambani Wants A Piece Of India's Next Fuel Market, But There Is A Catch",
+   "source": "Inventiva",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdUdSUVRhVEdkNGdFbGl1ZlBUbzQ0Y0F3SWpKeFNlQ3hpRk1WczU2MzJlNXhsVU56bkNlWGNYWkswSUd0c2RWc0kzcTFCQkgyMDJlWUFyQm1NS1AyNVY1NW1xdmRiNDFKUUNfcXhPVGRMdTU3Y1ZwTWpWTHcwd3VYb1ZTS2h3aV9tTzBXcW1oSkx3LXFtTDhzRFhlOWFwRG5HSEVhRVpaSjZ1UnVMb2RFUVJ1QlQ0RXpRbUdxOHdoUEtVTEZWcE93NUtSalpfd1FacUNYSGtMS05fUmpXUkI4d3AyTjNTNzN3Q2V2OVRLdjcxZTlHVTRNalVLODhUMGtncHViSjhVWlVKN3JRNGpF?oc=5",
+   "pub": "2026-12-22 17:34",
+   "more": 0
+  },
+  {
+   "title": "Worthy Farm biogas project passes two tonnes of graphene production",
+   "source": "Bioenergy Insight Magazine",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaVpDN2dGRGVWMVJkZkphLWJ5bzlsdkRiNVNmaGRNVnNyQXhJeW5pWHJ1dmxGcmFNWXI5TWx2S3pVbWVvV3p2OF9WVFhaS1R6Ny1GMGF1T0hTbGFTSXZkRGpLVUIyZ3pGOGRHdDJYb3J3ZUhkN0sxSmhuc3ktcXFBQXJMRXd3emNrdDRTTXVOMTNkUXhBWHVrQW9ZckZHMlYxYUN5bWdhbw?oc=5",
+   "pub": "2026-12-22 17:19",
+   "more": 0
+  },
+  {
+   "title": "Bhopal’s Rs 128-crore biogas project faces fresh setback as centre seeks tender report",
+   "source": "BioEnergy Times",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0JqQVNfQWtidnBpaFpkZDY2VF8teVlOdFJqUC1GaXoxb2h6aWxfTkcyV01QWHVVWEJsNmI4WTlrVVJtb1NNbmpMcVJ6M3A1ZlpHbWRMRW1DSTNTZ0U0U1hUOXFvRWJUSk1fVWJ4b0ZRbmdIbUhzUjRIN0RMSWRUX2V3blJEMFBqanFLb0U2bmlSbHhMR3BDMm1UQVVDcTJXQnJrTHR5WXBuVWF2bF9KV0psSQ?oc=5",
+   "pub": "2026-12-22 16:48",
+   "more": 0
+  },
+  {
    "title": "Divert-produced RNG reaches Japan through Mitsubishi partnership",
    "source": "Biomass Magazine",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTNoLXBBNWhZekpnZlZSVGxsU0pTWFNCOFZwRnEzVEQ2eUdxd01mTjg4NTRWY1NpS3RuN0FsZEpvUkFWQlFvOXB4c05JUU5YVlRBaVhWZl9JREY1QWwwS1E2Z1Q4MENZS01HcEVFQ3ZrNGlkMkppaUp3QTFhMGVQdTdhU2t3LTJmTnVxbUVkNjlDWVJGUjVabkdlS2RtVTZZS1E4?oc=5",
-   "pub": "2026-12-22 03:15",
+   "pub": "2026-12-22 11:16",
    "more": 0
   },
   {
@@ -54,46 +83,18 @@
    "more": 2
   },
   {
-   "title": "JJ&Companies moves into marine bio-LNG with Korean biogas venture",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGlhci1qc2hhV1FYaHVSMUFyU0hWTE5lQnJVUi0tdW5XRFI4QXV6NmlqYWNkUXBkeXhycmNKMzlMUXM4U0dxREZUcExyWERaeG93WXMzRWlBMjNQcUo3WjdpUUdlU2hDb0gweWhjWlc4Zl83WTI5bUlOZkpUWnJZYTZTNGhCajJTNUFaVi1hQ2k2ZDJHdUJpS1BYeVVBOGJkWjNn?oc=5",
-   "pub": "2026-12-21 19:32",
-   "more": 0
-  },
-  {
-   "title": "VORN Bioenergy targets 2 TWh biomethane capacity with Italian acquisition push",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQVptWjkzczZjLTR4T1BCbGlZWnROb18tTW9ZRHA2LXhVaWxzbVYyd21HWUFLb3hlU2hHaWpoR3pnel9idnVJOHRuWVNJTEdaWHo3d29vcTRJeXdreEZSdEQ2SFE3bUNKZGZGei1lcy1SRWR1VXJqODF4ZGVWQVZPaGJNbDJxdmdIVXFvMmkzVElKUFQ0a1hpZ29wVzlYcUoxa1d1VTc0UVZ6MTA2LWxnc013b1Nkdw?oc=5",
-   "pub": "2026-12-21 18:39",
-   "more": 0
-  },
-  {
    "title": "St1 Biokraft, Falkenberg Municipality and Gekås Ullared expand Falkenbergs biogas in Sweden – doubling the plant’s annual capacity",
    "source": "Howl.link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE90TG9HYjVyM0xMZ2pGMHM5dkk0bGstTU5TUXJjM0tJbzZwV0xfZUdOV0JQM1FaNmpBV0Jj?oc=5",
    "pub": "2026-12-21 18:00",
-   "more": 0
-  },
-  {
-   "title": "Panchayati Raj Minister unveils ₹84L biogas plant",
-   "source": "The Tribune",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcGhRbGYtd1lIR1ZFX2ttdzlFTGNqUU9nWTRZclpVOVM2Y2hqenh3U0pfbEdxVlVJQ21hNGNhY1hFdEVDb0FMUXdya1ZNaUFfQVNZQmh1RS1aaHBGU0IxTEcydEY2SlNEVGZaeGtYd19HbktjYXMxaHFDUDRQcEtFQ0FheGpwZ2J6QTd0eURGamxXTWprd3FqRUM1VHQ4NDFwVEHSAaYBQVVfeXFMT1FreWtndGRxd1JWYnVQWWlqdWN6OURxMDFSSWNFQzR2TnBBVW9CcG1aclZMenVmOURIYnJQWmNON0E4Rkh3QnRIVElQem5KSzlDRWJBdS1uNDFFOVQzR09QX2hHWFRsZGFDeHZTV0lHN0NoQmw1bzZzRjdmQnl1Z01oMjZhVTlHcTZnejBMaURpVUZKRFYzcTVIZHptWkZkYzJ2RDJGdw?oc=5",
-   "pub": "2026-12-20 10:17",
-   "more": 0
+   "more": 1
   },
   {
    "title": "Dioctyl phthalate as a carbon source enhances sludge anaerobic digestion through electron flow-driven methanogenesis",
    "source": "Nature",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TbzRYZG85WTNBVF96M210S2dic0xtcDZ6LXFhMjFUTUxYbmZIcU5tM1kyRDh6SDJSYmVxeExzTVdEQkRDX2FMRzkzWlRBYXZHQTVyOVhCSmRuLTJURUMw?oc=5",
    "pub": "2026-12-20 08:57",
-   "more": 0
-  },
-  {
-   "title": "Honeywell launches biogas upgrading technology as India targets 10-fold growth in CBG production",
-   "source": "BioEnergy Times",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX3NoSEdLMlZTMUJHbFFlLVp3M2xyelZPbkgxODR3NGJONFJlS1djR1UzeGl2TUdZU010b2JwV0ZfbWZiV3BsaHhGRVhfVkZiTFZfQjhJT3B3UHk1UThBejhzSi1IamtTbUdfTjYxeV85Z25kQTlhR0pLTTZ6Y3dpbktsVVE0eUczYWJsWFJrRHBBWmZ6ZW9EUVV1eWlwX2NTdUx4ZGt0X0Z1T2R6UlItQjg5TDh6Z0o2T003aHBLeW5wZw?oc=5",
-   "pub": "2026-12-19 18:23",
-   "more": 0
+   "more": 1
   }
  ]
 }
