@@ -1,108 +1,108 @@
 >> [plastic] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '폐플라스틱' 17건
+   [국내] '폐플라스틱' 15건
    [국내] '재생원료 플라스틱' 2건
-   [국내] '재생플라스틱' 10건
-   [국내] '플라스틱 재활용' 22건
-   [국내] '페트 재활용' 5건
+   [국내] '재생플라스틱' 실패: HTTPError
+   [국내] '플라스틱 재활용' 23건
+   [국내] '페트 재활용' 3건
    [국내] '열분해유' 1건
-   [국내] '화학적 재활용' 0건
-   [국내] '폐비닐' 3건
-   [국내] '재생원료 사용 의무' 2건
-   [국내] '플라스틱 협약' 0건
-   [국내] '순환경제 플라스틱' 5건
-   [국내] '재활용 선별장' 0건
-   [국내] 반복 소재어: []
+   [국내] '화학적 재활용' 1건
+   [국내] '폐비닐' 실패: HTTPError
+   [국내] '재생원료 사용 의무' 1건
+   [국내] '플라스틱 협약' 1건
+   [국내] '순환경제 플라스틱' 2건
+   [국내] '재활용 선별장' 실패: HTTPError
+   [국내] 반복 소재어: ['생산', '수소']
    [해외] 'rPET' 2건
    [해외] '"recycled PET"' 9건
-   [해외] '"chemical recycling"' 14건
+   [해외] '"chemical recycling"' 12건
    [해외] '"plastic pyrolysis"' 0건
-   [해외] '"recycled content" plastic' 8건
+   [해외] '"recycled content" plastic' 10건
    [해외] '"plastics treaty"' 5건
    [해외] '"recycled polypropylene"' 9건
-   [해외] '"plastic recycling"' 13건
+   [해외] '"plastic recycling"' 15건
    [해외] 'PPWR recycled' 9건
-   [해외] '"recycled plastic" prices' 6건
-   [해외 전문지] plasticsnews.com 22건
-   [해외 전문지] plasticstoday.com 17건
-   [해외 전문지] packaginginsights.com 8건
-   [해외 전문지] resource-recycling.com 8건
-   [해외 전문지] recyclingtoday.com 25건
-   [해외 전문지] recyclinginternational.com 5건
+   [해외] '"recycled plastic" prices' 4건
+   [해외 전문지] plasticsnews.com 28건
+   [해외 전문지] plasticstoday.com 28건
+   [해외 전문지] packaginginsights.com 10건
+   [해외 전문지] resource-recycling.com 10건
+   [해외 전문지] recyclingtoday.com 26건
+   [해외 전문지] recyclinginternational.com 4건
    [해외 전문지] sustainableplastics.com 0건
    [해외 전문지] euwid-recycling.com 7건
-   [해외 전문지] packagingeurope.com 11건
-   [해외 전문지] packaging-gateway.com 10건
-   [해외 전문지] letsrecycle.com 8건
-   [해외 전문지] icis.com 6건
+   [해외 전문지] packagingeurope.com 10건
+   [해외 전문지] packaging-gateway.com 15건
+   [해외 전문지] letsrecycle.com 7건
+   [해외 전문지] icis.com 9건
    [해외 RSS] Recycling Today 4건
-   [해외] 전문지 외 제외: Bioengineer.org, ChemEngOnline, Earth Day, Environment America, FoodNavigator.com, Hydrocarbon Engineering, New Age BD, Securities.io, The National Law Review, The Sunday Guardian, Waste Today -, umlconnector.com, www.indiagazette.com, 파이낸셜뉴스
->> [plastic] 국내 67건 → 12건, 해외 206건 → 5건
+   [해외] 전문지 외 제외: Bioengineer.org, Blue Virginia, CalMatters, ChemEngOnline, Earth Day, Hydrocarbon Engineering, Inside Climate News, Securities.io, The National Law Review, Waste Today -, umlconnector.com, 파이낸셜뉴스
+>> [plastic] 국내 49건 → 12건, 해외 233건 → 5건
+   - [비건뉴스] EU, 식품용 재생 페트 수입 서류 강화…가공 단계별 적용
+   - [마이데일리] 도원, 플라스틱 재활용 기술 첫 수출…베트남 공장 준공
+   - [강진신문] ㈜로우카본, 강진 폐플라스틱 열분해유 생산시설 기공식
+   - [아시아경제] AI로 플라스틱 문제 푼다… 신라대 교육대학원-프래그, 기후환경교육 협약
    - [비욘드포스트] 금호건설, 건설현장 폐페트병 재활용해 아동·어르신 겨울나기 지원
+   - [파인드비] [2027 환경지도] 새해 생수 · 음료 페트병 15% 재생원료 의무화
    - [보건환경신문] 폐플라스틱·폐섬유 재활용 규제 완화 추진…실증사업자 모집
+   - [Securities.io] 수소 생산으로 플라스틱 재활용의 수익성을 높일 수 있을까?
    - [중도일보] 인천서해검단강소특구사업단, 생분해성 플라스틱 퇴비화 실증 본격화
    - [천지일보] 노소영 의원, 폐플라스틱 수소 자원화… 지역 신산업 가능성 모색
-   - [뉴스;트리] 이산화탄소의 반전…재활용 가능한 플라스틱으로 변신
-   - [임팩트온] 【데일리 ESG 정책 브리핑】육상풍력 300MW 경쟁입찰·폐플라스틱 재활용 규제특례·공공기관 노동법 위반
-   - [뉴스와이어] 서울대 강현구 교수 공동연구팀, 폐플라스틱 100% 연속 압출 건설자재 개발
-   - [식품음료신문] 페트병 재생원료 내년 ‘15% 의무화’ 추진…생수·음료 업계, 원가·물성·인증 ‘삼중고’
-   - [얼리어답터뉴스] CO2로 만든 재활용 플라스틱, 물이 변수다
-   - [에너지프로슈머] 대기중 이산화탄소로 플라스틱 만든다…日, 탄소자원화 신기술 개발
-   - [경향신문] [현장] 감귤밭 아래로 흐르는 ‘잿빛 물’…플라스틱은 돌고 돌아 식탁에 오른다
-   - [자유방송] 기후에너지환경부, 버려지는 플라스틱을 고품질 원료로… " 순환경제 규제특례 참여기업 모집"
+   - [베리타스알파] 서울대 강현구 교수 공동연구팀, 세계 최초 폐플라스틱 100% 연속 압출 건설자재 개발
+   - [디지털투데이] 공기 중 이산화탄소가 플라스틱으로…日 연구진, 신소재 개발
    - [Recycling Today] Beyond Plastics questions chemical recycling track record
    - [Plastics News] APR’s Alexander: Policy uncertainty takes toll on plastics recyclers
    - [Packaging Insights] Packaging Insights reviews 2026: PPWR, California EPR, market pressures & innovations
    - [Plastics News] Recycled resin markets look for stability after a roller coaster year
    - [Packaging Insights] Indonesia prepares mandatory EPR regulations to drive packaging waste reduction
-   [요약] 실패 HTTPError: 이산화탄소의 반전…재활용 가능한 플라스틱으로 변신
-   [요약] 8/12건
+   [요약] 12/12건
 >> data/news_plastic.json, history/news_plastic_20261223.json 저장
 >> [biogas] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '바이오가스' 4건
+   [국내] '바이오가스' 12건
    [국내] '바이오메탄' 1건
    [국내] '바이오가스 생산목표제' 1건
-   [국내] '유기성폐자원' 실패: HTTPError
-   [국내] '음식물류폐기물 바이오가스' 2건
-   [국내] '가축분뇨 바이오가스' 2건
-   [국내] '혐기성소화' 2건
+   [국내] '유기성폐자원' 6건
+   [국내] '음식물류폐기물 바이오가스' 1건
+   [국내] '가축분뇨 바이오가스' 4건
+   [국내] '혐기성소화' 6건
    [국내] '하수슬러지 바이오가스' 1건
-   [국내] '바이오가스화시설' 3건
+   [국내] '바이오가스화시설' 5건
    [국내] '음식물쓰레기 처리' 0건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 17건
-   [해외] 'biogas' 52건
-   [해외] '"renewable natural gas"' 8건
-   [해외] '"anaerobic digestion"' 8건
-   [해외] 'biomethane price' 7건
+   [해외] 'biomethane' 25건
+   [해외] 'biogas' 실패: HTTPError
+   [해외] '"renewable natural gas"' 9건
+   [해외] '"anaerobic digestion"' 11건
+   [해외] 'biomethane price' 8건
    [해외] '"guarantees of origin" biomethane' 2건
    [해외] 'biomethane grid injection' 4건
    [해외] 'RNG landfill gas' 3건
-   [해외 전문지] bioenergy-news.com 7건
-   [해외 전문지] gasworld.com 16건
+   [해외 전문지] bioenergy-news.com 10건
+   [해외 전문지] gasworld.com 17건
    [해외 전문지] endswasteandbioenergy.com 1건
-   [해외 전문지] argusmedia.com 1건
+   [해외 전문지] argusmedia.com 3건
    [해외 전문지] qcintel.com 2건
-   [해외 전문지] biomassmagazine.com 9건
+   [해외 전문지] biomassmagazine.com 8건
    [해외 전문지] europeanbiogas.eu 0건
    [해외 전문지] biogasworld.com 0건
    [해외 전문지] montelnews.com 0건
    [해외 전문지] wastedive.com 5건
->> [biogas] 국내 16건 → 5건, 해외 142건 → 10건
+>> [biogas] 국내 37건 → 7건, 해외 108건 → 10건
+   - [투데이에너지] 바이오가스 생산목표 첫해 105% 달성…지자체별 편차는 과제
+   - [더페어] 진안군, 가축분뇨·음폐수 바이오가스화시설 준공
+   - [기후에너지경제] 덴마크 바이오가스, 7월 가스 소비량의 99.7% 충당
+   - [IndexBox] 재생가스 수요·폐수 기준 강화에 글로벌 혐기성 소화 촉진제 시장 2035년까지 성장 - 뉴스 및 통계
    - [전북제일신문] 진안군, ‘유기성 폐자원 에너지화시설’준공
    - [내외뉴스통신] [완주군] 완주군, 소양면에서 '통합바이오가스화시설설치사업' 관련 주민소통간담회 열어
    - [울산매일 - 울산최초, 최고의 조간신문] [기고] 생분해성 플라스틱 폐기물, 바이오가스화에서 길을 찾다
-   - [에너지신문] 바이오가스 생산목표제 ‘총량 합격’…개별 이행 낙제점
-   - [IndexBox] 대한민국 바이오가스 아민 세정 시스템 시장: 규모, 동향 및 2035까지의 예측
+   - [Envirotec Magazine] No budget increase for Green Gas Support Scheme in 2027/28
+   - [oEnergetice.cz] Czechia expects a biomethane boom: production set to multiply several times over in coming years
+   - [Bioenergy Insight Magazine] UK refusal to hike biomethane budget leaves biogas projects stalled
    - [Biomass Magazine] Gasum opens new biogas filling station in Vestby, Norway
    - [Bioenergy Insight Magazine] Port of Amsterdam awards €275,000 to Renewi for biogas storage improvements
-   - [Inventiva] Reliance's ₹15,000 Crore Biogas Bet Is About More Than Renewable Energy. Ambani Wants A Piece Of India's Next Fuel Market, But There Is A Catch
-   - [Bioenergy Insight Magazine] Worthy Farm biogas project passes two tonnes of graphene production
-   - [BioEnergy Times] Bhopal’s Rs 128-crore biogas project faces fresh setback as centre seeks tender report
-   - [Biomass Magazine] Divert-produced RNG reaches Japan through Mitsubishi partnership
-   - [Canadian Biomass Magazine] KROHNE OPTISONIC 7300 Biogas Flowmeter
+   - [Biomass Magazine] Mixing plant material with manure may be key to profitable biogas production
    - [Bioenergy Insight Magazine] Permit decision nears for Deeside food waste biogas plant
    - [ESG News] OPAL Fuels Commences Commercial Operation of Noble Road Renewable Natural Gas Facility at Rumpke Waste & Recycling Landfill in Shiloh, Ohio
    - [Howl.link] St1 Biokraft, Falkenberg Municipality and Gekås Ullared expand Falkenbergs biogas in Sweden – doubling the plant’s annual capacity
-   [요약] 실패 HTTPError: 대한민국 바이오가스 아민 세정 시스템 시장: 규모, 동향 및 2035까지
-   [요약] 4/5건
+   - [IEA - International Energy Agency] Unlocking Ukraine’s Biomethane Opportunity
+   [요약] 6/7건
 >> data/news_biogas.json, history/news_biogas_20261223.json 저장
