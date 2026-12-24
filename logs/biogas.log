@@ -1,5 +1,5 @@
 >> [REC] 전력거래소 홈페이지 실패 → 공공데이터포털: ValueError: REC(KPX) 카드 없음
-   [재시도 1/2] HTTPError: HTTP Error 403: Forbidden
+   [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
    [재시도 2/2] HTTPError: HTTP Error 403: Forbidden
 >> [수집 실패] REC: HTTPError: HTTP Error 403: Forbidden → 이전 값 유지
 >> [수집 성공] ttf: 2026-12-23 66.51 (이전 2026-12-22 70.09)

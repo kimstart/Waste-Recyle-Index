@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 15:38",
+ "updated": "2026-12-24 18:13",
  "items": {
   "rec": {
    "name": "REC 현물",
@@ -190,7 +190,6 @@
    "prev_value": 82.0,
    "src": "Yahoo Finance (SparkChange Physical Carbon EUA ETC, LSE)",
    "spark": [
-    79.86,
     79.03,
     78.25,
     80.51,
