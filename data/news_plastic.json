@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-24 23:08",
+ "updated": "2026-12-25 11:39",
  "domestic": [
+  {
+   "title": "당진 폐비닐재활용시설서 불...4700만 원 재산피해",
+   "source": "뉴스프리존",
+   "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726042",
+   "pub": "2026-12-25 05:02",
+   "more": 0,
+   "summary": "24일 오후 7시6분쯤 충남 당진시 송악읍의 한 폐비닐재활용시설에서 불이 나 4시간17분 만인 11시22분쯤 진화됐다. 충남소방본부에 따르면 이 불로 다친 사람은 없었으나, 폐비닐 150t이 적재된 창고 1동 1229㎡ 등을 태워 소방서 추산 4700여만 원의 재산피해가 발생했다. 소방당국은 폐비닐에서 자연발화된 것으로 보고 정확한 화재 원인을 조사 중이다."
+  },
+  {
+   "title": "일본 리켄(RIKEN), 대기 중 저농도 CO₂를 상온·상압에서 플라스틱으로 전환하는 기술 개발",
+   "source": "플라스틱코리아",
+   "link": "http://www.plastickorea.co.kr/news/articleView.html?idxno=26499",
+   "pub": "2026-12-25 00:22",
+   "more": 0,
+   "summary": "일본의 대표적인 기초과학 연구기관인 이화학연구소(RIKEN) 연구진이 별도의 특수 촉매나 고온·고압 공정 없이 상온·상압 조건에서 이산화탄소(CO₂)를 직접 플라스틱 소재로 전환하는 혁신적인 탄소자원화(CCU) 기술을 개발했다. 연구 결과, 이산화탄소 농도가 약 0.045% 수준에 불과한 저농도 대기 환경에서도 수 시간 내에 CO₂를 직접 포집해 플라스틱 형태로 전환하는 데 성공했다."
+  },
+  {
+   "title": "경북대, 친환경 PET 재활용 기술 글로벌 사업화 추진",
+   "source": "대경일보",
+   "link": "https://www.dkilbo.com/news/articleView.html?idxno=565839",
+   "pub": "2026-12-25 00:10",
+   "more": 1,
+   "summary": "경북대 생명공학부 김경진 교수팀이 개발한 친환경 페트(PET) 바이오 재활용 기술이 글로벌 농산물 포장재 시장 진출을 추진한다. 4개 기관은 지난 18일 베트남에서 기술협력 기념행사를 열고 친환경 농산물 포장재 개발부터 기술 실증, 생산 및 해외시장 진출까지 협력하기로 했다. 포항 장성~지곡 도로 1단계, 지반 보강에만 18개월…준공 2030년 초로 밀릴 수도"
+  },
+  {
+   "title": "린드너 스핀오프 ‘린비로(Linviro)’, 플라스틱 재활용 특화 신형 분쇄기 ‘팔콘·호크’ 공개",
+   "source": "플라스틱코리아",
+   "link": "http://www.plastickorea.co.kr/news/articleView.html?idxno=26495",
+   "pub": "2026-12-25 00:00",
+   "more": 0,
+   "summary": "글로벌 파쇄·재활용 설비 기업 린드너(Lindner)가 분쇄기(Granulator) 사업에 특화된 신규 자회사(Spin-off) ‘린비로(Linviro)’를 공식 출범하고, 플라스틱 재활용을 중심으로 한 두 가지 신형 분쇄기 라인업 ‘팔콘(Falcon)’과 ‘호크(Hawk)’를 선보였다. 린비로는 린드너 파쇄기에서 검증된 엔지니어링 솔루션을 분쇄기에 맞게 최적화하고 업계 최초의 혁신 기능을 결합했다."
+  },
+  {
+   "title": "기후에너지환경부, ‘순환경제 규제특례’ 참여기업 모집 개시",
+   "source": "플라스틱코리아",
+   "link": "http://www.plastickorea.co.kr/news/articleView.html?idxno=26493",
+   "pub": "2026-12-24 23:18",
+   "more": 0,
+   "summary": "기후에너지환경부가 버려지는 폐플라스틱과 폐섬유를 고품질 재생원료 및 플라스틱 제품으로 전환하기 위한 순환경제 분야 ‘기획형 규제특례(샌드박스)’ 참여기업 모집에 나섰다. 신청 기간은 2026년 12월 21일부터 2027년 1월 31일까지다. 이번 공모는 지난 12월 9일 수립된 ‘제1차 순환경제 기본계획(2027~2036)’의 이행을 뒷받침하기 위해 정부가 직접 과제를 제안하는 기획형 방식으로 추진된다."
+  },
   {
    "title": "페트병 세척조에서 뚜껑은 뜨고 PET 조각은 가라앉는다",
    "source": "비건뉴스",
@@ -12,9 +52,10 @@
   {
    "title": "일회용 플라스틱 줄이기, 지역 연대로 '확장'…전국 YWCA 물채움터 '확대'",
    "source": "한국NGO신문",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Cc2dGdGdxOG96c1MxYngtbTBkVWxiaXdhNTFZSFI3R0JJOUJKSTN0c1kxUGIwRHZpYXBuRk9hdjJfX29jWjhyRE5oX1JNNDU4UzhWdTNDelBwOTdJYVVrVWRTdldFVmFP?oc=5",
+   "link": "https://www.ngonews.kr/news/articleView.html?idxno=247074",
    "pub": "2026-12-24 20:46",
-   "more": 0
+   "more": 0,
+   "summary": "전국 YWCA의 플라스틱 감축 운동이 거리 홍보를 넘어 학교와 지역 행사, 다양한 기관의 협력으로 확대되고 있다. 한국YWCA연합회는 지난 22일 전국 회원YWCA와 함께 성평등한 기후정의운동 ‘오!와이시스 NO!플라스틱’ 제4차 전국 공동행동을 진행했다고 밝혔다. 12월에는 김해시다함께돌봄센터 2호점, ㈜굿사이클, 광양YMCA, 수원여성인력개발센터 등 4곳이 신규 물채움터로 참여했다."
   },
   {
    "title": "인천대, 생분해성 플라스틱 퇴비화 실증…재활용 제도 개선 시험대",
@@ -22,14 +63,6 @@
    "link": "https://www.viva100.com/article/20261224500653",
    "pub": "2026-12-24 17:52",
    "more": 0
-  },
-  {
-   "title": "디고랩스, ‘대한민국 ESG 친환경대전’에서 재활용품 AI 스마트 수거함 선보여",
-   "source": "공감신문",
-   "link": "https://www.gokorea.kr/news/articleView.html?idxno=890458",
-   "pub": "2026-12-24 15:22",
-   "more": 0,
-   "summary": "㈜디고랩스(대표 양호)가 ‘대한민국 ESG 친환경대전’에서 재활용품 AI 스마트 수거함 ‘제로빈(ZeroBin)’을 공개했다. 사용자가 재활용 폐기물을 투입하면 다관절 로봇팔, 멀티모달 AI, 근적외 분광 기술이 10종 이상의 품목을 선별해 압축까지 처리한다. 사용자 편의성이 높을 뿐 아니라 청결하고 냄새가 없으며, 재활용 분류의 정확도도 역시 98% 이상으로 매우 높다”고 말했다."
   },
   {
    "title": "BPA, 폐 PET로 만든 친환경 우산 730개 지역사회에 전달",
@@ -50,79 +83,41 @@
   {
    "title": "[사이언스+순환경제] CO2로 재활용 가능한 플라스틱 만드는 신기술 나왔다",
    "source": "녹색경제신문",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SeG9KcGU4dVJQUFVzR0tXbVh5WFZQNHBVMGNIMG1CdjFQNUxGcmZxeXl2WkQ2bkJ5a2ozUHQzVEVjRXoycFVPNlFlWERJVlJIRVNDdWlGdXVCalZLNXFmdzZFMko0bXBM?oc=5",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=358506",
    "pub": "2026-12-24 09:47",
-   "more": 0
-  },
-  {
-   "title": "EU, 식품용 재생 페트 수입 서류 강화…가공 단계별 적용",
-   "source": "비건뉴스",
-   "link": "https://www.vegannews.co.kr/news/article.html?no=428730",
-   "pub": "2026-12-23 21:01",
    "more": 0,
-   "summary": "유럽연합(EU)이 식품과 접촉하는 용도로 쓰이는 일부 재생 폴리에틸렌테레프탈레이트(rPET) 제품의 수입 서류 요건을 강화했다. 재활용 플라스틱의 원료부터 포장 용기까지 제조 과정에서 안전 기준을 충족했는지 추적하기 위한 조치다. EU 집행위원회가 지난 17일 무역 정보 포털을 통해 공개한 안내에 따르면 변경된 요건은 11월 18일부터 적용됐다."
+   "summary": "- 플라스틱을 탄소 포집 용기로 사용한 후, 폐기 후에는 건축자재 원료로 전환 가능해 대기 중 이산화탄소를 플라스틱 원료로 활용하고, 폐기 후에는 석회석으로 전환…탄소 감축과 자원 순환을 동시에 실현할 획기적 기술을 최근 한 과학자 팀이 개발했다. 세계적인 과학 학술지 ⟪사이언스(Science)⟫는 2026년 12월 17일 최근호에 이 연구 결과 를 발표했다."
   },
   {
-   "title": "‘폐플라스틱 수소 생산’ 기술 현실화 눈앞에…",
-   "source": "전남타임스",
-   "link": "https://www.jntimes.kr/news/articleView.html?idxno=96340",
-   "pub": "2026-12-23 16:58",
+   "title": "폐플라스틱 100% 연속 압출 건설자재 개발",
+   "source": "유스연합",
+   "link": "https://www.youthassembly.kr/news/1084374",
+   "pub": "2026-12-24 09:41",
    "more": 1,
-   "summary": "폐플라스틱을 활용해 수소를 생산하는 기술과 폐페트병으로 수소 저장용 신소재를 개발하는 방안이 최근 논의됐다. 전남광주통합특별시의회 노소영 의원은 12월 22일 정책토론회를 주최해 폐플라스틱 기반 수소 생산 기술, 이를 바탕으로 한 공공 주도 사업모델과 지역 실증 조건, 그리고 고부가가치 신소재 개발 연구를 다방면에서 검토했다. 고등기술연구원과 리플라스틱 산하 연구원 조성수 박사는 W-수소 생산기술을 소개했다."
-  },
-  {
-   "title": "도원, 플라스틱 재활용 기술 첫 수출…베트남 공장 준공",
-   "source": "마이데일리",
-   "link": "https://mydaily.co.kr/page/view/2026122315220646834",
-   "pub": "2026-12-23 15:22",
-   "more": 0,
-   "summary": "푸타이그룹과 620만달러 공동 투자…연간 3만톤 이상 생산 기반 공장 건립에는 도원과 베트남 푸타이그룹이 총 620만달러를 공동 투자했다. 양사는 2024년 7월 합작투자 기본합의를 맺었으며, 도원은 한국환경산업기술원의 타당성 조사 사업을 수행해 현지 사업성을 검토했다."
-  },
-  {
-   "title": "㈜로우카본, 강진 폐플라스틱 열분해유 생산시설 기공식",
-   "source": "강진신문",
-   "link": "https://www.gjon.com/news/articleView.html?idxno=70265",
-   "pub": "2026-12-23 14:35",
-   "more": 0,
-   "summary": "하루 30톤 규모 MAP30 구축 자원화...이차전지·정유산업 연계 ㈜로우카본은 지난 16일 성전면 강진 블루나프타 사업부지에서 강진 폐플라스틱 열분해유 생산시설 기공식을 열고 자원화하는 생산시설 MAP30의 첫 삽을 떴다. 폐자원 에너지화 사업에 본격 착수한 ㈜로우카본의 MAP30은 마이크로웨이브 보조 연속식 열분해 공정으로, 폐플라스틱을 하루 30톤 규모의 열분해유로 자원화하는 시설이다."
-  },
-  {
-   "title": "AI로 플라스틱 문제 푼다… 신라대 교육대학원-프래그, 기후환경교육 협약",
-   "source": "아시아경제",
-   "link": "https://www.asiae.co.kr/article/2026122311333799865",
-   "pub": "2026-12-23 11:33",
-   "more": 0,
-   "summary": "마이크로소프트의 지원을 업은 대학과 업사이클링 기업이 손잡고 미래세대를 위한 실전형 환경수업을 설계한다. 플라스틱 자원순환과 AI 기술을 결합한 세계시민교육 모델이 내년부터 부산 일선 학교로 찾아간다. 지난 21일 열린 협약식의 핵심은 AI 기반 기후변화 대응 교육이다."
+   "summary": "기사 제공처 : 개미신문 / 등록기자: 김태봉 기자 [ 기자에게 문의하기 ] 0 / 0 폐플라스틱 100% 를 원료로 한 건설자재 대량생산 기술이 개발돼 상용화 단계에 들어섰다 . 폐플라스틱 100%를 원료로 제조한 모듈형 건설자재를 옹벽 또는 해안침식 방지 구조물 형태로 조립한 목업의 후면 모습"
   }
  ],
  "overseas": [
   {
+   "title": "EU seeks evidence on PPWR single-use packaging restrictions",
+   "source": "Packaging Insights",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWR2S3FZSFNVSU1nZjBja183a2hUc25YeTFuaklMUUNidG1tNTV1ZFJXd1NfLXgyWVNEVjliRmZQZUxvclZaeFF1N3MxU01PWnNwelZoY1ZCcnhScl8ySFZUdzdzVWVIbDZxWG5Id1lXS0J4SWxKRU9xTUR5ZEl6VA?oc=5",
+   "pub": "2026-12-23 18:48",
+   "more": 0
+  },
+  {
+   "title": "ExxonMobil delays startup of second pyrolysis plastics recycling site",
+   "source": "Plastics News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQnJ1SWtvLVdFOHR5b2RLRzVqZ1hWdmhqLV9xZkZhMUtQcnJGMnp4aVhQM0lnMl8xajY1djZkbkxjcERUS1phekZVNXZXUEZua1hGQkxzcWIyMl9jeGxXS2FmSDhRNTZLdElXQmwwSUFQMVhoS2M4bVhwN0tGOThzN0ZfMkRPT0VPbzBvMU5OeG42UG8?oc=5",
+   "pub": "2026-12-23 02:36",
+   "more": 0
+  },
+  {
    "title": "Beyond Plastics questions chemical recycling track record",
    "source": "Recycling Today",
-   "link": "https://www.recyclingtoday.com/chemical-recycling-pyrolysis-gasification-beyond-plastics-tracking-poor-results",
-   "pub": "2026-12-22 10:59",
-   "more": 1
-  },
-  {
-   "title": "APR’s Alexander: Policy uncertainty takes toll on plastics recyclers",
-   "source": "Plastics News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYVp4NHo1QUlDQW5oNmF4M2tQdzc4UWpMb3NMWi1nd1ZKOGpWQ3pUR3RwdGdTTTNxMGdUVHg5dGtUaTZLWldZSHBxUVFUUXpoUGNob2ZnY2hGd0Y3NmVYN0JZNkh6bnhTdU5PaUw4Nk5NclVhU1BmZ3hjM3daeWtDN2ZKNEV4czB4X1VZRTRscjhLcDB1WTI0ZGZMZVR5NUZRNnIzcDF6cDI?oc=5",
-   "pub": "2026-12-22 00:50",
-   "more": 5
-  },
-  {
-   "title": "Packaging Insights reviews 2026: PPWR, California EPR, market pressures & innovations",
-   "source": "Packaging Insights",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlU1VDhURnM0TngtOVlOMHIxQTEyT2x1bFozMHpxMXU4UFVyZ1E3eGpHRDh3aXd5WGFSbWRLaFE2RExKY0VoTFhkaXRtd3hHWUFiR01nbUR6UlpxbFJOM01MTkdIdUZBWFkzR0dnelNjS1ItNGlHem9nbm5UR2x2X3ZjVGxPZDl3c2c?oc=5",
-   "pub": "2026-12-22 00:30",
-   "more": 1
-  },
-  {
-   "title": "Recycled resin markets look for stability after a roller coaster year",
-   "source": "Plastics News",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVTNFaldNMzJKZFlIZ28xVjU3RVNfN3pEN19sMkRkQWV5TG9jd3ZxZGs5azJpSHhlNVZ5YTZLTDBaMXBFVUF0Yjl2dmFaNElZUlRpLUpsdEwwdExjNHN1ZVZFQVNSbW9weC00V3o2ZU9EVXAwb3hPM1cyRlJzMEsxZEJPbklTT2k2VWpZU1hpLU5KWlZETFp1bDRnUGFGRGIxZGdVbGl3?oc=5",
-   "pub": "2026-12-21 23:33",
-   "more": 1
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbkt2dUhpQ0FHUmdvajFpUTVfY0IyamVfRWRGblN5YXZfc2l1Ty1RYVJpVzNVNGpTdks2MDJWNTBjX1BBekhXMHppOG5ZVHR1QjJYUk9IdV9hOGppUmFGbldzdEJmcnAzSlA3QVkwLVFvUnpWN3F3aGVvN2taa0ZtSkxSYnF2X1N1dHdaTW1XYm4yYTZhS29lYzVCbGFsVE1ZbVF4TklVOVpiQ0RQV1pxNVJJd3dqR2M?oc=5",
+   "pub": "2026-12-22 15:59",
+   "more": 4
   }
  ]
 }
