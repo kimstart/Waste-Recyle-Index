@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 19:57",
+ "updated": "2026-12-27 00:41",
  "backfilled": true,
  "focus": [
   "화성",
@@ -609,7 +609,7 @@
    "start": "2026-12-22",
    "end": "2026-12-24",
    "open": "2026-12-24",
-   "status": "입찰중",
+   "status": "개찰완료",
    "kind": "수의견적 (매각/최고가)",
    "cat": "재활용품 일괄",
    "region": "기타",
@@ -632,7 +632,7 @@
    "start": "2026-12-22",
    "end": "2026-12-24",
    "open": "2026-12-24",
-   "status": "입찰중",
+   "status": "개찰완료",
    "kind": "수의견적 (매각/최고가)",
    "cat": "재활용품 일괄",
    "region": "기타",
@@ -655,7 +655,7 @@
    "start": "2026-12-22",
    "end": "2026-12-24",
    "open": "2026-12-24",
-   "status": "입찰중",
+   "status": "개찰완료",
    "kind": "수의견적 (매각/최고가)",
    "cat": "재활용품 일괄",
    "region": "기타",
@@ -678,7 +678,7 @@
    "start": "2026-12-22",
    "end": "2026-12-24",
    "open": "2026-12-24",
-   "status": "입찰중",
+   "status": "개찰완료",
    "kind": "수의견적 (매각/최고가)",
    "cat": "재활용품 일괄",
    "region": "기타",
@@ -701,7 +701,7 @@
    "start": "2026-12-22",
    "end": "2026-12-24",
    "open": "2026-12-24",
-   "status": "입찰중",
+   "status": "개찰완료",
    "kind": "수의견적 (매각/최고가)",
    "cat": "PP·PE",
    "region": "기타",
@@ -21910,11 +21910,11 @@
    "qty_kg": 190000.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "380원/kg",
+   "win_raw": "150원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20251212002",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 380.0
+   "win_unit_price": 150.0
   },
   {
    "id": "esti:20251212001",
@@ -22003,11 +22003,11 @@
    "qty_kg": 120000.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "30원/kg",
+   "win_raw": "185원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20251211004",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 30.0
+   "win_unit_price": 185.0
   },
   {
    "id": "esti:20251211003",
@@ -22051,11 +22051,11 @@
    "qty_kg": 130000.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "280원/kg",
+   "win_raw": "100원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20251211002",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 280.0
+   "win_unit_price": 100.0
   },
   {
    "id": "esti:20251211001",
@@ -22075,11 +22075,11 @@
    "qty_kg": 42000.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "120원/kg",
+   "win_raw": "420원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20251211001",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 120.0
+   "win_unit_price": 420.0
   },
   {
    "id": "re:20251212021:0",
@@ -29905,11 +29905,11 @@
    "qty_kg": 204930.0,
    "price_type": "총액입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "71315640원",
+   "win_raw": "57380400원",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20250902002",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 348.0
+   "win_unit_price": 280.0
   },
   {
    "id": "esti:20250902001",
@@ -43148,11 +43148,11 @@
    "qty_kg": 150380.0,
    "price_type": "단가입찰",
    "pre_raw": "예정가격 미설정원",
-   "win_raw": "180.1원/kg",
+   "win_raw": "120원/kg",
    "url": "https://www.re.or.kr/esti/viewEstiResultPage.do?estiAdNum=20241216004",
    "detail_ok": 2,
    "pre_unit_price": null,
-   "win_unit_price": 180.1
+   "win_unit_price": 120.0
   },
   {
    "id": "esti:20241216003",
@@ -61376,7 +61376,7 @@
    "start": "2017-09-20",
    "end": "2017-09-24",
    "open": "2017-09-24",
-   "status": "유찰",
+   "status": "개찰완료",
    "kind": "수의견적 (매각/최고가)",
    "cat": "혼합플라스틱",
    "region": "기타",
