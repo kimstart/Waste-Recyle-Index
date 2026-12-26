@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-25 23:05",
+ "updated": "2026-12-26 11:26",
  "domestic": [
+  {
+   "title": "재활용 플라스틱 잔류 수분을 공기로 측정하는 설비",
+   "source": "비건뉴스",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=430270",
+   "pub": "2026-12-25 23:05",
+   "more": 0,
+   "summary": "Coperion의 수분 분석 장치 DewTector는 플라스틱 펠릿 등 벌크 고체에 남은 수분을 측정한다. Coperion은 칼피셔 적정과 비교한 시험에서 500~3500ppm 구간의 측정 정확도를 제시했다. 12월 25일 카카오페이 퀴즈타임 정답 ‘금융워크북’…KB Pay·캐시워크도"
+  },
   {
    "title": "웨일스, 가정용 비닐 수거 2028년까지 의무화 추진",
    "source": "비건뉴스",
@@ -58,14 +66,6 @@
    "summary": "서울대학교 공과대학 건축학과 강현구 교수 공동연구팀이 한국사이언스와의 산학협력을 통해 폐플라스틱 100%를 원료로 한 연속 압출성형 건설자재 대량생산 기술을 개발하고 상용화 단계에 진입했다고 12월 22일 밝혔다. 그동안 폐플라스틱을 활용한 건설자재 개발은 국내외에서 꾸준히 시도돼 왔으나, 대부분 원료를 틀에 넣고 개별적으로 눌러 찍어내는 프레스 성형 방식에 의존해 생산 속도와 물량 확보에 한계가 있었다."
   },
   {
-   "title": "바이오플라스틱의 미래: 기술 혁신과 시장 동향",
-   "source": "플라스틱코리아",
-   "link": "http://www.plastickorea.co.kr/news/articleView.html?idxno=26439",
-   "pub": "2026-12-24 23:55",
-   "more": 0,
-   "summary": "규제 강화와 지속가능성 목표, 재생 가능한 원료를 활용한 기술 혁신에 힘입어 바이오플라스틱이 포장재와 의료 분야에서 기존 플라스틱을 대체할 수 있는 현실적인 소재로 주목받고 있다. 보다 지속가능한 플라스틱 대체 소재에 대한 전 세계적인 관심이 높아지면서 바이오플라스틱 시장에도 변화의 바람이 불고 있다. 기존 플라스틱에 비해 제한적인 물성, 환경적 이점에 대한 논란, 상대적으로 높은 생산비용 등이 대표적이다."
-  },
-  {
    "title": "기후에너지환경부, ‘순환경제 규제특례’ 참여기업 모집 개시",
    "source": "플라스틱코리아",
    "link": "http://www.plastickorea.co.kr/news/articleView.html?idxno=26493",
@@ -99,18 +99,18 @@
  ],
  "overseas": [
   {
+   "title": "Recycling by polymer viscosity: the next frontier in plastics sorting",
+   "source": "Packaging Gateway",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON0VWMHFWektKTjdsTVVycC1hbnVHTF9hVFdxcm1OQXBNWVVHdzAwd2NSQnVrS2JKalVpbmZ3X0NyWFhqRjkyVy1LTm81NGZoWUpJdkx4RVdVMldqN0w3X1ZyellNdzlPdDRwOHdGdnVONHNGWXRUUzBpeVhTSklMMlpvekF0aGRabU81VkFRcnBGNGRHTzFSMVBpSTY4LTRuUFRhUnhLc3ZtMUpRWDN1cU1B?oc=5",
+   "pub": "2026-12-24 16:54",
+   "more": 2
+  },
+  {
    "title": "EU seeks evidence on PPWR single-use packaging restrictions",
    "source": "Packaging Insights",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWR2S3FZSFNVSU1nZjBja183a2hUc25YeTFuaklMUUNidG1tNTV1ZFJXd1NfLXgyWVNEVjliRmZQZUxvclZaeFF1N3MxU01PWnNwelZoY1ZCcnhScl8ySFZUdzdzVWVIbDZxWG5Id1lXS0J4SWxKRU9xTUR5ZEl6VA?oc=5",
    "pub": "2026-12-23 18:48",
    "more": 0
-  },
-  {
-   "title": "ExxonMobil delays startup of second pyrolysis plastics recycling site",
-   "source": "Plastics News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQnJ1SWtvLVdFOHR5b2RLRzVqZ1hWdmhqLV9xZkZhMUtQcnJGMnp4aVhQM0lnMl8xajY1djZkbkxjcERUS1phekZVNXZXUEZua1hGQkxzcWIyMl9jeGxXS2FmSDhRNTZLdElXQmwwSUFQMVhoS2M4bVhwN0tGOThzN0ZfMkRPT0VPbzBvMU5OeG42UG8?oc=5",
-   "pub": "2026-12-23 02:36",
-   "more": 1
   }
  ]
 }
