@@ -1,97 +1,98 @@
->> [plastic] 수집 범위 국내 71시간 / 해외 72시간
+>> [plastic] 수집 범위 국내 83시간 / 해외 83시간
    [국내] '폐플라스틱' 5건
-   [국내] '재생원료 플라스틱' 3건
-   [국내] '재생플라스틱' 9건
-   [국내] '플라스틱 재활용' 14건
-   [국내] '페트 재활용' 5건
+   [국내] '재생원료 플라스틱' 6건
+   [국내] '재생플라스틱' 13건
+   [국내] '플라스틱 재활용' 18건
+   [국내] '페트 재활용' 6건
    [국내] '열분해유' 2건
    [국내] '화학적 재활용' 5건
-   [국내] '폐비닐' 2건
-   [국내] '재생원료 사용 의무' 2건
-   [국내] '플라스틱 협약' 3건
-   [국내] '순환경제 플라스틱' 5건
-   [국내] '재활용 선별장' 3건
-   [국내] 반복 소재어: ['기술']
+   [국내] '폐비닐' 3건
+   [국내] '재생원료 사용 의무' 3건
+   [국내] '플라스틱 협약' 2건
+   [국내] '순환경제 플라스틱' 6건
+   [국내] '재활용 선별장' 4건
+   [국내] 반복 소재어: []
    [해외] 'rPET' 3건
    [해외] '"recycled PET"' 10건
    [해외] '"chemical recycling"' 9건
    [해외] '"plastic pyrolysis"' 0건
    [해외] '"recycled content" plastic' 7건
-   [해외] '"plastics treaty"' 5건
+   [해외] '"plastics treaty"' 3건
    [해외] '"recycled polypropylene"' 5건
-   [해외] '"plastic recycling"' 13건
-   [해외] 'PPWR recycled' 6건
+   [해외] '"plastic recycling"' 9건
+   [해외] 'PPWR recycled' 4건
    [해외] '"recycled plastic" prices' 7건
-   [해외 전문지] plasticsnews.com 11건
-   [해외 전문지] plasticstoday.com 74건
-   [해외 전문지] packaginginsights.com 3건
-   [해외 전문지] resource-recycling.com 5건
-   [해외 전문지] recyclingtoday.com 12건
-   [해외 전문지] recyclinginternational.com 4건
+   [해외 전문지] plasticsnews.com 5건
+   [해외 전문지] plasticstoday.com 67건
+   [해외 전문지] packaginginsights.com 1건
+   [해외 전문지] resource-recycling.com 0건
+   [해외 전문지] recyclingtoday.com 11건
+   [해외 전문지] recyclinginternational.com 7건
    [해외 전문지] sustainableplastics.com 0건
    [해외 전문지] euwid-recycling.com 1건
    [해외 전문지] packagingeurope.com 0건
-   [해외 전문지] packaging-gateway.com 6건
-   [해외 전문지] letsrecycle.com 4건
-   [해외 전문지] icis.com 5건
+   [해외 전문지] packaging-gateway.com 2건
+   [해외 전문지] letsrecycle.com 2건
+   [해외 전문지] icis.com 3건
    [해외 RSS] Recycling Today 5건
-   [해외] 전문지 외 제외: 3News, ABC News & Headlines – Australian Broadcasting Corporation, AKIpress News Agency, BigMint, Inventiva, NewsGhana, The New Indian Express, stupidDOPE
->> [plastic] 국내 58건 → 12건, 해외 195건 → 1건
+   [해외] 전문지 외 제외: 3News, ABC News & Headlines – Australian Broadcasting Corporation, AKIpress News Agency, BigMint, Inventiva, The New Indian Express, stupidDOPE
+>> [plastic] 국내 73건 → 12건, 해외 161건 → 1건
+   - [비건뉴스] 캘리포니아 포장 규제, 2050년까지 폐플라스틱 약 5600만t 감축 전망
+   - [전자신문] [ESG칼럼] 재생원료에도 출생증명서가 필요하다…PPWR EPR과 식품용 PET
    - [헤럴드경제] 관악구, 재활용선별장 작업환경 개선…근로자 안전한 일터 조성
-   - [브런치] 10화 열분해유 특례는 실증을 규정 개정으로 넘겨야 성과다
    - [뉴스N연합] 농촌 폐비닐 16만 톤·폐농약용기 1800톤…전량 재활용했다
    - [브런치] 순환경제 기본계획, 재활용에서 무엇이 바뀌나
    - [비건뉴스] 재활용 플라스틱 잔류 수분을 공기로 측정하는 설비
    - [비건뉴스] 웨일스, 가정용 비닐 수거 2028년까지 의무화 추진
    - [뉴스프리존] 당진 폐비닐재활용시설서 불...4700만 원 재산피해
    - [대경일보] 경북대, 친환경 PET 재활용 기술 글로벌 사업화 추진
-   - [플라스틱코리아] 린드너 스핀오프 ‘린비로(Linviro)’, 플라스틱 재활용 특화 신형 분쇄기 ‘팔콘·호크’ 공개
    - [플라스틱코리아] 기후에너지환경부, ‘순환경제 규제특례’ 참여기업 모집 개시
    - [비건뉴스] 페트병 세척조에서 뚜껑은 뜨고 PET 조각은 가라앉는다
    - [브릿지경제] 인천대, 생분해성 플라스틱 퇴비화 실증…재활용 제도 개선 시험대
    - [Packaging Gateway] Recycling by polymer viscosity: the next frontier in plastics sorting
-   [요약] 실패 HTTPError: 10화 열분해유 특례는 실증을 규정 개정으로 넘겨야 성과다
    [요약] 실패 HTTPError: 순환경제 기본계획, 재활용에서 무엇이 바뀌나
-   [요약] 8/12건
+   [요약] 9/12건
 >> data/news_plastic.json, history/news_plastic_20261227.json 저장
->> [biogas] 수집 범위 국내 71시간 / 해외 72시간
-   [국내] '바이오가스' 3건
-   [국내] '바이오메탄' 0건
+>> [biogas] 수집 범위 국내 83시간 / 해외 83시간
+   [국내] '바이오가스' 5건
+   [국내] '바이오메탄' 실패: HTTPError
    [국내] '바이오가스 생산목표제' 2건
-   [국내] '유기성폐자원' 1건
-   [국내] '음식물류폐기물 바이오가스' 1건
+   [국내] '유기성폐자원' 0건
+   [국내] '음식물류폐기물 바이오가스' 2건
    [국내] '가축분뇨 바이오가스' 1건
    [국내] '혐기성소화' 0건
    [국내] '하수슬러지 바이오가스' 0건
-   [국내] '바이오가스화시설' 1건
+   [국내] '바이오가스화시설' 2건
    [국내] '음식물쓰레기 처리' 2건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 29건
-   [해외] 'biogas' 56건
-   [해외] '"renewable natural gas"' 9건
+   [해외] 'biomethane' 22건
+   [해외] 'biogas' 50건
+   [해외] '"renewable natural gas"' 10건
    [해외] '"anaerobic digestion"' 9건
-   [해외] 'biomethane price' 9건
-   [해외] '"guarantees of origin" biomethane' 1건
+   [해외] 'biomethane price' 7건
+   [해외] '"guarantees of origin" biomethane' 0건
    [해외] 'biomethane grid injection' 1건
    [해외] 'RNG landfill gas' 3건
-   [해외 전문지] bioenergy-news.com 9건
-   [해외 전문지] gasworld.com 3건
+   [해외 전문지] bioenergy-news.com 8건
+   [해외 전문지] gasworld.com 1건
    [해외 전문지] endswasteandbioenergy.com 1건
    [해외 전문지] argusmedia.com 3건
-   [해외 전문지] qcintel.com 19건
-   [해외 전문지] biomassmagazine.com 7건
+   [해외 전문지] qcintel.com 1건
+   [해외 전문지] biomassmagazine.com 6건
    [해외 전문지] europeanbiogas.eu 0건
    [해외 전문지] biogasworld.com 0건
    [해외 전문지] montelnews.com 0건
-   [해외 전문지] wastedive.com 6건
->> [biogas] 국내 11건 → 3건, 해외 165건 → 10건
+   [해외 전문지] wastedive.com 5건
+>> [biogas] 국내 14건 → 5건, 해외 127건 → 10건
+   - [더코리아] 한전, 국내 최초 건식 바이오가스 실증 플랜트 준공... 폐자원 활용 재생에너지 신사업 기반 마련 > 뉴스
+   - [중부일보] 인천 통합바이오가스화시설 총사업비 1천135억 확정… 2032년 준공
    - [다나와 자동차] 현대차, 바이오가스 활용 청정수소 생산시설 구축...수소충전소ㆍ수소버스에 공급 예정
    - [MTN 머니투데이방송] 음식물쓰레기가 에너지로…바이오가스 시대 연다[잔반경제 ③]
    - [파인드비] [2027 환경지도] 바이오가스 생산목표 2027년 공공 50% · 민간 10%
+   - [ANTARA News] PLN turns cattle manure into biogas for Lomboks households
    - [Bioenergy Insight Magazine] Emissions Analytics 2026 - Biogas Conference
    - [Economist.kg] Issyk-Kul plans to produce biogas and organic fertilisers from sewage waste
    - [The Tribune] Panchayati Raj Minister unveils ₹84L biogas plant
-   - [Farmers Weekly] Tips for biogas maize growers struggling to secure seed
    - [The Times of India] Gorakhpur to get ₹ 125cr biogas plant at Suthni
    - [Cartoq] Compressed Biogas (CBG) Blending In Transport CNG To Rise To 3 Percent Next Year
    - [Indian Masterminds] Mahanagar Gas Partners With Hindustan Waste Treatment to Set Up Biogas Plant in Mumbai
@@ -99,5 +100,5 @@
    - [Bioenergy Insight Magazine] Polish biogas group PGB starts building its first biomethane plant
    - [Hamro Patro] AEPC Seeks Proposals for Waste-to-Energy Biogas Projects
    [요약] 실패 HTTPError: 현대차, 바이오가스 활용 청정수소 생산시설 구축...수소충전소ㆍ수소버스에
-   [요약] 1/3건
+   [요약] 2/5건
 >> data/news_biogas.json, history/news_biogas_20261227.json 저장
