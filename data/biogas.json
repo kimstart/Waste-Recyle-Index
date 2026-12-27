@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 20:54",
+ "updated": "2026-12-27 21:00",
  "items": {
   "rec": {
    "name": "REC 현물",
@@ -21,7 +21,6 @@
    "prev_value": 66.51,
    "src": "Yahoo Finance (ICE Endex)",
    "spark": [
-    87.3,
     83.2,
     85.8,
     83.7,
