@@ -1,7 +1,7 @@
 {
  "ver": 2,
  "codes": true,
- "updated": "2026-12-27 10:30",
+ "updated": "2026-12-28 11:12",
  "bf_to": "2025-10-17",
  "bf_done": true,
  "results_updated": null,
@@ -503,6 +503,24 @@
    "kapt": false,
    "kapt_code": "",
    "title": "폐기물관리법에 따른 재활용가능자원 처리업체 선정 입찰공고(긴급)",
+   "url": "https://www.k-apt.go.kr/bid/bidList.do?type=3",
+   "region": "수도권",
+   "city": "경기"
+  },
+  {
+   "id": "kg2b_144697",
+   "sys": "KG2B전자입찰",
+   "way": "최고 낙찰",
+   "title_raw": "[경기] 재활용품 수거업체 선정 입찰 재공고(긴급)",
+   "end": "2026-12-22 17:00",
+   "state": "낙찰",
+   "win_amt": 9219600.0,
+   "apt": "브레인시티대광로제비앙그랜드센텀",
+   "reg": "2026-12-16",
+   "reg_dt": "2026-12-16 16:11:41",
+   "kapt": false,
+   "kapt_code": "",
+   "title": "재활용품 수거업체 선정 입찰 재공고(긴급)",
    "url": "https://www.k-apt.go.kr/bid/bidList.do?type=3",
    "region": "수도권",
    "city": "경기"
