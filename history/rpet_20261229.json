@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 02:01",
+ "updated": "2026-12-29 13:18",
  "points": [
   {
    "id": "26464ee4bd",
@@ -1674,6 +1674,29 @@
    "krw_low": 1325.6,
    "krw_high": 1325.6,
    "krw_kg": 1325.6
+  },
+  {
+   "date": "2026-12-28",
+   "basis": "",
+   "grade": "rPET",
+   "region": "국내",
+   "cur": "KRW",
+   "per": "kg",
+   "low": 1350.0,
+   "high": 1350.0,
+   "virgin_low": null,
+   "virgin_high": null,
+   "premium": null,
+   "quote": "기후에너지환경부의 규제영향분석서에 따르면 지난해 일반 페트 원료 가격은 ㎏당 1350원, 재생 페트는 1750원으로 약 30% 차이가 났다.",
+   "title": "음료 페트병 재생원료 의무비율 상향…업계, 원가 부담·수급 확보 ‘이중고’",
+   "source": "이데일리",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02646966645683112&mediaCodeNo=257",
+   "auto": true,
+   "id": "d8ae991f17",
+   "fx": 1.0,
+   "krw_low": 1350.0,
+   "krw_high": 1350.0,
+   "krw_kg": 1350.0
   }
  ],
  "fx": {
@@ -2011,6 +2034,9 @@
   "폐페트1서재생원료630g회수가능성": "2026-12-27",
   "top10bestplasticrecyclingcompaniesinindiain2027": "2026-12-27",
   "indiapetweeklyproducerpricehikesliftmarketsentimentspotpricesremainlargelystable": "2026-12-27",
-  "esg칼럼재생원료에도출생증명서가필요하다ppwrepr과식품용pet": "2026-12-27"
+  "esg칼럼재생원료에도출생증명서가필요하다ppwrepr과식품용pet": "2026-12-27",
+  "texascityreports2026wasteandrecyclingmilestones": "2026-12-29",
+  "emvcapitalssubsidiariesaimtorestartthenetherlandsplasticsrecyclingplant": "2026-12-29",
+  "음료페트병재생원료의무비율상향업계원가부담수급확보이중고": "2026-12-29"
  }
 }

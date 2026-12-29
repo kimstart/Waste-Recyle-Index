@@ -1,8 +1,3 @@
->> [검색] "rPET" price tonne 실패: HTTPError
->> [검색] "PET bales" prices 실패: HTTPError
->> [검색] rPET 가격 실패: HTTPError
->> [검색] 재생 페트 가격 실패: HTTPError
->> [검색] 재생 PET 칩 가격 실패: HTTPError
->> [검색] 재생원료 페트 단가 실패: HTTPError
->> 기사 0건 확인, 자동 추출 0건 추가 (확인 60 · 자동 12)
+>> [추가] 2026-12-28 국내 rPET KRW 1350.0-1350.0/kg | 이데일리 | 기후에너지환경부의 규제영향분석서에 따르면 지난해 일반 페트 원료 가격은 ㎏당 1350원, 재생 페트는 1750원으로 약 30% 차이가 났다.
+>> 기사 3건 확인, 자동 추출 1건 추가 (확인 60 · 자동 13)
 >> data/rpet.json, history/rpet_20261229.json 저장

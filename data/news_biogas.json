@@ -1,23 +1,45 @@
 {
- "updated": "2026-12-29 01:59",
+ "updated": "2026-12-29 13:16",
  "domestic": [
   {
-   "title": "한전, 국내 최초 건식 바이오가스 실증 플랜트 준공... 폐자원 활용 재생에너지 신사업 기반 마련 > 뉴스",
-   "source": "더코리아",
-   "link": "https://www.thekorea.kr/news/580875",
-   "pub": "2026-12-27 17:58",
-   "more": 0
+   "title": "바이오가스 생산목표제 시행 1년, 성과와 과제",
+   "source": "뉴스와이어",
+   "link": "https://www.newswire.co.kr/newsRead.php?no=1050420",
+   "pub": "2026-12-29 11:00",
+   "more": 1
   },
   {
-   "title": "인천 통합바이오가스화시설 총사업비 1천135억 확정… 2032년 준공",
-   "source": "중부일보",
-   "link": "https://www.joongboo.com/news/articleView.html?idxno=363746271",
-   "pub": "2026-12-27 16:23",
+   "title": "서산시시설관리공단, 전국 최초 통합 바이오가스화시설 견학 ‘북적’",
+   "source": "충남인터넷뉴스",
+   "link": "https://www.shanews.com/news/articleView.html?idxno=569109",
+   "pub": "2026-12-29 10:25",
+   "more": 2,
+   "summary": "서산시시설관리공단이 운영하는 ‘서산시 자원순환형 바이오가스화시설’이 견학 방문단 증가와 높은 만족도를 바탕으로 자원순환 분야의 대표적인 벤치마킹 시설로 자리매김하고 있다. 방문 인원은 총 459명으로 지난해 317명 대비 44.8% 증가했다. 올해 하반기 견학 만족도 조사에서는 종합 만족도 93.3점과 긍정 응답률 95.0%를 기록했다."
+  },
+  {
+   "title": "기후부, 바이오가스법 시행규칙 일부 개정령 공포",
+   "source": "가스신문",
+   "link": "https://www.gasnews.com/news/articleView.html?idxno=128391",
+   "pub": "2026-12-29 08:50",
    "more": 0,
-   "summary": "인천시가 추진 중인 통합바이오가스화시설 조성사업의 총사업비가 확정돼 2032년 준공을 목표로 추진된다. 27일 중부일보 취재를 종합하면 시는 지난 17일 기획재정부 등 관계부처와 협의를 거쳐 통합바이오가스화시설 조성사업의 총사업비를 1천135억 원으로 확정했다. 시는 앞으로 기본계획 고시와 입찰방법 심의, 기본설계 등의 절차를 밟아 2029년 6월 착공하고 2032년 준공할 계획이다."
+   "summary": "기후부가 29일 ‘유기성 폐자원을 활용한 바이오가스의 생산 및 이용 촉진법(이하 바이오가스법) 시행규칙’ 일부 개정령을 공포했다. 바이오가스법은 가축분뇨·음식물쓰레기·하수슬러지 등 유기성 폐자원을 친환경 에너지인 바이오가스로 전환하도록 공공과 민간에 생산 의무를 부여하는 법률로, 2022년 12월 제정되어 2023년 12월 31일부터 시행되고 있다."
   }
  ],
  "overseas": [
+  {
+   "title": "Snam agrees strategic sale of 28 biogas plants",
+   "source": "Inspenet",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GYVhwaTVuOVVnb3Jhcmo4SkY5TF9RakkwaXpELXl6YmVBRG5UdnlrOFFYZEJodm9hTUtBVU1mU0F3YXVfV2htcEpKd2loYXJzMVRTMHFadlpSVVRrUWpIaEVval9XUDB3ckhIOURB?oc=5",
+   "pub": "2026-12-29 04:37",
+   "more": 0
+  },
+  {
+   "title": "ENGIE and Oleon sign a 10-year biomethane purchase agreement",
+   "source": "Biomass Magazine",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVlidkI5UDg5RWkwblFjU3BUU3lDN2c4WGpiMFpIU21jbHR0TXlQeDVCYktZek03QWpKVHhKeEQwY0gtWDU1Y20wMGVUaEd5SzdjMHpLeDB3WTZXX0pYendaMUFvSmpnSXNjNkxZVVJFS0ZRS0ZvYW5NQWdSM1N0dEZmdzJiWXhjX1h5RUU2eTdjZXNPeGVNS3dma3RSZw?oc=5",
+   "pub": "2026-12-29 03:50",
+   "more": 0
+  },
   {
    "title": "Collecting, Transporting Cow Dung For Biogas Plant Is Composite Supply, Attracts 18% GST: Rajasthan AAAR",
    "source": "LiveLawBiz",
@@ -44,7 +66,7 @@
    "source": "SNNewsWatch.com",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTBvSXMyd2ExSjFWcUpvMkE1M2JNUEJxWDV5Q2lOTVNOQ3lCa1RKeWl5UjFaWUQxdGp2eGZvc1ROS0FCaHIwd0M0U3R6MzdfWXNWRlYzdDUtYlA4ZW94Wmo5djRjZFhiZF96YU1zUFFxTXFIbVE2cE1HSmJENkRxZVNoQkpQN05GMC0xUmlfQkFkS3hQZDZ0WXNnZWxDLVgy?oc=5",
    "pub": "2026-12-27 00:00",
-   "more": 0
+   "more": 1
   },
   {
    "title": "Energy and farming leaders call for action to unlock Wales’ green gas potential",
@@ -72,7 +94,7 @@
    "source": "Bioenergy Insight Magazine",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XSjJWSDB6UnpKaUp0eGtsV3JDbC1nR09KUGFQUkJ1SGhmc1lXVEw3YjJVUGFTaGVmZlVBUUNsLUhHRngxT3hESnVOLTdhTk8yc3B4aUgtanRnelVPRGRyZ3RYcF9vNXAtLXZCeGlXcTJ5TkVjc2dwQV8zWDg?oc=5",
    "pub": "2026-12-26 15:54",
-   "more": 0
+   "more": 1
   }
  ]
 }

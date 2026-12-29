@@ -1,89 +1,94 @@
 >> [plastic] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '폐플라스틱' 6건
-   [국내] '재생원료 플라스틱' 4건
-   [국내] '재생플라스틱' 11건
-   [국내] '플라스틱 재활용' 21건
-   [국내] '페트 재활용' 5건
+   [국내] '폐플라스틱' 11건
+   [국내] '재생원료 플라스틱' 3건
+   [국내] '재생플라스틱' 12건
+   [국내] '플라스틱 재활용' 20건
+   [국내] '페트 재활용' 6건
    [국내] '열분해유' 0건
-   [국내] '화학적 재활용' 7건
-   [국내] '폐비닐' 3건
-   [국내] '재생원료 사용 의무' 4건
+   [국내] '화학적 재활용' 11건
+   [국내] '폐비닐' 7건
+   [국내] '재생원료 사용 의무' 3건
    [국내] '플라스틱 협약' 1건
-   [국내] '순환경제 플라스틱' 7건
-   [국내] '재활용 선별장' 3건
-   [국내] 반복 소재어: []
+   [국내] '순환경제 플라스틱' 5건
+   [국내] '재활용 선별장' 1건
+   [국내] 반복 소재어: ['개발', '자원']
    [해외] 'rPET' 2건
    [해외] '"recycled PET"' 9건
-   [해외] '"chemical recycling"' 8건
+   [해외] '"chemical recycling"' 7건
    [해외] '"plastic pyrolysis"' 0건
-   [해외] '"recycled content" plastic' 10건
-   [해외] '"plastics treaty"' 2건
-   [해외] '"recycled polypropylene"' 5건
-   [해외] '"plastic recycling"' 11건
+   [해외] '"recycled content" plastic' 9건
+   [해외] '"plastics treaty"' 3건
+   [해외] '"recycled polypropylene"' 4건
+   [해외] '"plastic recycling"' 12건
    [해외] 'PPWR recycled' 5건
-   [해외] '"recycled plastic" prices' 10건
+   [해외] '"recycled plastic" prices' 6건
    [해외 전문지] plasticsnews.com 1건
-   [해외 전문지] plasticstoday.com 55건
-   [해외 전문지] packaginginsights.com 1건
+   [해외 전문지] plasticstoday.com 52건
+   [해외 전문지] packaginginsights.com 0건
    [해외 전문지] resource-recycling.com 0건
-   [해외 전문지] recyclingtoday.com 5건
-   [해외 전문지] recyclinginternational.com 5건
+   [해외 전문지] recyclingtoday.com 9건
+   [해외 전문지] recyclinginternational.com 4건
    [해외 전문지] sustainableplastics.com 0건
    [해외 전문지] euwid-recycling.com 0건
    [해외 전문지] packagingeurope.com 0건
-   [해외 전문지] packaging-gateway.com 0건
+   [해외 전문지] packaging-gateway.com 1건
    [해외 전문지] letsrecycle.com 0건
-   [해외 전문지] icis.com 3건
+   [해외 전문지] icis.com 2건
    [해외 RSS] Recycling Today 5건
-   [해외] 전문지 외 제외: ABC News & Headlines – Australian Broadcasting Corporation, BigMint, Biomass Magazine, Dassault Systèmes, Herald.Wales, Inventiva, Plastech, Protein Production Technology International, The Guardian Nigeria News, The Korea Times, stupidDOPE
->> [plastic] 국내 72건 → 12건, 해외 137건 → 0건
-   - [경북매일] 폐플라스틱으로 친환경 철강 생산…영남대 연구팀 주목
-   - [비건뉴스] 국표원, 재활용 음극재 등 GR 인증 대상 15개 선정
+   [해외] 전문지 외 제외: ABC News & Headlines – Australian Broadcasting Corporation, Bay to Bay News, BigMint, Biomass Magazine, DD News, Dassault Systèmes, Herald.Wales, Inventiva, Plastech, The Guardian Nigeria News, The Korea Times, stupidDOPE
+>> [plastic] 국내 80건 → 12건, 해외 131건 → 1건
+   - [국민기자뉴스] 서울대 강현구 교수 공동연구팀, 폐플라스틱 100% 연속 압출 건설자재 개발
+   - [한국소통투데이] 양양군, 재활용품 수거 우수 읍·면 선정…자원순환 활성화
+   - [이투데이] 한국화학산업협회, 폐플라스틱 재활용 제품 환경성 평가 기준 마련
+   - [남북경협뉴스] [북한 경제의 속살③] 고철부터 폐비닐까지…북한의 재활용 경제
+   - [유스연합] GR 인증 새 대상 15개 품목 선정…재활용 제품 품질기준 2027년부터 만든다
+   - [강원도민일보] 춘천 효자2동 통장협 폐페트병 재활용 수익금 기탁
+   - [타임뉴스] 동대문구, 우유팩·페트병 등 25톤 모아 온실가스 30톤 줄였다.
    - [충청비즈] 충북대 앵커사업단, 충북도민과 도시유전 시설 방문 … "폐플라스틱 자원화 가능성 모색"
-   - [m.newstonight.kr] 동대문구, 우유팩·페트병 등 25톤 모아 온실가스 30톤 줄였다.
    - [뉴스파이어] 글로벌 공급망 안정을 위해 우수재활용인증 신규품목 확대
    - [이데일리] 음료 페트병 재생원료 의무비율 상향…업계, 원가 부담·수급 확보 ‘이중고’
-   - [https://press.theleader.kr/] 건국대 고문주 교수팀, 기존 생산설비로 만드는 ‘재활용 가능한’ 에폭시 수지 개발
-   - [IndexBox] 건축 안전 규정 강화·전자기기 소형화에 글로벌 난연 플라스틱 시장 2035년까지 성장 - 뉴스 및 통계
+   - [투데이안] 건국대 고문주 교수팀, 기존 생산설비로 만드는 ‘재활용 가능한’ 에폭시 수지 개발
    - [뉴스프리존] 아산 폐비닐재활용시설에서 불...인명피해 없어
-   - [비건뉴스] 캘리포니아 포장 규제, 2050년까지 폐플라스틱 약 5600만t 감축 전망
-   - [서울일보] 관악, 재활용선별장 작업환경 개선…근로자 안전 강화
-   - [전자신문] [ESG칼럼] 재생원료에도 출생증명서가 필요하다…PPWR EPR과 식품용 PET
-   [요약] 10/12건
+   - [Recycling Today] EMV Capital’s subsidiaries aim to restart the Netherlands plastics recycling plant
+   [요약] 실패 RemoteDisconnected: 동대문구, 우유팩·페트병 등 25톤 모아 온실가스 30톤 줄였다.
+   [요약] 11/12건
 >> data/news_plastic.json, history/news_plastic_20261229.json 저장
 >> [biogas] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '바이오가스' 2건
+   [국내] '바이오가스' 3건
    [국내] '바이오메탄' 0건
-   [국내] '바이오가스 생산목표제' 0건
-   [국내] '유기성폐자원' 1건
-   [국내] '음식물류폐기물 바이오가스' 1건
-   [국내] '가축분뇨 바이오가스' 0건
+   [국내] '바이오가스 생산목표제' 2건
+   [국내] '유기성폐자원' 3건
+   [국내] '음식물류폐기물 바이오가스' 0건
+   [국내] '가축분뇨 바이오가스' 2건
    [국내] '혐기성소화' 0건
-   [국내] '하수슬러지 바이오가스' 0건
-   [국내] '바이오가스화시설' 1건
-   [국내] '음식물쓰레기 처리' 0건
+   [국내] '하수슬러지 바이오가스' 2건
+   [국내] '바이오가스화시설' 2건
+   [국내] '음식물쓰레기 처리' 2건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 10건
-   [해외] 'biogas' 43건
-   [해외] '"renewable natural gas"' 9건
+   [해외] 'biomethane' 12건
+   [해외] 'biogas' 48건
+   [해외] '"renewable natural gas"' 10건
    [해외] '"anaerobic digestion"' 10건
-   [해외] 'biomethane price' 4건
+   [해외] 'biomethane price' 6건
    [해외] '"guarantees of origin" biomethane' 0건
    [해외] 'biomethane grid injection' 2건
-   [해외] 'RNG landfill gas' 4건
-   [해외 전문지] bioenergy-news.com 5건
+   [해외] 'RNG landfill gas' 5건
+   [해외 전문지] bioenergy-news.com 4건
    [해외 전문지] gasworld.com 3건
-   [해외 전문지] endswasteandbioenergy.com 실패: HTTPError
+   [해외 전문지] endswasteandbioenergy.com 0건
    [해외 전문지] argusmedia.com 1건
    [해외 전문지] qcintel.com 1건
-   [해외 전문지] biomassmagazine.com 3건
+   [해외 전문지] biomassmagazine.com 7건
    [해외 전문지] europeanbiogas.eu 0건
    [해외 전문지] biogasworld.com 0건
    [해외 전문지] montelnews.com 0건
-   [해외 전문지] wastedive.com 1건
->> [biogas] 국내 5건 → 2건, 해외 96건 → 8건
-   - [더코리아] 한전, 국내 최초 건식 바이오가스 실증 플랜트 준공... 폐자원 활용 재생에너지 신사업 기반 마련 > 뉴스
-   - [중부일보] 인천 통합바이오가스화시설 총사업비 1천135억 확정… 2032년 준공
+   [해외 전문지] wastedive.com 0건
+>> [biogas] 국내 16건 → 3건, 해외 109건 → 10건
+   - [뉴스와이어] 바이오가스 생산목표제 시행 1년, 성과와 과제
+   - [충남인터넷뉴스] 서산시시설관리공단, 전국 최초 통합 바이오가스화시설 견학 ‘북적’
+   - [가스신문] 기후부, 바이오가스법 시행규칙 일부 개정령 공포
+   - [Inspenet] Snam agrees strategic sale of 28 biogas plants
+   - [Biomass Magazine] ENGIE and Oleon sign a 10-year biomethane purchase agreement
    - [LiveLawBiz] Collecting, Transporting Cow Dung For Biogas Plant Is Composite Supply, Attracts 18% GST: Rajasthan AAAR
    - [Bioenergy Insight Magazine] RNG COALITION
    - [ANTARA News] PLN turns cattle manure into biogas for Lomboks households
@@ -92,5 +97,5 @@
    - [BusinessToday Malaysia] The Unfulfilled Promise Of Biomethane: The Critical Gap Between Technology And Economics
    - [BioEnergy Times] Christmas food waste boosts Denmark’s biogas production by up to 60%
    - [Bioenergy Insight Magazine] Emissions Analytics 2026 - Biogas Conference
-   [요약] 1/2건
+   [요약] 2/3건
 >> data/news_biogas.json, history/news_biogas_20261229.json 저장
