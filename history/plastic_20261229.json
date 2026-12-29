@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 12:57",
+ "updated": "2026-12-29 16:37",
  "items": {
   "r_comp_pet": {
    "name": "압축 PET",
@@ -976,6 +976,21 @@
     2370
    ],
    "src": "관세청 품목별 수출입실적"
+  },
+  "rpet_kr": {
+   "name": "국내 rPET",
+   "item": "이데일리 보도",
+   "unit": "원/kg",
+   "date": "2026-12-28",
+   "value": 1350.0,
+   "prev_date": null,
+   "prev_value": null,
+   "spark": [
+    1350.0
+   ],
+   "src": "이데일리",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02646966645683112&mediaCodeNo=257",
+   "auto": true
   }
  },
  "extra": {
