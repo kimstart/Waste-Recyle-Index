@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 13:25",
+ "updated": "2026-12-30 02:15",
  "laws": {
   "자원의 절약과 재활용촉진에 관한 법률": {
    "name": "자원의 절약과 재활용촉진에 관한 법률",
@@ -82,9 +82,9 @@
    "name": "플라스틱 재생원료 사용의무에 관한 고시",
    "target": "admrul",
    "kind": "일부개정",
-   "promulgated": "2025-10-01",
-   "effective": "2025-10-01",
-   "no": "2025-165",
+   "promulgated": "2026-12-28",
+   "effective": "2027-01-01",
+   "no": "2026-337",
    "ministry": "기후에너지환경부",
    "why": "페트병 사용의무율 2026 10% → 2027 15% 개정안(2026.9.7 행정예고) 확정 여부",
    "url": "https://www.law.go.kr/행정규칙/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%8B%B1%20%EC%9E%AC%EC%83%9D%EC%9B%90%EB%A3%8C%20%EC%82%AC%EC%9A%A9%EC%9D%98%EB%AC%B4%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B3%A0%EC%8B%9C"
@@ -168,6 +168,13 @@
   }
  },
  "posts": [
+  {
+   "key": "10598:1918570",
+   "board": "보도자료",
+   "title": "메가프로젝트 지원, 순환경제사회 전환 등 기후부 조직 개편안, 국무회의 의결",
+   "date": "2026-12-29",
+   "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1918570&boardMasterId=939&boardCategoryId=&decorator="
+  },
   {
    "key": "10557:1918070",
    "board": "행정예고",
@@ -261,6 +268,18 @@
   }
  ],
  "events": [
+  {
+   "date": "2026-12-30",
+   "type": "법령·고시",
+   "title": "플라스틱 재생원료 사용의무에 관한 고시 일부개정 (발령 2026-12-28, 시행 2027-01-01)",
+   "url": "https://www.law.go.kr/행정규칙/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%8B%B1%20%EC%9E%AC%EC%83%9D%EC%9B%90%EB%A3%8C%20%EC%82%AC%EC%9A%A9%EC%9D%98%EB%AC%B4%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B3%A0%EC%8B%9C"
+  },
+  {
+   "date": "2026-12-30",
+   "type": "보도자료",
+   "title": "메가프로젝트 지원, 순환경제사회 전환 등 기후부 조직 개편안, 국무회의 의결",
+   "url": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1918570&boardMasterId=939&boardCategoryId=&decorator="
+  },
   {
    "date": "2026-12-29",
    "type": "법령·고시",
@@ -368,6 +387,7 @@
   "10598:1916330",
   "10598:1916340",
   "10598:1916990",
+  "10598:1918570",
   "68:89024",
   "71:1941",
   "71:1946",
