@@ -1,19 +1,27 @@
 {
- "updated": "2026-12-29 13:16",
+ "updated": "2026-12-30 00:15",
  "domestic": [
   {
+   "title": "[충남/서산시] 전국 최초 '바이오가스 통합시설' 재정 혁신, '3억4천만원' 수익...이완섭 시장 “적극행정 통해 성과 창출”",
+   "source": "한국지방정부신문",
+   "link": "https://www.localnewsroom.co.kr/news/articleView.html?idxno=9464",
+   "pub": "2026-12-29 15:48",
+   "more": 0,
+   "summary": "충남 서산시(시장 이완섭)가 전국 최초로 구축한 4종 유기성 폐자원 통합 바이오가스화시설을 활용해 초과 생산실적을 다른 지방정부에 판매하고 3억4천만원의 수익을 확보하는 등 환경정책을 재정 성과로 연결했다. 2025년 바이오가스 생산량은 266만7천194N㎥로 법정 목표량인 117만2천736N㎥의 약 2.27배에 달했다. 나머지 40%는 민간 발전사에 공급돼 연간 약 4천만원의 세외수입을 올리고 있다."
+  },
+  {
    "title": "바이오가스 생산목표제 시행 1년, 성과와 과제",
-   "source": "뉴스와이어",
-   "link": "https://www.newswire.co.kr/newsRead.php?no=1050420",
+   "source": "AI경기방송",
+   "link": "https://www.kfm.co.kr/news/2026122975508",
    "pub": "2026-12-29 11:00",
-   "more": 1
+   "more": 0
   },
   {
    "title": "서산시시설관리공단, 전국 최초 통합 바이오가스화시설 견학 ‘북적’",
    "source": "충남인터넷뉴스",
    "link": "https://www.shanews.com/news/articleView.html?idxno=569109",
    "pub": "2026-12-29 10:25",
-   "more": 2,
+   "more": 3,
    "summary": "서산시시설관리공단이 운영하는 ‘서산시 자원순환형 바이오가스화시설’이 견학 방문단 증가와 높은 만족도를 바탕으로 자원순환 분야의 대표적인 벤치마킹 시설로 자리매김하고 있다. 방문 인원은 총 459명으로 지난해 317명 대비 44.8% 증가했다. 올해 하반기 견학 만족도 조사에서는 종합 만족도 93.3점과 긍정 응답률 95.0%를 기록했다."
   },
   {
@@ -27,6 +35,27 @@
  ],
  "overseas": [
   {
+   "title": "Nabil Group Plans Tk 1,200 Crore Solar Push and Poultry Waste Biogas Plant in Bangladesh",
+   "source": "International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU0E0VXVWTWRjWUR2bFk4MDJZMUQtSDRNNDhUM3NNeEdFZFpKWmw0dV9kX1RWcWM5T29wc2p1T3dSVV9JV0d3ZEJhc1diZUFWN3NQWmo5dnNzSWEzZDJWQTVpcjBFVWM1UXVvMWhZUEZwOGEwekRRSDgzMXBOTlBXRENKM25EOVo2NFE?oc=5",
+   "pub": "2026-12-29 23:28",
+   "more": 0
+  },
+  {
+   "title": "Fluence Secures ~US $3.9 Million Italian Biomethane and Wastewater Contract",
+   "source": "TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeTdoV0hZVUtacFcxV21qMkw3OEkwOUdOMGFYMUxGakZESGkxaHI3V1BHYzVjTjQ4aEF1QU1NS05ybV9xOGZQTTF3MG83cUlnMFZJY19KUVByNHlHU0FSQ0g1ZGZXZEFmSWJsLWktYjFXMVRFN3VjRDlTbDJPM01iSlBtckhBUmZRVldVaDhfWENFRVJMZkp1QlVuRkEzWUlDTjJuaHdqcGxmSFByQ2t1VTQwQ2xWRlFqb3YteWl6cEFFcjg?oc=5",
+   "pub": "2026-12-29 07:27",
+   "more": 2
+  },
+  {
+   "title": "GLS Tanks 2026 - Biogas Conference",
+   "source": "Bioenergy Insight Magazine",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UZnpXZDB6UHcxdm1qSzBibnhQZk4wWW9vZVRUT1pDb0hzcFlRWlk2WVZWa1RwM2JjMnJYdm1XaGZKR0NOeUpleFZXQ3RpeDA1WDVQUzBobFoxcjVoSlN6dDF3UkJzQWZ2YlpZcVFUVQ?oc=5",
+   "pub": "2026-12-29 04:38",
+   "more": 0
+  },
+  {
    "title": "Snam agrees strategic sale of 28 biogas plants",
    "source": "Inspenet",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GYVhwaTVuOVVnb3Jhcmo4SkY5TF9RakkwaXpELXl6YmVBRG5UdnlrOFFYZEJodm9hTUtBVU1mU0F3YXVfV2htcEpKd2loYXJzMVRTMHFadlpSVVRrUWpIaEVval9XUDB3ckhIOURB?oc=5",
@@ -38,14 +67,7 @@
    "source": "Biomass Magazine",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVlidkI5UDg5RWkwblFjU3BUU3lDN2c4WGpiMFpIU21jbHR0TXlQeDVCYktZek03QWpKVHhKeEQwY0gtWDU1Y20wMGVUaEd5SzdjMHpLeDB3WTZXX0pYendaMUFvSmpnSXNjNkxZVVJFS0ZRS0ZvYW5NQWdSM1N0dEZmdzJiWXhjX1h5RUU2eTdjZXNPeGVNS3dma3RSZw?oc=5",
    "pub": "2026-12-29 03:50",
-   "more": 0
-  },
-  {
-   "title": "Collecting, Transporting Cow Dung For Biogas Plant Is Composite Supply, Attracts 18% GST: Rajasthan AAAR",
-   "source": "LiveLawBiz",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbWtBb3NJcEhmQlo4a21YR3JrMWxDT0oyanZxTVRlSVVEbmJTb0FsQllWV3dRNXJacUMzRDBvdnZlSDc3NnpsTDZxY01SbU5PNnU2MnRDSGlqWXBYZ016cmlDZ0pvR1F2cFlhLWE0c3JyRGpSa0VaODRUcmhhaGVVT2ZVYVhzXzhTS0sySGZYVDlSSUVYRmhPejA3Wm1IdFc3RmZhRE1rZGh6UHpvc0x2WUJzek1lNGxWSFlaeTJyQl95T0VuVG1oMnBma3UtdTFKTUw1QmFndUJjWG_SAeABQVVfeXFMT0YxVWZZdFlFTjF1TmpFMDVNQ0FGTnpkelJJLXR5RmdRQmpYX1dTS3A5eUZhNUQtM2tuVllsZFE2T2lRMEpzczJmakVabEc2RmZuSWVEUmlfVFE5Vlc1ektZU20teDBjOXR1SUxRZ1FpaG44aXhfUlZjZmk4dXVudjJSV0p4bUFnalF6aUVHSHh6RU91am45MjFSME1RV3plbWpRb3pxckZlam1DNnR1cDB1ZUptTjJ6d21YeVZkNEdDQUFkUU5scl93U3hGbzFQZlctblVrempETE12OFhiNFg?oc=5",
-   "pub": "2026-12-28 15:47",
-   "more": 0
+   "more": 1
   },
   {
    "title": "RNG COALITION",
@@ -59,41 +81,13 @@
    "source": "ANTARA News",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdkNsYmp0eFBFb3N6alZSU1FfaE14Mi1PSE15cTZkeWxmSWtjVDU1Y3BQUWxNMVd4bVAzTVVqajJuNWFsWmFOM2V0c0ZVbGNuakxEMUY4bzRGMzcyYUExaHJQVk40bzVkbXB1MTJ2UDk3cXpYd2Y1SHMyZFVLRjgtLUtMVU9FdzdaSk9pLUFKRl81bmQ5M0YtN3FCdmfSAaIBQVVfeXFMTkFINkwtZUg2eU5aTXRoOUdhNzF5b1hrNXNfQ1BHTzZVa293eFNzOHJodVIzTk5LTF9uZm45NDdhM0VyNkI2TE81eVFQdl9JWXdJNzRqX19zVm1oaHN6eFBHa3pIcDVqRXdnekRxUUtzR0k5UVk0bVdIV3dJMUlILTNpODRvZDNVd3hiNTI1dVh5QzQ5d2hRNDNVSDJzaWVXR29n?oc=5",
    "pub": "2026-12-27 22:21",
-   "more": 1
-  },
-  {
-   "title": "Forest co-op studying renewable natural gas project",
-   "source": "SNNewsWatch.com",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTBvSXMyd2ExSjFWcUpvMkE1M2JNUEJxWDV5Q2lOTVNOQ3lCa1RKeWl5UjFaWUQxdGp2eGZvc1ROS0FCaHIwd0M0U3R6MzdfWXNWRlYzdDUtYlA4ZW94Wmo5djRjZFhiZF96YU1zUFFxTXFIbVE2cE1HSmJENkRxZVNoQkpQN05GMC0xUmlfQkFkS3hQZDZ0WXNnZWxDLVgy?oc=5",
-   "pub": "2026-12-27 00:00",
-   "more": 1
-  },
-  {
-   "title": "Energy and farming leaders call for action to unlock Wales’ green gas potential",
-   "source": "Herald.Wales",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUkpIVU9qcGc3X1lOdnVzZlVCR0pXNlNmNjZNTFR2bkFVaUxqbDJLMUtZYXNweVhMMWJvUkZhazFody1Oa0FWSnlDeTBMRGdJQmR4MFYyUm9PNDJHcFJqRnVpRVhNS2tWQUVfQ0J6ZGNHSHJNaHJ4cGdoclRlNlIwaEU0Q2FCTUx4VDA0cWpUZ0kzRUxxM3MteG9lcVFtTEZKZzdHZmFMQ04wUWZpZGRqVTJJUFFxdVQxdTNDNnVIdw?oc=5",
-   "pub": "2026-12-26 21:16",
-   "more": 1
-  },
-  {
-   "title": "The Unfulfilled Promise Of Biomethane: The Critical Gap Between Technology And Economics",
-   "source": "BusinessToday Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbC0tbVQ4UkpEWEdPLThQYjVWd2VDMVd2TlNIWFFZWkFVSzQxaVAzNDBEVlFWT2k4bmROY1hXMkltZVRrWVBkR3VUVTRxVjJVQ3JvRThwWnFpVVlWUlhrVW4wMkpWbDRBR0REb2hXcUoyelRRT2lxek00OFJsWGtIOEx2ZExlVmFBS3daUUJ0X0lKWDZpaHYxSEVDa0dCT0FjamxZbFM1a2pRMk5nRm1oTmhRLVFXMzZjS0g2bEk3VDg1R3FvU2o3ZXRvMl8?oc=5",
-   "pub": "2026-12-26 19:04",
    "more": 0
   },
   {
-   "title": "Christmas food waste boosts Denmark’s biogas production by up to 60%",
-   "source": "BioEnergy Times",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0ZWdEJlVUVvMm9WSnBJYmFUNTlRS2FZYUM5VGk0RUppVmptMTNBYjNNYlU1VVRUVUFHTnRyQS1IZC0zLVlzakNvN1hWRW1DSDBJckdHLV9hemJXNWZDVnUzTXc4d1VFVF9ISWVQSkJOaUg1dHV2SktCV1R0MDhzX3JHSlQwajRnMW9Pb2pOVGx1Z3Rfb0tyWmZB?oc=5",
-   "pub": "2026-12-26 18:06",
-   "more": 0
-  },
-  {
-   "title": "Emissions Analytics 2026 - Biogas Conference",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XSjJWSDB6UnpKaUp0eGtsV3JDbC1nR09KUGFQUkJ1SGhmc1lXVEw3YjJVUGFTaGVmZlVBUUNsLUhHRngxT3hESnVOLTdhTk8yc3B4aUgtanRnelVPRGRyZ3RYcF9vNXAtLXZCeGlXcTJ5TkVjc2dwQV8zWDg?oc=5",
-   "pub": "2026-12-26 15:54",
+   "title": "“Stable operation but limited growth” - Interview with David Kančo on the Slovak biogas sector",
+   "source": "CEEnergynews",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZVlPMzZOc3pfWnBsNTFHZzU0RGdMcnBEdVBYSTNOVVpKb2ZITU5fOWRFV1BOYTJyeHBiOVNhdDhDUHFwdjZkRklyc2lOT1ZhcWdlbkVDZ0RTemY2UDZpZGgxRnpCLVZDeVN0d2FYRGpOT3hDUkNqZDRDbkVSLVk?oc=5",
+   "pub": "2026-12-27 17:43",
    "more": 1
   }
  ]
