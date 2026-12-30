@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 20:45",
+ "updated": "2026-12-31 01:58",
  "backfilled": true,
  "focus": [
   "화성",
@@ -686,18 +686,22 @@
    "start": "2026-12-22",
    "end": "2026-12-29",
    "open": "2026-12-30",
-   "status": "입찰중",
+   "status": "낙찰",
    "cat": "재활용품 일괄",
    "region": "기타",
    "city": "",
    "qty_kg": 533000.0,
    "item_cls": "생활폐기물 / 폐지류",
-   "price_type": "총액입찰",
+   "price_type": "총액",
    "area": "전남광주통합특별시",
    "pre_raw": "※ 비공개",
    "pre_amt": null,
    "pre_unit": "",
-   "url": "https://www.re.or.kr/bid/viewBidAdPage.do?bidAdNum=20261221009&bidTimeNum=0",
+   "bidders": 2,
+   "win_raw": "87,520,000 (원)",
+   "win_amt": 87520000.0,
+   "win_unit_price": 164.2,
+   "url": "https://www.re.or.kr/bid/viewBidResultPage.do?bidAdNum=20261221009&bidTimeNum=0",
    "detail_ok": 2
   },
   {
