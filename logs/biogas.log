@@ -2,9 +2,9 @@
    [재시도 1/2] RemoteDisconnected: Remote end closed connection without response
    [재시도 2/2] HTTPError: HTTP Error 403: Forbidden
 >> [수집 실패] REC: HTTPError: HTTP Error 403: Forbidden → 이전 값 유지
->> [수집 성공] ttf: 2026-12-30 63.7 (이전 2026-12-29 64.01)
+>> [수집 성공] ttf: 2026-12-30 63.71 (이전 2026-12-29 64.01)
 >> [수집 실패] KAU·KCU 배출권: HTTPError: HTTP Error 403: Forbidden → 이전 값 유지
->> [수집 성공] eua: 2026-12-30 78.0 (이전 2026-12-29 80.07)
+>> [수집 성공] eua: 2026-12-29 80.07 (이전 2026-12-24 82.82)
 >> [수집 성공] fx_eur: 2026-12-30 1413.0 (이전 2026-12-29 1419.4)
 >> [도매요금] 2027-01-01 평균 24.6033 (원료비 22.5896 + 공급비 2.0137)
 >> [열량] 2027-01 육지권역 예상열량 42.703 MJ/N㎥
@@ -12,6 +12,6 @@
 >> [GO 경매] 결과 파일: https://www.eex.com/fileadmin/EEX/Downloads/Registry_Services/French_Auctions_for_Biogas_Guarantees_of_Origin/Auction_results_all.xlsx
 >> [GO 경매] 회차 9개, 최근 ('2026-11-04', 20.87, 289701.0), 직전 ('2026-08-05', 20.232294039692025, 245994.0)
 >> [수집 성공] go_fr: 2026-11-04 20.87 (이전 2026-08-05 20.23)
->> [환산] ttf: 63.7 €/MWh → 1067.7 원/㎥
+>> [환산] ttf: 63.71 €/MWh → 1067.8 원/㎥
 >> [환산] go_fr: 20.87 €/MWh → 349.8 원/㎥
 >> data/biogas.json, history/biogas_20261231.json 저장
