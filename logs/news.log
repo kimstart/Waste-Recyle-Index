@@ -1,107 +1,103 @@
 >> [plastic] 수집 범위 국내 36시간 / 해외 72시간
-   [국내] '폐플라스틱' 12건
+   [국내] '폐플라스틱' 9건
    [국내] '재생원료 플라스틱' 6건
-   [국내] '재생플라스틱' 10건
-   [국내] '플라스틱 재활용' 24건
-   [국내] '페트 재활용' 6건
-   [국내] '열분해유' 5건
-   [국내] '화학적 재활용' 9건
-   [국내] '폐비닐' 1건
-   [국내] '재생원료 사용 의무' 1건
-   [국내] '플라스틱 협약' 6건
-   [국내] '순환경제 플라스틱' 11건
+   [국내] '재생플라스틱' 12건
+   [국내] '플라스틱 재활용' 17건
+   [국내] '페트 재활용' 12건
+   [국내] '열분해유' 1건
+   [국내] '화학적 재활용' 1건
+   [국내] '폐비닐' 4건
+   [국내] '재생원료 사용 의무' 2건
+   [국내] '플라스틱 협약' 2건
+   [국내] '순환경제 플라스틱' 13건
    [국내] '재활용 선별장' 2건
-   [국내] 반복 소재어: []
-   [해외] 'rPET' 1건
+   [국내] 반복 소재어: ['수거']
+   [해외] 'rPET' 2건
    [해외] '"recycled PET"' 2건
    [해외] '"chemical recycling"' 6건
    [해외] '"plastic pyrolysis"' 2건
-   [해외] '"recycled content" plastic' 7건
-   [해외] '"plastics treaty"' 4건
-   [해외] '"recycled polypropylene"' 3건
-   [해외] '"plastic recycling"' 19건
-   [해외] 'PPWR recycled' 1건
+   [해외] '"recycled content" plastic' 9건
+   [해외] '"plastics treaty"' 6건
+   [해외] '"recycled polypropylene"' 2건
+   [해외] '"plastic recycling"' 16건
+   [해외] 'PPWR recycled' 2건
    [해외] '"recycled plastic" prices' 6건
-   [해외 전문지] plasticsnews.com 2건
-   [해외 전문지] plasticstoday.com 12건
+   [해외 전문지] plasticsnews.com 실패: HTTPError
+   [해외 전문지] plasticstoday.com 실패: HTTPError
    [해외 전문지] packaginginsights.com 1건
    [해외 전문지] resource-recycling.com 1건
-   [해외 전문지] recyclingtoday.com 18건
-   [해외 전문지] recyclinginternational.com 6건
+   [해외 전문지] recyclingtoday.com 20건
+   [해외 전문지] recyclinginternational.com 5건
    [해외 전문지] sustainableplastics.com 0건
    [해외 전문지] euwid-recycling.com 0건
    [해외 전문지] packagingeurope.com 0건
-   [해외 전문지] packaging-gateway.com 2건
+   [해외 전문지] packaging-gateway.com 3건
    [해외 전문지] letsrecycle.com 1건
    [해외 전문지] icis.com 3건
    [해외 RSS] Recycling Today 5건
-   [해외] 전문지 외 제외: BigMint, Biomass Magazine, BusinessToday Malaysia, Dassault Systèmes, EIN News, International Atomic Energy Agency, LEADERSHIP Newspapers, Mirage News, The Edge Malaysia, The Guardian Nigeria News, The Korea Times, Traders Union, https://www.indiagazette.com/
->> [plastic] 국내 93건 → 12건, 해외 102건 → 2건
+   [해외] 전문지 외 제외: Bay to Bay News, BigMint, Biomass Magazine, BusinessToday Malaysia, EGOV.KG, International Atomic Energy Agency, Mirage News, The Guardian Nigeria News, The Korea Times, The New Indian Express, The Tribune, Traders Union
+>> [plastic] 국내 81건 → 12건, 해외 92건 → 2건
+   - [Greenpeace] 2026년 대한민국 플라스틱 정책의 변화와 남은 과제
+   - [굿모닝경제] 국민 탄산음료 '칠성사이다', 100% 재생플라스틱 페트병 사용
+   - [파이낸셜포스트] 정유공장 폐촉매로 플라스틱 녹였다…고려대·현대차, 나프타 전환 기술 개발
+   - [뉴스프리존] 재활용 어려운 폐차 플라스틱, 석유화학 원료 '나프타'로 재탄생
+   - [팝콘뉴스] “폐차 플라스틱 선별 없이 ‘나프타’로”…고려대 연구팀, 정유 폐촉매 적용 실험서 최대 65.3% 수율
+   - [뉴스퀘스트] 두나무, 폐전자제품·페트병 모아 재활용…온실가스 4.9톤 감축 효과
+   - [메가충청뉴스] 천안시 성남면 이장협의회, 폐비닐 재활용 수익금 200만원 기탁
    - [기후에너지데이터뱅크] 순환경제 조직 격상 발표 하루 만에…환경단체, 기후부 장관·국장 고발
-   - [머니투데이] 수퍼빈, 올해 재활용자원 6억 개 회수…1초당 20개꼴
    - [전자신문] LS일렉트릭, 전력기기에 재활용 플라스틱 적용한다
    - [IDNFinancials] 페트로나스, 동남아시아 최대 규모 플라스틱 재활용 프로젝트 중단
    - [전국매일신문] [전매포토]정창수 강북구청장, 재활용품 선별 현장 점검
-   - [서울Pn] 현장 목소리 반영하여 택배 포장규제 세부기준 마련… 플라스틱 감축 유도
-   - [서울Pn] 유엔 플라스틱 협약 성안을 위한 제5차 정부간협상위원회(INC-5) 개최
-   - [Traders Union] 국회에 플라스틱 폐기물 30% 감량·컵 보증금제 전국 확대 법안 발의
-   - [뉴스;트리] 기후부 ‘순환경제실’ 신설…메가프로젝트·태양광사업에도 힘 실어
-   - [에너지신문] 플라스틱 폐기물, 2036년까지 30% 감량 법제화 추진
-   - [시사브리핑] 디컴포지션, 경북 어업기술원과 수산분야 미세플라스틱 업무협약
-   - [아이뉴스24] 한국화학산업협회, 폐플라스틱 화학적 재활용 제품 LCA 가이드라인 발간
+   - [국민기자뉴스] 한국영농공공폐자원관리협회, 2026년도 농촌폐기물 수거·재활용 성과 발표
    - [Recycling Today] EMV Capital’s subsidiaries aim to restart the Netherlands plastics recycling plant
    - [Recycling International] Bali Waste Cycle turns plastic waste into products with social value
-   [요약] 실패 HTTPError: 국회에 플라스틱 폐기물 30% 감량·컵 보증금제 전국 확대 법안 발의
-   [요약] 실패 HTTPError: 기후부 ‘순환경제실’ 신설…메가프로젝트·태양광사업에도 힘 실어
-   [요약] 실패 HTTPError: 한국화학산업협회, 폐플라스틱 화학적 재활용 제품 LCA 가이드라인 발간
-   [요약] 9/12건
->> data/news_plastic.json, history/news_plastic_20261230.json 저장
+   [요약] 12/12건
+>> data/news_plastic.json, history/news_plastic_20261231.json 저장
 >> [biogas] 수집 범위 국내 36시간 / 해외 72시간
    [국내] '바이오가스' 5건
-   [국내] '바이오메탄' 0건
-   [국내] '바이오가스 생산목표제' 3건
-   [국내] '유기성폐자원' 3건
+   [국내] '바이오메탄' 1건
+   [국내] '바이오가스 생산목표제' 2건
+   [국내] '유기성폐자원' 4건
    [국내] '음식물류폐기물 바이오가스' 0건
-   [국내] '가축분뇨 바이오가스' 3건
+   [국내] '가축분뇨 바이오가스' 2건
    [국내] '혐기성소화' 1건
-   [국내] '하수슬러지 바이오가스' 1건
-   [국내] '바이오가스화시설' 5건
+   [국내] '하수슬러지 바이오가스' 0건
+   [국내] '바이오가스화시설' 1건
    [국내] '음식물쓰레기 처리' 0건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 15건
-   [해외] 'biogas' 53건
+   [해외] 'biomethane' 20건
+   [해외] 'biogas' 54건
    [해외] '"renewable natural gas"' 13건
    [해외] '"anaerobic digestion"' 10건
    [해외] 'biomethane price' 4건
-   [해외] '"guarantees of origin" biomethane' 0건
-   [해외] 'biomethane grid injection' 3건
+   [해외] '"guarantees of origin" biomethane' 1건
+   [해외] 'biomethane grid injection' 4건
    [해외] 'RNG landfill gas' 6건
    [해외 전문지] bioenergy-news.com 3건
    [해외 전문지] gasworld.com 5건
    [해외 전문지] endswasteandbioenergy.com 0건
-   [해외 전문지] argusmedia.com 3건
-   [해외 전문지] qcintel.com 3건
-   [해외 전문지] biomassmagazine.com 20건
+   [해외 전문지] argusmedia.com 4건
+   [해외 전문지] qcintel.com 2건
+   [해외 전문지] biomassmagazine.com 24건
    [해외 전문지] europeanbiogas.eu 0건
    [해외 전문지] biogasworld.com 0건
    [해외 전문지] montelnews.com 0건
    [해외 전문지] wastedive.com 0건
->> [biogas] 국내 21건 → 5건, 해외 138건 → 10건
+>> [biogas] 국내 16건 → 5건, 해외 150건 → 10건
+   - [IndexBox] 오만 매립지, 바이오가스 전력 생산 시작 - 뉴스 및 통계
    - [돼지와사람] 진안군, 472억원 들여 가축분뇨 에너지화시설 준공…하루 240톤 처리
+   - [투데이충남] 서산, 전국 최초 통합 바이오가스화시설 ‘북적’
    - [에너지플랫폼뉴스] 공공 바이오가스 의무 생산 첫해, 목표량 초과 불구 생산실적은 불균형
    - [미디어데일] 바이오가스 생산목표제 시행 1년, 성과와 과제
-   - [한국지방정부신문] [충남/서산시] 전국 최초 '바이오가스 통합시설' 재정 혁신, '3억4천만원' 수익...이완섭 시장 “적극행정 통해 성과 창출”
-   - [웹이코노미] 서산시시설관리공단, 전국 최초 통합 바이오가스화시설 견학 ‘북적’
-   - [StockTitan] Aemetis Opens Its First Renewable Gas Fueling Station
    - [News On AIR] PM Surya Ghar, PM-KUSUM and biogas projects are demand-driven: Renewable Energy Minister Pralhad Joshi
-   - [Avi-Go] US Voluntary SAF and RNG Certificate Markets Weaken as Tech-Sector Buyers Pull Back Heading Into 2027
    - [Anadolu Ajansı] Türkiye's biogas sector eyes investment boost from 2027 biomethane rules
    - [The Hindu] Keralam govt. approves new Compressed Biogas policy
    - [Biomass Magazine] Mixing plant material with manure may be key to profitable biogas production
    - [TaxGuru] Cow Dung Collection and Transportation for Biogas Plant Attracts 18% GST: Rajasthan AAAR
    - [Bioenergy Insight Magazine] GLS Tanks 2026 - Biogas Conference
+   - [Energynews.pro] TotalEnergies sells 50% of PGB to HitecVision to develop biogas in Poland
    - [Biomass Magazine] ENGIE and Oleon sign a 10-year biomethane purchase agreement
-   - [Bioenergy Insight Magazine] RNG COALITION
-   [요약] 실패 HTTPError: 진안군, 472억원 들여 가축분뇨 에너지화시설 준공…하루 240톤 처리
-   [요약] 4/5건
->> data/news_biogas.json, history/news_biogas_20261230.json 저장
+   - [West Vic News] Biogas project fires up at Ararat Abattoir
+   - [BioEnergy Times] Indonesia develops biogas facility using cattle manure to supply cooking fuel to households
+   [요약] 5/5건
+>> data/news_biogas.json, history/news_biogas_20261231.json 저장
