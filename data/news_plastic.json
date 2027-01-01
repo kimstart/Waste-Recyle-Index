@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-01 11:54",
+ "updated": "2027-01-02 00:11",
  "domestic": [
+  {
+   "title": "전기차 배터리가 자체 재활용에 필요한 에너지를 공급할 수 있을까?",
+   "source": "Securities.io",
+   "link": "https://www.securities.io/ko/ev-battery-recycling-electro-quenching/",
+   "pub": "2027-01-01 20:00",
+   "more": 0,
+   "summary": "핵심 포인트 전기 급랭은 사용 후 전지 자체의 전하를 이용하여 재활용 에너지 사용량을 26.8% 줄인다. 26.8%의 에너지 절감은 에너지가 전체 비용의 10분의 1일 때 총 처리 비용을 단 2.68%만 줄인다. 12월 15일 Nature 화학공학에 게재된 연구 1 에서 Yue Wang과 동료 연구진은 폐리튬이온 셀 내부에 저장된 에너지를 이용해 필요한 곳, 즉 배터리 자체 안에서 열을 발생시켰다."
+  },
   {
    "title": "[신년사] 김성환 기후부 장관, 페트병 재생원료 목표 15%",
    "source": "비건뉴스",
@@ -17,12 +25,28 @@
    "more": 0
   },
   {
+   "title": "커지는 재생 플라스틱 시장⋯ 불황에 투자 접는 K-석화",
+   "source": "국민일보",
+   "link": "https://www.kmib.co.kr/article/20261231501663",
+   "pub": "2027-01-01 00:46",
+   "more": 0,
+   "summary": "새해 유럽의 재생 플라스틱 관련 환경규제와 세제 개편이 본격화하면서 폐플라스틱 재활용 시장 선점 경쟁이 한층 치열해질 전망이다. EU는 2030년 이후 플라스틱 포장재 유형별로 재생원료를 10~35% 사용하도록 규정하고 후속 제도를 정비하는 중이다. 이 회사는 SK지오센트릭과 울산에 화학적 재활용 시설을 구축하려 했으나 2025년 1월 합작사업을 종료한 바 있다."
+  },
+  {
    "title": "[2027년 신년사] 강병부 (사)한국발포플라스틱재활용사업공제조합 이사장",
    "source": "에너지데일리",
    "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206552",
    "pub": "2027-01-01 00:09",
    "more": 0,
    "summary": "에너지데일리 독자 여러분, 그리고 발포플라스틱 재활용산업 관계자 여러분, 2027년 정미년 우리 조합은 새해에도 생산자책임재활용제도의 취지에 따라 조합원의 의무 이행을 지원하고, 회수·재활용 현장의 목소리를 듣겠습니다. 관계기관 및 업계와 협력해 분리배출을 안내하고 재생원료의 품질과 수요 기반을 높이는 데 힘쓰겠습니다."
+  },
+  {
+   "title": "천안시 성남면 이장협의회, 폐비닐 재활용 수익금 200만원 기탁",
+   "source": "중도일보",
+   "link": "https://www.megaccnews.com/news/articleView.html?idxno=28719",
+   "pub": "2026-12-31 17:31",
+   "more": 0,
+   "summary": "천안시 성남면은 이장협의회가 어려운 이웃을 위해 성금 200만원을 기탁했다고 31일 밝혔다. 이번 성금은 성남면 29개 마을 이장들이 농촌 곳곳에 방치되어 있는 영농 폐비닐을 수거하고 재활용해 마련한 수익금으로 마을 환경을 깨끗하게 가꾸는 데 그치지 않고 지역 내 소외된 이웃을 위한 나눔으로 이어져 의미를 더하고 있다. var $_this = $(this), // 날개배너"
   },
   {
    "title": "[2026 에너지·친환경 기술大賞] 플러스에스제이, 폐플라스틱 열분해 실증설비 구축",
@@ -33,6 +57,30 @@
    "summary": "폐플라스틱 열분해 기술 전문기업 플러스에스제이(대표 이석진)가 혼합 폐플라스틱을 하루 10t 규모로 연속 처리하는 실증설비 구축에 나섰다. 이번 기술 개발은 중소벤처기업부의 ‘전략기술 테마별 프로젝트(DCP)’ 과제로 2028년 11월까지 추진된다. 재생유 염소 함량 150ppm 이하와 종합 열효율 80% 달성을 목표로 하며 2028년에는 하루 30t급 상용 모듈 표준설계를 완료할 계획이다."
   },
   {
+   "title": "100% 재생 페트병부터 제로·고과즙까지…도전하는 칠성사이다",
+   "source": "메디컬투데이",
+   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634534",
+   "pub": "2026-12-31 15:25",
+   "more": 1,
+   "summary": "롯데칠성음료가 100% 재생 플라스틱 원료를 사용한 칠성사이다 500ml 페트병과 과즙 탄산음료 ‘칠성사이다 RICH’ 등을 잇따라 내놓으며 제품군 다변화와 친환경 경영에 속도를 내고 있다. 1950년 5월 9일 처음 출시된 칠성사이다는 반세기가 넘도록 국내 대표 탄산음료로 꼽힌다. 회사는 2025년 11월부터 2026년 6월까지 이 페트병으로 약 1300톤의 신재 플라스틱을 절감했다고 전했다."
+  },
+  {
+   "title": "고려대 연구팀, 폐차 플라스틱·정유공장 폐촉매 활용해 나프타 생산 기술 개발",
+   "source": "포인트데일리",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331948",
+   "pub": "2026-12-31 13:53",
+   "more": 2,
+   "summary": "고려대학교(총장서리 정순영) 화공생명공학과 노인수·원왕연 교수 연구팀이 현대자동차, 한국화학연구원과 공동으로 정유공장의 폐촉매를 활용해 폐차 플라스틱을 석유화학 원료인 나프타로 전환하는 기술을 개발했다. 실제 폐차에서 회수한 플라스틱을 대상으로 한 실험에서는 폴리프로필렌(PP) 중심의 폐플라스틱을 350℃에서 처리했을 때 나프타 수율이 55.8%로 나타났다."
+  },
+  {
+   "title": "두나무, 폐전자제품까지 재활용…온실가스 감축량 지난해의 2.5배",
+   "source": "비즈니스플러스",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=122396",
+   "pub": "2026-12-31 12:16",
+   "more": 2,
+   "summary": "두나무가 올해 폐전자제품을 임직원 자원순환 캠페인 대상에 추가하면서 온실가스 감축량이 지난해의 약 2.5배로 늘었다. 가상자산 거래소 업비트를 운영하는 두나무는 올해 1월부터 지난달까지 임직원 대상 환경·사회·지배구조(ESG) 캠페인 '나두-으쓱'을 통해 이산화탄소 환산 기준 4868㎏의 온실가스를 감축했다고 31일 밝혔다. 지난해 연간 감축량인 1963㎏보다 2905㎏ 늘었다."
+  },
+  {
    "title": "2027년 재활용의무율 고시(안) 행정예고…멸균팩 14.6%·PET 단일무색 80.2% : Packnet",
    "source": "월간포장",
    "link": "https://packnet.co.kr/29/?idx=177505941&bmode=view",
@@ -40,76 +88,21 @@
    "more": 0
   },
   {
-   "title": "2026년 대한민국 플라스틱 정책의 변화와 남은 과제",
-   "source": "Greenpeace",
-   "link": "https://www.greenpeace.org/korea/update/39098/blog-plastic-2026-korea-plastic-policy-review/",
-   "pub": "2026-12-31 10:38",
-   "more": 0,
-   "summary": "지난 12월 앞으로 10~15년간 우리나라가 플라스틱을 어떻게 쓰고 줄여나갈지 방향을 정하는 두 개의 국가 계획이 확정됐습니다. 12월 9일 발표된 ‘제1차 순환경제 기본계획(2027~2036)’과 12월 15일 발표된 ‘제5차 국가환경종합계획 수정계획(2026~2040)’입니다. 2026년 봄, 마트의 ‘종량제봉투 대란’을 기억하시나요?"
-  },
-  {
-   "title": "국민 탄산음료 '칠성사이다', 100% 재생플라스틱 페트병 사용",
-   "source": "굿모닝경제",
-   "link": "https://www.goodkyung.com/news/articleView.html?idxno=295011",
-   "pub": "2026-12-31 10:06",
+   "title": "자동차ㆍ정유 두 폐자원 동시 재활용, 석유화학 원료 ‘나프타’로 전환",
+   "source": "교수신문",
+   "link": "https://www.kyosu.net/news/articleView.html?idxno=214303",
+   "pub": "2026-12-31 11:54",
    "more": 1,
-   "summary": "롯데칠성음료의 대표 상품 '칠성사이다'가 국민에게 사랑받는 브랜드에서 국내 첫번째 100% 재생 플라스틱 사용 페트병 도입에 이어 과즙 탄산음료 등으로 한 단계 도약하고 있다. 우선 롯데칠성음료의 칠성사이다는 1950년 5월 9일 선보였다. 당초 창업주 7명의 성씨가 다르다는데 착안해 일곱 개의 성씨인 칠성(七姓)으로 알려졌으나 회사의 영원한 번영을 다짐하는 의미에서 제품명에 별을 뜻하는 칠성(七星)을 넣었다."
-  },
-  {
-   "title": "정유공장 폐촉매로 플라스틱 녹였다…고려대·현대차, 나프타 전환 기술 개발",
-   "source": "파이낸셜포스트",
-   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309738",
-   "pub": "2026-12-31 09:58",
-   "more": 2,
-   "summary": "자동차와 정유 산업에서 버려지던 두 가지 폐자원을 한 번에 석유화학 원료로 되살리는 자원순환 기술이 국내에서 개발됐다. 정유공장 역시 생산 효율을 맞추려 촉매를 주기적으로 교체하면서 폐촉매를 꾸준히 배출한다. 폴리프로필렌(PP)이 주성분인 폐플라스틱은 350℃에서 55.8%의 나프타 수율을 기록했고, 여러 수지가 섞인 혼합 폐차 플라스틱은 선별 과정을 거치지 않고도 400℃에서 65.3%를 달성했다."
-  },
-  {
-   "title": "“폐차 플라스틱 선별 없이 ‘나프타’로”…고려대 연구팀, 정유 폐촉매 적용 실험서 최대 65.3% 수율",
-   "source": "팝콘뉴스",
-   "link": "https://www.popcornnews.net/news/articleView.html?idxno=146064",
-   "pub": "2026-12-31 09:21",
-   "more": 4,
-   "summary": "혼합 폐차 플라스틱을 선별하지 않고 석유화학 원료인 나프타로 전환하는 실험 결과가 제시됐다. 고려대는 화공생명공학과 노인수·원왕연 교수 연구팀이 현대자동차, 한국화학연구원과 공동으로 정유공장의 유동접촉분해(FCC) 폐촉매를 폐차 플라스틱 분해에 적용한 연구 결과를 내놨다고 31일 밝혔다. 폐차 회수 시료 실험에서 폴리프로필렌(PP) 주성분 플라스틱은 350℃에서 나프타 수율 55.8%를 기록했다."
-  },
-  {
-   "title": "두나무, 폐전자제품까지 재활용…온실가스 4.9톤 감축",
-   "source": "소셜밸류",
-   "link": "https://www.socialvalue.kr/news/view/1065569296196006",
-   "pub": "2026-12-31 08:28",
-   "more": 6,
-   "summary": "업비트 운영사 두나무가 임직원 대상 자원순환 캠페인의 수거 대상을 폐전자제품으로 넓히면서 올해 온실가스 감축량을 지난해의 약 2.5배로 늘렸다. 31일 두나무에 따르면 2023년부터 이어온 임직원 참여형 ESG(환경·사회·지배구조) 캠페인 ‘나두-으쓱’을 통해 올해 감축한 온실가스는 이산화탄소 환산량 기준 4868kg이다. 2023년 로봇 도입 이후 누적 회수량은 약 8만개에 달한다."
-  },
-  {
-   "title": "천안시 성남면 이장협의회, 폐비닐 재활용 수익금 200만원 기탁",
-   "source": "메가충청뉴스",
-   "link": "https://www.megaccnews.com/news/articleView.html?idxno=28719",
-   "pub": "2026-12-31 06:07",
-   "more": 2,
-   "summary": "천안시 성남면은 이장협의회가 어려운 이웃을 위해 성금 200만원을 기탁했다고 31일 밝혔다. 이번 성금은 성남면 29개 마을 이장들이 농촌 곳곳에 방치되어 있는 영농 폐비닐을 수거하고 재활용해 마련한 수익금으로 마을 환경을 깨끗하게 가꾸는 데 그치지 않고 지역 내 소외된 이웃을 위한 나눔으로 이어져 의미를 더하고 있다. var $_this = $(this), // 날개배너"
-  },
-  {
-   "title": "페트병·캔 6억 개 모은 수퍼빈, 재생원료 1만1000톤 팔았다",
-   "source": "플래텀(Platum)",
-   "link": "https://platum.kr/archives/302586",
-   "pub": "2026-12-31 02:43",
-   "more": 0,
-   "summary": "페트병과 캔을 넣으면 포인트를 주는 무인회수기 ‘네프론’을 운영하는 수퍼빈이 올해 1~11월 재활용품 약 6억 개를 모았다. 페트병이 약 5억2000만 개로 대부분을 차지했고, 캔이 약 8000만 개, 시범 회수를 시작한 우유팩이 약 35만 개였다. 이용자가 재활용품을 넣고 받은 포인트는 37% 늘어 61억원을 넘었으며, 앱 누적 회원은 138만 명으로 집계됐다."
+   "summary": "폐차 과정에서 발생하는 플라스틱은 여러 종류의 수지와 첨가제, 무기물 등이 뒤섞여 있어 기존 방식으로는 재활용이 어렵다. 실제 폐차에서 회수한 플라스틱을 대상으로 실험한 결과, 폴리프로필렌(PP)이 주성분인 폐플라스틱은 350℃에서 55.8%의 나프타 수율을 기록했다. 특히 여러 종류의 플라스틱이 뒤섞인 폐차 플라스틱은 별도의 선별 과정 없이 400℃에서 65.3%의 나프타 수율을 달성했다."
   }
  ],
  "overseas": [
   {
-   "title": "EU-wide end-of-waste criteria for plastics set out",
-   "source": "Recycling International",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXVTQ0R3TzZMZEJiaFFYaVFsNTFxYUVvTTk4NW1ySXhIeWR2eGNsS3BxTEtjUWtzZmdBczBfWkprY29GRVlKZXdwQkhFaHVlejVFY3NXZVgwLUVObjV4NE9sZWJhUFdmUng0QU1iTWFFWTkxdGVJUG43RHM3X1NuaHVEYkV0dTJEMHRxeWVjNUo4VlNIVVNzY1NuZGZjSnNWNlRpaVliR3Zod2NiUWRUa0dnQkVUQQ?oc=5",
-   "pub": "2026-12-29 20:04",
-   "more": 0
-  },
-  {
-   "title": "Petronas Chemicals' plan for plastics recycling plant stalls, documents show",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUNCcHpfZnE4cGk1dUhJdTNnRndSMGltLXJtVUEtMDBBbTlDUjhKRFhjZy1DZEhRN2lkY0lTWjlzNWZ5MUV1bUxZZG5NMG83ZmdsRDh6ZGpvclpxdUlUd1BCc3VTTWVwVnRzV0dyR3Ayc0pnWjE0ZEdDRXZqVjNfbk8xWnhIdy1jQjdITDlRbERyejhuN2g3RkNnWGlxbWlISWRTVkdDR3VoVFZGQnNfaWUzeUk3S2lVQ0l2NU95cWtBRU1WMC1jX3liTGNWZzg2blpZcjlxSTM0Nms?oc=5",
-   "pub": "2026-12-29 18:39",
-   "more": 0
+   "title": "Recycled Plastics Pact Could Fund First US Plant",
+   "source": "PlasticsToday",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVnpUNVhOYm5tRTFtcFRhSXhySjlqV2J3UTZrOThoM0hqNmlpUUxLQVc5b0RuQjdyRjZXY1pKSmhfS2hQVVBwdmdCdFdrcHY4UW96NmU4N1Z1TWZTY2M0cW1BYktoeEk3dllxX1NFV21NT0lhLTZkUWkxcEVITllCMHV1T3JMU2xoYWQ3Vmdac21YTFk?oc=5",
+   "pub": "2027-01-01 20:11",
+   "more": 1
   }
  ]
 }
