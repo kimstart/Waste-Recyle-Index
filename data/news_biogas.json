@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 11:45",
+ "updated": "2027-01-02 22:55",
  "domestic": [
   {
    "title": "김동철 한국전력공사 사장이 'BIXPO 2026' 그리네플 전시 부스를 찾아 건식 바이오가스 생산 시스템 'ADOS'에 대한 설명을 듣고 있다. 사진=그리네플",
@@ -15,22 +15,14 @@
    "pub": "2026-12-31 17:16",
    "more": 1,
    "summary": "바이오가스로 전력을 생산하는 가스엔진 발전기에 국내 최초로 일체형 질소산화물(NOx) 저감장치(SCR, Selective Catalytic Reduction)를 적용, 성공적으로 NOx를 저감한 현장사례가 나왔다. 대기 중 화학반응을 통해 초미세먼지(PM2.5)와 오존(O₃)을 생성하고 산성비와 호흡기 질환을 유발한다. 씨에이테크는 2000년 설립된 국내 최고(最古) 대기오염 저감설비 전문기업이다."
-  },
-  {
-   "title": "인천시, 가좌 통합바이오가스화시설 건립 본격화..2028년 착공 전망",
-   "source": "일간경기",
-   "link": "https://www.1gan.co.kr/news/articleView.html?idxno=439019",
-   "pub": "2026-12-31 13:55",
-   "more": 0,
-   "summary": "하수찌꺼기와 음식물 폐수를 활용해 친환경 에너지를 생산하는 인천시 통합바이오가스화시설 설치사업이 환경부 시범사업 공모에 선정된 지 2년9개월 만에 건설공사 기본계획을 마련하고 본격적인 추진에 들어간다. 총사업비는 국비 489억3300만원과 지방비 646억5400만원 등 1135억8700만원으로 이 가운데 공사비는 약 928억4400만원이다. 인천시가 발주하고 한국환경공단이 공사 업무를 위탁받아 추진한다."
   }
  ],
  "overseas": [
   {
-   "title": "Enviro Infra Engineers Wins ₹170 Crore Amritsar Sewage and Biogas Project",
-   "source": "iGrow News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RNFJMc2tUN21XYUdobGh0Z0MyQ2lzYmRXNVV3NUxkRmhQRktpV2g3QzRHV085RHpLNWZIN1VIREZHVXE3aENySzQ0UVZfaUtnZnNjYmxQcjcxZ3NCVzZPWnYyNXJ6dmRQY196OXNhRExMOTNJQS1B?oc=5",
-   "pub": "2027-01-01 22:02",
+   "title": "Location of south Longford digester ‘totally inappropriate’",
+   "source": "Longford Leader",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTcyZ3ZhYlQ5OUNJd3cyVE9JaThUZGtUOG9QQ2d2bzgtckZPSHVwWjEwNWM3Nkk2WUlGbUlRME1KRzVlWW11NUM2TV9RZU5tdkh3N3ZKUTRERE1jRkRTOVFRUWpCQmhDYWxZaHFDZE9IdE1jYXFBT1VhemZLVkk2a2Z1cjE4aDk1ZWZrLWZ0QWc4dC1DdW9PRDdGSUx3VUVrdHdfclNvekJGYWp0ZzZXcQ?oc=5",
+   "pub": "2027-01-02 00:00",
    "more": 0
   },
   {
@@ -38,7 +30,7 @@
    "source": "The Hindu",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc200WTVIMXlPVHlocGVhX2VzcWN1QTVUSXBkUVI3bGRvZEJLZDctYU9pTzFTelNBWTI0cDlQTWNfTzh6VG1CcU8wakZ3SWhKNEZHOGk2aDZIVVFUdmRid0VhTThwQ0loUkYyN21kMS1VOFFJdFZVVnlYd2ZvdUdDQ3JkbTROQ0pYQzBLYVNuNjMzQ09YZFRrMFdiazhSRU1rUzJzc0J0c9IBrgFBVV95cUxNYmpaMEQ3VV9DaWxnWWJHaGZlSFlpWW5EOExvS0pEcWo3VFJPVEV2V1otbUNGd1VDYzdvRHRuUEk0SXhvc2hDbmlMRjN6SFZ5MVloMGRfQzdzMzRBN19oYU9zZXFDSFUwVVNyUHdDWklqM3BVRmxnNWI1djM1eWhyVHRjV1l4N05mNUFfcGhjSDc1dnJMNzcxRUdxQm5lT3VJUDh2VXFpMTlqVm1OaWc?oc=5",
    "pub": "2027-01-01 07:06",
-   "more": 0
+   "more": 1
   },
   {
    "title": "Bihar Launches Rs 350-Crore Biogas Scheme For One Lakh Rural Families",
@@ -48,11 +40,39 @@
    "more": 0
   },
   {
+   "title": "Kerala sets statewide framework for compressed biogas projects — Thiruvananthapuram",
+   "source": "NYOOOZ",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaHZGUHVORjFvTHZEVV9XaTh6Y1VteDZRamFfOHlnazZMT09STmdJT2dwY3VubGxTWjZXTW1ZcXQ5WXZyb3l5TXktS1hSRHBkQUNyX1JJYUlmWV9YRWZaMk9UVFNJRmhPcS1uRm1xNlMwdEpyQmxxMWdiQXJtUFFRVTh0MnN3aXFoRWdrRUs5Z1IzZjhyellFZGo0S183MVV3eXNBZWVIQmRHZw?oc=5",
+   "pub": "2026-12-31 20:06",
+   "more": 5
+  },
+  {
    "title": "MGL & HWTPL Form JV for 350-TPD Waste-to-Biogas Plant in Mumbai",
    "source": "Rediff Money",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2JRcXNJNWI5NHZKeU9CTXgxdW9HYWFGckRpdmVmMHNIT3lXOFFqUmFOdWtPZ0xaT19YZjJNMWNKbldFeF95RUhyTmtRQ3E4dlZnSUtRU0M5d3FlU3M1Z0pydmZYVWZfMXpjSXRiT0wtbHZrSDRuLUJPZlRLNWpiZUZMcXF1bkpRMG0zbmVhSDY2WGMta2tPME9UTkExMHluTnBjckxDN19tSjNGRTRhYzQ0a9IBuAFBVV95cUxPWmpLRWhZVWVoa2NWZW1nNWUwdy1zTUE1LVhhS2xZa2NPTUJIUThYZWRhODFJdjBYMmlFeDdMRjdmVC1Bbi15cmtaNWx5UjdTOFlJQVNHSmZxRGpiTGVVNEJfejRsX2haMU9lbDdhU2xDQzBnSTFDdllfX09zR0NIREZkVVV5bkRwbHBmYW5RY0IyYmVlMGhhU0FzZ2Z6c0d3SldxcUhWSHlZMzc3NEVRenVwOWtGbnZj?oc=5",
    "pub": "2026-12-31 19:18",
+   "more": 3
+  },
+  {
+   "title": "YTL PowerSeraya’s new CEO eyes electricity imports, biomethane opportunities",
+   "source": "The Business Times",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQenFzal9XUWxmdUFXWmJhc3o0cVBtSVc3bV81UlVDZW40YXJ0OWRObG0wMFpMSzV5UmpGWkVrcllZblg3eXVSNTJpX2tfZzJGR0pzQXZrUjJ3MThVODBZdXBZM05FWHFTV1phSTNjNDJVYnpzMnNXMjloRktOaUFMbUdUTXh4SU4yNi0tY25hSDZwZWFjYU9fdFV1b1puOUFDZnJWUkNRZll3R1BrX1RkcTd2Wjg4eFc0amdlZnYzbFRfWmNNUW96OGRvMUZPbFI2b04ydHFDd2JUTWZG?oc=5",
+   "pub": "2026-12-31 08:00",
    "more": 1
+  },
+  {
+   "title": "Energy and farming leaders call for action to unlock Wales’ green gas potential",
+   "source": "Herald.Wales",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUkpIVU9qcGc3X1lOdnVzZlVCR0pXNlNmNjZNTFR2bkFVaUxqbDJLMUtZYXNweVhMMWJvUkZhazFody1Oa0FWSnlDeTBMRGdJQmR4MFYyUm9PNDJHcFJqRnVpRVhNS2tWQUVfQ0J6ZGNHSHJNaHJ4cGdoclRlNlIwaEU0Q2FCTUx4VDA0cWpUZ0kzRUxxM3MteG9lcVFtTEZKZzdHZmFMQ04wUWZpZGRqVTJJUFFxdVQxdTNDNnVIdw?oc=5",
+   "pub": "2026-12-31 07:20",
+   "more": 0
+  },
+  {
+   "title": "Could 2027 be biomethane’s big year?",
+   "source": "Irish Farmers Journal",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeHo5REtLeWJjNmRpdDgyRGFPRndaLXNtMVpTY2M0VDZKUHNRRzk1WS1JVWM4S1ZKQU5IODJwZlBrdERzLWRCZWFPeEJGVUpGNlZTQ3RUa0wxSE9aREh1VzhnSkhmVDVveXhrZjVhR0lVZHljWmx3TkstcUcxeXlqLTg1aGNjVXdBU2x6d29DS1drZw?oc=5",
+   "pub": "2026-12-31 07:09",
+   "more": 2
   },
   {
    "title": "The RNG gap ethanol can’t afford to ignore",
@@ -62,38 +82,10 @@
    "more": 0
   },
   {
-   "title": "Channoil Energy - Biogas Conference",
-   "source": "Bioenergy Insight Magazine",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TV0NwVDgwQ3p6Q2pfSTlfbWtaQmlqbFdVU0hSN3Vna3pBVXdCckFrSU1VZzJudWZmTjhlSEpfVTRUVlp0U05ubTVfazFUaGNGODNJTGRmS1BjRmduSVM4ZVh3b2luTlRzLUpnblNUUFE?oc=5",
-   "pub": "2026-12-30 20:41",
-   "more": 0
-  },
-  {
-   "title": "Bihar govt clears 1 lakh biogas units, PPP medical college policy, major tourism projects",
-   "source": "ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWG00aEhFVU9neFNic0RjQmkycTNMdDFPNkdmOHFaZUw3RVp0YlRQQm1TQXR5N0JHRGltamVkLVlIT05BNmMtV3FEbFBQRWRnMVZmak5oMF9sVTVESGcyTEEzdlRSNmp4OUs0RUk2Ml9KemQ1TnZQVENtbzRzNW4xN3Vqc2wwbmhheW1MTi1LMjhOcTFMLUJRRERwQ1BGMGd0SkZpX2RlNFkzLVA2NmhlRDVwQVRBX0UtVkJleDJrTElMVTFPbFpabnp0LXJQRmVFRFJVTDVnb0kxNS1aT0o4RUJWOGs1TGM?oc=5",
-   "pub": "2026-12-30 20:13",
-   "more": 2
-  },
-  {
-   "title": "Anaergia Wins C$8M California Biogas Upgrading Contract",
-   "source": "Construction Owners",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWnN4LWkwX2VrbmtkTjJJUFVzMTZBNDdhZHA1YTBZcTcyZlprcVhRemQ3Vmt5MkJ6emc4cUoycXA0aTZ6SHl5OG1lLVpQQWVTTDRsQmZHazVzN3FuaWMyVEJYQTlJNDAwYXJ1bkpydEZHbW95X0doOFVlUFNobU5kT09WMWVOakYxT0x2RkZJMndjSkZUVFdPV0plcmUxS3d3NVVFN3NzTkFKWWRaaE5CdGtzbGJsaG51X2R0UTF3ZF9PaEpMNUIzVmRFb0FQM01VV2d5NnJ0bmJiQQ?oc=5",
-   "pub": "2026-12-30 16:11",
-   "more": 2
-  },
-  {
-   "title": "India commissions 218 compressed biogas plants as Rs 23,731 crore scheme rolls out",
-   "source": "BioEnergy Times",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXBTTjBFVVhFdlNnUXlJd2ZsOHRZS053YU44RFFpUk1KcUx2TTlSUHZITkVlUG82c2JhUnV4c1NUM0t5bllaYnM4UDREQWF6UlZwdGdnVVJ0WGF4aEw1MXR4VFdnUEhoNUotdGo2WTJic1lJYlNmMTA2d0xLaGF2cGd0aGdVaGE4VDg3ZVNUQklpUlA0WVFuNGI5N1NFOUd5Vm42X09qYWoyQ3o3Y1E?oc=5",
-   "pub": "2026-12-30 15:27",
-   "more": 4
-  },
-  {
-   "title": "Food waste gets a fuel value: Keralam eyes compressed biogas as the next big fuel",
-   "source": "The South First",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUmo1dnNYcHBYMTR6aXBpMzJEcVJXMnpmS0RmQ25kT3RONU84b1lBOVBkaXlHUFhHTE1RSG5LTU9TRS1FdEVVREE4T3pNVmZ2SWJPZGZRUFZoVkJKaERGZFRaN0kxWnZacngxZjNLeTBtamlVN29iOHZZMkVKQm5XVzdpQUpGSl9WR0hZSlZPRFI3NlZVaUtQem0yZVZyendULWpmTFlJUnEzeW5VM29KbHlOcmQzUQ?oc=5",
-   "pub": "2026-12-30 13:14",
+   "title": "Aemetis Inc Begins Operation of First Renewable Natural Gas Fueling Station in Keyes California",
+   "source": "www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFo5RnNvR1dLMzdfa0RzN3ZEYW9pNnpjLUJvWUdndVFNbmp1cFVxNTBqUDhPRU81Tm5jVlJJZTFIenB4ZndqM0hBOVBZenZHMWR3Z01wdGs0d3dLMlpRR0RlV3BhOWtJa1VyM2UxMmhoSTd0VU0yR0FQVmxrd3gtNnZxOUhCcjlnM1gwVF9LMGpRcDNPcm5KTmF2c3ZyOW12QklyVk5MZnF1dk05eVVSdFB5bFUtbkdIWV9adUZCTDZhNG5IUU9La3RuY1NveUNqT2pERXJhaUh3UnZlbjBGWkNR?oc=5",
+   "pub": "2026-12-31 03:05",
    "more": 3
   }
  ]
