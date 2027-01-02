@@ -1,7 +1,7 @@
 {
  "ver": 2,
  "codes": true,
- "updated": "2027-01-01 11:41",
+ "updated": "2027-01-02 11:40",
  "bf_to": "2025-10-17",
  "bf_done": true,
  "results_updated": null,
@@ -3043,7 +3043,7 @@
    "city": "양주시"
   },
   {
-   "id": "20261231180604067",
+   "id": "20270101154816546",
    "sys": "K-APT",
    "way": "적격심사",
    "title_raw": "[서울] 재활용품 수거업체 선정 입찰공고",
@@ -3051,12 +3051,12 @@
    "state": "신규공고",
    "win_amt": null,
    "apt": "상계미도",
-   "reg": "2026-12-31",
-   "reg_dt": "2026-12-31 18:07:05",
+   "reg": "2027-01-01",
+   "reg_dt": "2027-01-01 15:49:28",
    "kapt": true,
    "kapt_code": "A13971501",
    "title": "재활용품 수거업체 선정 입찰공고",
-   "url": "https://www.k-apt.go.kr/bid/bidDetail.do?bidNum=20261231180604067",
+   "url": "https://www.k-apt.go.kr/bid/bidDetail.do?bidNum=20270101154816546",
    "households": 600,
    "addr_sido": "서울특별시",
    "addr_city": "노원구",
