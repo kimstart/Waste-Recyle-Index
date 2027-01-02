@@ -1,13 +1,13 @@
->> [plastic] 수집 범위 국내 37시간 / 해외 72시간
-   [국내] '폐플라스틱' 실패: HTTPError
-   [국내] '재생원료 플라스틱' 7건
+>> [plastic] 수집 범위 국내 48시간 / 해외 72시간
+   [국내] '폐플라스틱' 7건
+   [국내] '재생원료 플라스틱' 9건
    [국내] '재생플라스틱' 14건
-   [국내] '플라스틱 재활용' 14건
-   [국내] '페트 재활용' 5건
-   [국내] '열분해유' 2건
-   [국내] '화학적 재활용' 4건
-   [국내] '폐비닐' 2건
-   [국내] '재생원료 사용 의무' 2건
+   [국내] '플라스틱 재활용' 12건
+   [국내] '페트 재활용' 7건
+   [국내] '열분해유' 1건
+   [국내] '화학적 재활용' 3건
+   [국내] '폐비닐' 1건
+   [국내] '재생원료 사용 의무' 4건
    [국내] '플라스틱 협약' 0건
    [국내] '순환경제 플라스틱' 6건
    [국내] '재활용 선별장' 0건
@@ -15,48 +15,53 @@
    [해외] 'rPET' 3건
    [해외] '"recycled PET"' 3건
    [해외] '"chemical recycling"' 5건
-   [해외] '"plastic pyrolysis"' 6건
+   [해외] '"plastic pyrolysis"' 5건
    [해외] '"recycled content" plastic' 9건
    [해외] '"plastics treaty"' 5건
    [해외] '"recycled polypropylene"' 2건
-   [해외] '"plastic recycling"' 11건
-   [해외] 'PPWR recycled' 2건
-   [해외] '"recycled plastic" prices' 13건
+   [해외] '"plastic recycling"' 14건
+   [해외] 'PPWR recycled' 1건
+   [해외] '"recycled plastic" prices' 14건
    [해외 전문지] plasticsnews.com 3건
-   [해외 전문지] plasticstoday.com 53건
-   [해외 전문지] packaginginsights.com 1건
+   [해외 전문지] plasticstoday.com 73건
+   [해외 전문지] packaginginsights.com 2건
    [해외 전문지] resource-recycling.com 1건
    [해외 전문지] recyclingtoday.com 25건
-   [해외 전문지] recyclinginternational.com 4건
+   [해외 전문지] recyclinginternational.com 5건
    [해외 전문지] sustainableplastics.com 0건
    [해외 전문지] euwid-recycling.com 0건
    [해외 전문지] packagingeurope.com 0건
-   [해외 전문지] packaging-gateway.com 2건
+   [해외 전문지] packaging-gateway.com 실패: HTTPError
    [해외 전문지] letsrecycle.com 4건
-   [해외 전문지] icis.com 5건
-   [해외 RSS] Recycling Today 3건
-   [해외] 전문지 외 제외: BigMint, Biomass Magazine, Bizcommunity, Business explainer, IOL, Indian Chemical News, Moneyweb, Non Sprecare, The New Indian Express, 국민일보, 뉴스웍스
->> [plastic] 국내 56건 → 12건, 해외 160건 → 1건
+   [해외 전문지] icis.com 6건
+   [해외 RSS] Recycling Today 4건
+   [해외] 전문지 외 제외: BigMint, Bizcommunity, Business explainer, Free Malaysia Today, IOL, Indian Chemical News, NST Online, The New Indian Express, 국민일보, 뉴스웍스
+>> [plastic] 국내 64건 → 12건, 해외 184건 → 2건
+   - [https://www.climatepol.com/] 재생 플라스틱이 의무시장이 된다…PET병 재생원료 사용비율 15%로 확대 추진
+   - [매일일보] 페트병 모아 테이블로…두나무, 임직원 참여로 온실가스 4.9톤 감축
+   - [월간포장] 남아공, 1월 1일부터 비닐 쇼핑백 100% 소비후 재생원료 의무…위반 시 최대 500만 란드 벌금 : Packnet
    - [Securities.io] 전기차 배터리가 자체 재활용에 필요한 에너지를 공급할 수 있을까?
+   - [전자신문] 폐현수막을 잘게 분쇄해 화학적 재활용 과정을 거쳐 재활용 소재를 만든 후 실을 방사해 현수막으로 제작하는 각 단계별 제품들의 모습. SK케미칼 제공
    - [비건뉴스] [신년사] 김성환 기후부 장관, 페트병 재생원료 목표 15%
    - [월간포장] 롯데칠성음료, 100% 재생 PET 3억병 목표…용기 경량화 최대 12% : Packnet
-   - [국민일보] 커지는 재생 플라스틱 시장⋯ 불황에 투자 접는 K-석화
    - [에너지데일리] [2027년 신년사] 강병부 (사)한국발포플라스틱재활용사업공제조합 이사장
-   - [중도일보] 천안시 성남면 이장협의회, 폐비닐 재활용 수익금 200만원 기탁
    - [중앙일보] [2026 에너지·친환경 기술大賞] 플러스에스제이, 폐플라스틱 열분해 실증설비 구축
-   - [메디컬투데이] 100% 재생 페트병부터 제로·고과즙까지…도전하는 칠성사이다
    - [포인트데일리] 고려대 연구팀, 폐차 플라스틱·정유공장 폐촉매 활용해 나프타 생산 기술 개발
    - [비즈니스플러스] 두나무, 폐전자제품까지 재활용…온실가스 감축량 지난해의 2.5배
    - [월간포장] 2027년 재활용의무율 고시(안) 행정예고…멸균팩 14.6%·PET 단일무색 80.2% : Packnet
-   - [교수신문] 자동차ㆍ정유 두 폐자원 동시 재활용, 석유화학 원료 ‘나프타’로 전환
    - [PlasticsToday] Recycled Plastics Pact Could Fund First US Plant
-   [요약] 10/12건
+   - [Reuters] Petronas Chemicals' plan for plastics recycling plant stalls, documents show
+   [요약] 실패 HTTPError: 재생 플라스틱이 의무시장이 된다…PET병 재생원료 사용비율 15%로 확대
+   [요약] 실패 HTTPError: 페트병 모아 테이블로…두나무, 임직원 참여로 온실가스 4.9톤 감축
+   [요약] 실패 HTTPError: 롯데칠성음료, 100% 재생 PET 3억병 목표…용기 경량화 최대 12%
+   [요약] 실패 HTTPError: 2027년 재활용의무율 고시(안) 행정예고…멸균팩 14.6%·PET 단일
+   [요약] 6/12건
 >> data/news_plastic.json, history/news_plastic_20270102.json 저장
->> [biogas] 수집 범위 국내 37시간 / 해외 72시간
-   [국내] '바이오가스' 2건
+>> [biogas] 수집 범위 국내 48시간 / 해외 72시간
+   [국내] '바이오가스' 3건
    [국내] '바이오메탄' 0건
    [국내] '바이오가스 생산목표제' 0건
-   [국내] '유기성폐자원' 1건
+   [국내] '유기성폐자원' 0건
    [국내] '음식물류폐기물 바이오가스' 1건
    [국내] '가축분뇨 바이오가스' 0건
    [국내] '혐기성소화' 0건
@@ -64,36 +69,37 @@
    [국내] '바이오가스화시설' 2건
    [국내] '음식물쓰레기 처리' 0건
    [국내] 반복 소재어: []
-   [해외] 'biomethane' 28건
-   [해외] 'biogas' 63건
-   [해외] '"renewable natural gas"' 9건
+   [해외] 'biomethane' 18건
+   [해외] 'biogas' 64건
+   [해외] '"renewable natural gas"' 10건
    [해외] '"anaerobic digestion"' 10건
-   [해외] 'biomethane price' 8건
+   [해외] 'biomethane price' 6건
    [해외] '"guarantees of origin" biomethane' 0건
-   [해외] 'biomethane grid injection' 6건
-   [해외] 'RNG landfill gas' 5건
-   [해외 전문지] bioenergy-news.com 3건
+   [해외] 'biomethane grid injection' 실패: HTTPError
+   [해외] 'RNG landfill gas' 3건
+   [해외 전문지] bioenergy-news.com 1건
    [해외 전문지] gasworld.com 5건
    [해외 전문지] endswasteandbioenergy.com 0건
-   [해외 전문지] argusmedia.com 10건
-   [해외 전문지] qcintel.com 7건
-   [해외 전문지] biomassmagazine.com 24건
+   [해외 전문지] argusmedia.com 11건
+   [해외 전문지] qcintel.com 21건
+   [해외 전문지] biomassmagazine.com 18건
    [해외 전문지] europeanbiogas.eu 0건
    [해외 전문지] biogasworld.com 0건
    [해외 전문지] montelnews.com 0건
    [해외 전문지] wastedive.com 0건
->> [biogas] 국내 7건 → 2건, 해외 178건 → 10건
+>> [biogas] 국내 7건 → 3건, 해외 167건 → 10건
+   - [전자신문] 김동철 한국전력공사 사장이 'BIXPO 2026' 그리네플 전시 부스를 찾아 건식 바이오가스 생산 시스템 'ADOS'에 대한 설명을 듣고 있다. 사진=그리네플
    - [이투뉴스] 씨에이테크, 바이오가스 엔진발전기에 국내 첫 일체형 NOx 저감장치 적용 성공
    - [일간경기] 인천시, 가좌 통합바이오가스화시설 건립 본격화..2028년 착공 전망
+   - [iGrow News] Enviro Infra Engineers Wins ₹170 Crore Amritsar Sewage and Biogas Project
    - [The Hindu] Bihar to install one lakh biogas plants
+   - [Patna Press] Bihar Launches Rs 350-Crore Biogas Scheme For One Lakh Rural Families
    - [Rediff Money] MGL & HWTPL Form JV for 350-TPD Waste-to-Biogas Plant in Mumbai
    - [Biomass Magazine] The RNG gap ethanol can’t afford to ignore
-   - [Quiver Quantitative] Aemetis Launches First Renewable Natural Gas Fueling Station at Keyes Production Facility in California
-   - [Anadolu Ajansı] Türkiye's biogas sector eyes investment boost from 2027 biomethane rules
-   - [Construction Owners] Anaergia Wins C$8M California Biogas Upgrading Contract
    - [Bioenergy Insight Magazine] Channoil Energy - Biogas Conference
    - [ANI News] Bihar govt clears 1 lakh biogas units, PPP medical college policy, major tourism projects
-   - [ET EnergyWorld] Nearly 85% of India’s registered compressed biogas plants remain uncommissioned
-   - [Biomass Magazine] EnviTec Biogas begins biomethane grid injection in Arendonk, Belgium
-   [요약] 2/2건
+   - [Construction Owners] Anaergia Wins C$8M California Biogas Upgrading Contract
+   - [BioEnergy Times] India commissions 218 compressed biogas plants as Rs 23,731 crore scheme rolls out
+   - [The South First] Food waste gets a fuel value: Keralam eyes compressed biogas as the next big fuel
+   [요약] 2/3건
 >> data/news_biogas.json, history/news_biogas_20270102.json 저장
